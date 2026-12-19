@@ -1,0 +1,461 @@
+"""Collecte les films gratuits (ARTE, TF1+, M6+, france.tv) et leur note SensCritique.
+
+Usage : python collect.py
+Produit films.json et index.html (page autonome, triée par note décroissante).
+Les correspondances SensCritique sont mises en cache dans sc_cache.json.
+"""
+import html as htmlmod
+import json
+import re
+import subprocess
+import urllib.parse
+import sys
+import time
+import unicodedata
+from datetime import datetime
+from difflib import SequenceMatcher
+from pathlib import Path
+
+import requests
+
+HERE = Path(__file__).parent
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36"
+S = requests.Session()
+S.headers["User-Agent"] = UA
+
+PLATFORMS = {
+    "art": "ARTE",
+    "tf1": "TF1+",
+    "sxp": "M6+",
+    "ftv": "france.tv",
+}
+
+# ---------------------------------------------------------------- utilitaires
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"&", " et ", s)
+    s = re.sub(r"[^a-z0-9]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def norm_age(a):
+    """Classification CSA : 'TP' (tous publics) ou '-10', '-12', '-16', '-18'."""
+    a = str(a or "").strip().upper()
+    if a in ("TP", "U", "0", "ALL", "TOUS PUBLICS"):
+        return "TP"
+    m = re.search(r"(10|12|16|18)", a)
+    return f"-{m.group(1)}" if m else None
+
+
+_last = [0.0]
+SC_INTERVAL = 0.7  # secondes entre deux requêtes SensCritique (évite le blocage 429)
+
+
+def post_json(url, payload, headers=None, tries=6, throttle=False):
+    for i in range(tries):
+        if throttle:
+            wait = _last[0] + SC_INTERVAL - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            _last[0] = time.time()
+        try:
+            r = S.post(url, json=payload, headers=headers or {}, timeout=30)
+        except requests.RequestException:
+            if i == tries - 1:
+                raise
+            time.sleep(3 * (i + 1))
+            continue
+        if r.status_code == 200:
+            return r.json()
+        if r.status_code == 429:
+            pause = min(int(r.headers.get("retry-after") or 60), 240)
+            print(f"  SensCritique limite les requêtes, pause {pause}s…", flush=True)
+            time.sleep(pause)
+            continue
+        if r.status_code in (502, 503, 504):
+            time.sleep(3 * (i + 1))
+            continue
+        r.raise_for_status()
+    raise RuntimeError(f"{url} : échec après {tries} essais")
+
+# ---------------------------------------------------------------- JustWatch (ARTE, TF1+, M6+)
+
+JW_Q = """query($after:String,$pk:[String!]){
+  popularTitles(country:FR, first:100, after:$after,
+    filter:{objectTypes:[MOVIE], packages:$pk, monetizationTypes:[FREE,ADS]}){
+    totalCount pageInfo{hasNextPage endCursor}
+    edges{ node{ objectId
+      content(country:FR, language:"fr"){ title originalTitle originalReleaseYear runtime
+        posterUrl(profile:S166, format:JPG) externalIds{imdbId}
+        ageCertification genres{translation(language:"fr")} credits(role:DIRECTOR){name} }
+      offers(country:FR, platform:WEB){ monetizationType standardWebURL package{shortName} }
+    } } } }"""
+
+
+def fetch_justwatch(pk):
+    out, after = [], None
+    while True:
+        j = post_json("https://apis.justwatch.com/graphql", {"query": JW_Q, "variables": {"pk": [pk], "after": after}})
+        pt = j["data"]["popularTitles"]
+        for e in pt["edges"]:
+            n = e["node"]
+            c = n["content"]
+            offers = [o for o in n["offers"] if o["package"]["shortName"] == pk and o["monetizationType"] in ("FREE", "ADS")]
+            if not offers:
+                continue
+            poster = c.get("posterUrl")
+            out.append({
+                "title": c["title"],
+                "original": c.get("originalTitle"),
+                "year": c.get("originalReleaseYear"),
+                "runtime": c.get("runtime"),
+                "poster": f"https://images.justwatch.com{poster}" if poster else None,
+                "imdb": (c.get("externalIds") or {}).get("imdbId"),
+                "platform": pk,
+                "url": offers[0]["standardWebURL"],
+                "director": ", ".join(x["name"] for x in (c.get("credits") or [])[:2]) or None,
+                "genres": [g["translation"] for g in (c.get("genres") or []) if g.get("translation")],
+                "age": norm_age(c.get("ageCertification")),
+            })
+        if not pt["pageInfo"]["hasNextPage"]:
+            break
+        after = pt["pageInfo"]["endCursor"]
+    print(f"  {PLATFORMS[pk]}: {len(out)} films", flush=True)
+    return out
+
+# ---------------------------------------------------------------- france.tv
+
+FTV_CATS = ["films", "films_films-comedie", "films_films-drame", "films_films-suspense", "films_films-d-animation"]
+
+
+def ftv_slug(s):
+    return norm(s).replace(" ", "-")
+
+
+def ftv_genres(it, collection_label):
+    out = []
+    for sc in it.get("sub_categories") or []:
+        lab = re.sub(r"^Films? (d'|de |)", "", sc.get("label") or "").strip()
+        if lab.lower().startswith("documentaire"):
+            lab = "Documentaire"
+        if lab and not re.search(r"courts? métrages|\d+-\d+ ans|magazine|décryptage", lab, re.I):
+            lab = {"suspense": "Thriller", "animation": "Animation"}.get(lab.lower(), lab.capitalize())
+            if lab not in out:
+                out.append(lab)
+    if "réel" in (collection_label or "").lower() and "Documentaire" not in out:
+        out.append("Documentaire")
+    return out
+
+
+def fetch_francetv():
+    films = {}
+    for cat in FTV_CATS:
+        try:
+            d = S.get(f"https://api-mobile.yatta.francetv.fr/apps/categories/{cat}?platform=apps", timeout=30).json()
+        except Exception as e:  # noqa: BLE001
+            print("  france.tv:", cat, e, file=sys.stderr)
+            continue
+        for c in d.get("collections", []):
+            for it in c.get("items", []):
+                if it.get("type") not in ("unitaire", "integrale") or (it.get("duration") or 0) < 3600:
+                    continue
+                title = it.get("title")
+                key = norm(title)
+                if not key or key in films:
+                    continue
+                poster = None
+                for img in it.get("images") or []:
+                    urls = img.get("urls") or {}
+                    poster = urls.get("w:400") or urls.get("w:800") or next(iter(urls.values()), None)
+                    if img.get("type") in ("vignette_3x4", "carre"):
+                        break
+                films[key] = {
+                    "title": title,
+                    "year": it.get("production_year"),
+                    "runtime": round((it.get("duration") or 0) / 60),
+                    "poster": poster,
+                    "imdb": None,
+                    "platform": "ftv",
+                    "url": f"https://www.france.tv/films/{it['id']}-{ftv_slug(title)}.html",
+                    "director": it.get("director"),
+                    "genres": ftv_genres(it, c.get("label")),
+                    "age": norm_age(it.get("rating_csa_code")),
+                    "until": it.get("end_date"),
+                }
+    out = list(films.values())
+    print(f"  france.tv: {len(out)} films", flush=True)
+    return out
+
+# ---------------------------------------------------------------- SensCritique
+
+SC_Q = """query S($query:String,$limit:Int){ searchProductExplorer(query:$query, limit:$limit, offset:0){
+  items{ id title originalTitle url rating yearOfProduction dateRelease universe
+    stats{ ratingCount } genresInfos{ label } } } }"""
+SC_H = {"Origin": "https://www.senscritique.com", "Referer": "https://www.senscritique.com/"}
+
+
+def sc_search(title):
+    j = post_json("https://apollo.senscritique.com/", {"query": SC_Q, "variables": {"query": title, "limit": 12}}, SC_H, throttle=True)
+    return [i for i in (j or {}).get("data", {}).get("searchProductExplorer", {}).get("items", []) if i.get("universe") == 1]
+
+
+def _score(c, variants, year):
+    names = [n for n in (norm(c.get("title")), norm(c.get("originalTitle"))) if n]
+    if not names:
+        return 0
+    sim = max(SequenceMatcher(None, v, n).ratio() for v in variants for n in names)
+    years = {c.get("yearOfProduction")}
+    if c.get("dateRelease"):
+        years.add(int(c["dateRelease"][:4]))
+    years.discard(None)
+    if year and years:
+        dy = min(abs(y - year) for y in years)
+        if dy == 0:
+            ys = 1.0
+        elif dy == 1:
+            ys = 0.92
+        elif dy <= 3 and sim >= 0.9:
+            ys = 0.8
+        else:
+            return 0
+    else:
+        ys = 0.7
+    return sim * ys
+
+
+def sc_match(title, year, original=None):
+    base = re.sub(r"\s*\(.*?\)\s*", " ", title).strip()
+    variants = {norm(t) for t in (title, base, original) if t}
+    queries = [title] + [q for q in (base, original) if q and norm(q) != norm(title)]
+    best, best_score = None, 0.0
+    for q in queries:
+        for c in sc_search(q):
+            s = _score(c, variants, year)
+            if s > best_score:
+                best, best_score = c, s
+        if best_score >= 0.85:
+            break
+    if best and best_score >= 0.6:
+        return {"id": best["id"], "rating": best.get("rating"), "url": "https://www.senscritique.com" + best["url"],
+                "scTitle": best["title"], "votes": (best.get("stats") or {}).get("ratingCount"),
+                "genres": [g["label"] for g in best.get("genresInfos") or [] if g.get("label")]}
+    return {"id": None, "rating": None, "url": None}
+
+def sc_refresh(cache, batch=30):
+    """Met à jour note et votants des films déjà trouvés, par lots (peu de requêtes)."""
+    ids = sorted({v["id"] for v in cache.values() if v.get("id")})
+    fresh = {}
+    for i in range(0, len(ids), batch):
+        chunk = ids[i:i + batch]
+        q = "{ " + " ".join(f"p{x}:product(id:{x}){{ id rating stats{{ ratingCount }} genresInfos{{ label }} }}" for x in chunk) + " }"
+        try:
+            j = post_json("https://apollo.senscritique.com/", {"query": q}, SC_H, throttle=True)
+        except Exception as e:  # noqa: BLE001
+            print("  rafraîchissement SensCritique impossible :", e, file=sys.stderr)
+            return 0
+        if j.get("errors") and not any((j.get("data") or {}).values()):
+            print("  rafraîchissement SensCritique non pris en charge :", j["errors"][0].get("message"), file=sys.stderr)
+            print("  (relancez avec --rafraichir pour tout rechercher à nouveau)", file=sys.stderr)
+            return 0
+        for v in (j.get("data") or {}).values():
+            if v:
+                fresh[v["id"]] = v
+    for v in cache.values():
+        p = fresh.get(v.get("id"))
+        if p:
+            v["rating"] = p.get("rating")
+            v["votes"] = (p.get("stats") or {}).get("ratingCount")
+            v["genres"] = [g["label"] for g in p.get("genresInfos") or [] if g.get("label")]
+    return len(fresh)
+
+GENRE_MAP = {"Comédie Romantique": "Romance", "Thriller": "Mystère & Thriller", "Crime & Thriller": "Policier",
+             "Musique & Comédie Musicale": "Musical", "Pour enfants": "Jeunesse",
+             "Comédie romantique": "Romance", "Comédie dramatique": "Drame", "Comédie musicale": "Musical",
+             "Policier": "Policier", "Thriller": "Mystère & Thriller", "Science-fiction": "Science-Fiction",
+             "Guerre": "Film de guerre", "Historique": "Histoire", "Aventure": "Action & Aventure", "Action": "Action & Aventure",
+             "Science Fiction": "Science-Fiction", "Epouvante-horreur": "Horreur", "Épouvante-horreur": "Horreur",
+             "Famille": "Jeunesse", "Espionnage": "Mystère & Thriller", "Judiciaire": "Drame",
+             "Arts Martiaux": "Action & Aventure", "Biopic": "Histoire", "Musique": "Musical"}
+GENRE_DROP = {"Réalisé en Europe", "Reality TV", "Sport & Fitness", "Cinéma", "Portrait", "Tv", "TV", "Divers"}
+
+
+def clean_genres(gs):
+    out = []
+    for g in gs or []:
+        g = GENRE_MAP.get(g, g)
+        if g not in GENRE_DROP and g not in out:
+            out.append(g)
+    return out
+
+# ---------------------------------------------------------------- Benshi (âge conseillé pour les enfants)
+# On interroge le guide guide.benshi.fr (bien plus complet que la plateforme benshi.fr).
+# Python/requests échoue à la négociation TLS avec Benshi : on passe par curl.
+
+BENSHI_INTERVAL = 1.0
+_bl = [0.0]
+STOP = {"le", "la", "les", "un", "une", "des", "de", "du", "et", "a", "au", "aux", "l", "d", "en", "the", "of", "pour"}
+
+
+def benshi_search(q):
+    wait = _bl[0] + BENSHI_INTERVAL - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    _bl[0] = time.time()
+    body = json.dumps({"text": q, "lang": "fr"})
+    r = subprocess.run(["curl", "-s", "-A", UA, "--max-time", "30", "-H", "Content-Type: application/json",
+                        "-H", "X-Requested-With: XMLHttpRequest", "--data-binary", "@-",
+                        "https://guide.benshi.fr/api/search"], input=body.encode(), capture_output=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"curl {r.returncode}")
+    out = []
+    for card in json.loads(r.stdout.decode("utf-8", "replace")).get("movies", []):
+        href = re.search(r'href="\s*(/films/[^\s"]+)', card)
+        title = re.search(r'film-card__title[^>]*>\s*(.*?)\s*</h3>', card, re.S)
+        age = re.search(r"partir de (\d+) ans?", card)
+        if href and title:
+            out.append((htmlmod.unescape(re.sub(r"<[^>]+>", "", title.group(1))).strip(),
+                        "https://guide.benshi.fr" + href.group(1), int(age.group(1)) if age else None))
+    return out
+
+
+NUM_FR = {"2": "deux", "3": "trois", "4": "quatre", "5": "cinq", "7": "sept", "10": "dix", "12": "douze", "101": "cent un"}
+
+
+def benshi_match(title, year=None, original=None):
+    base = re.sub(r"\s*\(.*?\)\s*", " ", title).strip()
+    variants = {norm(t) for t in (title, base, original) if t}
+    variants |= {re.sub(r"\b\d+\b", lambda m: NUM_FR.get(m.group(0), m.group(0)), v) for v in variants}
+    words = sorted((w for w in norm(base).split() if w not in STOP), key=len, reverse=True)
+    queries = [base] + ([" ".join(words[:2])] if len(words) > 2 else [])
+    for q in queries:
+        for t, u, age in benshi_search(q):
+            if age is not None and max(SequenceMatcher(None, v, norm(t)).ratio() for v in variants) >= 0.92:
+                by = benshi_year(u)
+                if year and by and abs(by - year) > 2:
+                    continue  # même titre, autre film (ex. « Bambi » 2013 ≠ Bambi 1942)
+                return {"age": age, "url": u, "title": t, "year": by}
+    return {"age": None, "url": None}
+
+
+def benshi_year(url):
+    wait = _bl[0] + BENSHI_INTERVAL - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    _bl[0] = time.time()
+    r = subprocess.run(["curl", "-s", "-A", UA, "--max-time", "30", url], capture_output=True)
+    t = r.stdout.decode("utf-8", "replace")
+    m = re.search(r"\|\s*(?:<[^>]+>\s*)*(?:\d+h\d*|\d+\s*min)\s*(?:<[^>]+>\s*)*\|\s*(?:<[^>]+>\s*)*((?:19|20)\d\d)\b", t)
+    if not m:
+        txt = re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)))
+        m = re.search(r"\|\s*(?:\d+h\d*|\d+\s*min)\s*\|\s*((?:19|20)\d\d)\b", txt)
+    return int(m.group(1)) if m else None
+
+
+def benshi_candidate(f):
+    """Benshi ne référence que des films pour enfants : inutile de chercher les -12/-16/-18."""
+    return f.get("age") not in ("-12", "-16", "-18") and "Horreur" not in (f.get("genres") or [])
+
+# ---------------------------------------------------------------- assemblage
+
+
+def main():
+    print("Catalogues…", flush=True)
+    raw = []
+    for pk in ("art", "tf1", "sxp"):
+        raw += fetch_justwatch(pk)
+    raw += fetch_francetv()
+
+    # fusion : un film peut être sur plusieurs plateformes
+    merged = {}
+    for f in raw:
+        key = (norm(f["title"]), f["year"])
+        m = merged.get(key)
+        if not m:
+            # même titre sans année connue d'un côté
+            alt = next((k for k in merged if k[0] == key[0] and (k[1] is None or f["year"] is None)), None)
+            m = merged.get(alt) if alt else None
+        if not m:
+            m = {k: f.get(k) for k in ("title", "original", "year", "runtime", "poster", "imdb")}
+            m["offers"] = []
+            merged[key] = m
+        m["year"] = m["year"] or f["year"]
+        m["poster"] = m["poster"] or f["poster"]
+        m["imdb"] = m["imdb"] or f["imdb"]
+        m["original"] = m.get("original") or f.get("original")
+        for k in ("director", "age", "runtime"):
+            m[k] = m.get(k) or f.get(k)
+        m["genres"] = m.get("genres") or f.get("genres") or []
+        if f["platform"] not in [o["p"] for o in m["offers"]]:
+            m["offers"].append({"p": f["platform"], "url": f["url"], "until": f.get("until")})
+    films = list(merged.values())
+    print(f"{len(films)} films uniques", flush=True)
+
+    cache_path = HERE / "sc_cache.json"
+    cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() and "--rafraichir" not in sys.argv else {}
+    if cache:
+        print("Mise à jour des notes déjà connues…", flush=True)
+        n = sc_refresh(cache)
+        print(f"  {n} fiches SensCritique rafraîchies", flush=True)
+
+    def lookup(f):
+        k = f"{norm(f['title'])}|{f['year']}"
+        if k not in cache:
+            try:
+                cache[k] = sc_match(f["title"], f["year"], f.get("original"))
+            except Exception as e:  # noqa: BLE001
+                print("  SC erreur:", f["title"], e, file=sys.stderr)
+                return f, {"id": None, "rating": None, "url": None}
+        return f, cache[k]
+
+    todo = [f for f in films if f"{norm(f['title'])}|{f['year']}" not in cache]
+    print(f"Notes SensCritique… {len(films) - len(todo)} en cache, {len(todo)} à chercher"
+          f" (~{round(len(todo) * SC_INTERVAL * 1.3 / 60)} min)", flush=True)
+    for i, f in enumerate(todo, 1):
+        lookup(f)
+        if i % 100 == 0:
+            print(f"  {i}/{len(todo)}", flush=True)
+            cache_path.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+    cache_path.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+    for f in films:
+        f["sc"] = cache.get(f"{norm(f['title'])}|{f['year']}", {"id": None, "rating": None, "url": None})
+        if not f.get("genres") and f["sc"].get("genres"):
+            f["genres"] = f["sc"]["genres"][:3]
+        f["genres"] = clean_genres(f.get("genres"))
+        f.pop("poster", None)
+
+    if "--sans-benshi" not in sys.argv:
+        bpath = HERE / "benshi_cache.json"
+        bcache = json.loads(bpath.read_text(encoding="utf-8")) if bpath.exists() else {}
+        btodo = [f for f in films if benshi_candidate(f) and f"{norm(f['title'])}|{f['year']}" not in bcache]
+        print(f"Âges Benshi… {len(btodo)} films à chercher (~{round(len(btodo) * 1.3 * BENSHI_INTERVAL / 60)} min)", flush=True)
+        for i, f in enumerate(btodo, 1):
+            try:
+                bcache[f"{norm(f['title'])}|{f['year']}"] = benshi_match(f["title"], f["year"], f.get("original"))
+            except Exception as e:  # noqa: BLE001
+                print("  Benshi erreur:", f["title"], e, file=sys.stderr)
+            if i % 100 == 0:
+                print(f"  {i}/{len(btodo)}", flush=True)
+                bpath.write_text(json.dumps(bcache, ensure_ascii=False), encoding="utf-8")
+        bpath.write_text(json.dumps(bcache, ensure_ascii=False), encoding="utf-8")
+        for f in films:
+            b = bcache.get(f"{norm(f['title'])}|{f['year']}") or {}
+            if b.get("age") is not None:
+                f["benshi"] = b
+
+    for f in films:
+        f.pop("original", None)
+
+    films.sort(key=lambda f: (f["sc"]["rating"] is None, -(f["sc"]["rating"] or 0), f["title"]))
+    data = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "platforms": PLATFORMS, "films": films}
+    (HERE / "films.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    tpl = (HERE / "template.html").read_text(encoding="utf-8")
+    html = tpl.replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
+    (HERE / "index.html").write_text(html, encoding="utf-8")
+    rated = sum(1 for f in films if f["sc"]["rating"] is not None)
+    print(f"OK : {len(films)} films, {rated} notés -> index.html")
+
+
+if __name__ == "__main__":
+    main()

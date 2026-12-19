@@ -1,0 +1,94 @@
+name: Mise à jour quotidienne
+
+on:
+  schedule:
+    # GitHub ne connaît que l'heure UTC : on se déclenche à 5h et 6h UTC
+    # et on ne garde que le passage qui tombe à 7h heure de Paris (hiver comme été).
+    - cron: "0 5 * * *"
+    - cron: "0 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Heure de Paris
+        id: when
+        run: |
+          h=$(TZ=Europe/Paris date +%H)
+          echo "Heure à Paris : $h"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$h" != "07" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.when.outputs.run == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.when.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Dépendances
+        if: steps.when.outputs.run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Films gratuits en VOD
+        if: steps.when.outputs.run == 'true'
+        continue-on-error: true
+        timeout-minutes: 75
+        env:
+          PYTHONIOENCODING: utf-8
+          PYTHONUNBUFFERED: "1"
+        run: python collect.py
+
+      - name: Séances à Paris
+        if: steps.when.outputs.run == 'true'
+        continue-on-error: true
+        timeout-minutes: 60
+        env:
+          PYTHONIOENCODING: utf-8
+          PYTHONUNBUFFERED: "1"
+        run: python collect_cinema.py
+
+      - name: Pages
+        if: steps.when.outputs.run == 'true'
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python build.py
+
+      - name: Enregistrer données et caches
+        if: steps.when.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add films.json cinema.json sc_cache.json benshi_cache.json allocine_cache.json
+          git diff --cached --quiet || git commit -m "Données du $(TZ=Europe/Paris date +%d/%m/%Y)"
+          git push
+
+      - uses: actions/configure-pages@v5
+        if: steps.when.outputs.run == 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.when.outputs.run == 'true'
+        with:
+          path: publication
+
+      - id: deploy
+        if: steps.when.outputs.run == 'true'
+        uses: actions/deploy-pages@v4

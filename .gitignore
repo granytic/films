@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+run.log
+.claude/
+publication/
+/index.html
+/cinema.html

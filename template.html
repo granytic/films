@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Films gratuits notés</title>
+<meta name="claude:search" content="Liste des films disponibles gratuitement en replay sur ARTE, TF1+, M6+ et france.tv, chacun avec sa note SensCritique, son nombre de votants, son genre, son réalisateur, sa durée, l'âge conseillé par Benshi et la classification CSA, classés de la meilleure à la moins bonne note. On filtre par plateforme, genre, âge, note ou nombre de votants, et chaque film renvoie vers la plateforme et sa fiche SensCritique. Présentation façon programme de cinéma, bandeau rouge velours et palmarès en colonnes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a ciné-club programme you consult before the evening
+   IDEA the printed programme of a repertory cinema, a palmarès ranked by grade
+   PICTURE the ranked list itself, each grade set big like a marquee number
+   COLOUR velvet red band, white paper, ink; platforms keep their own colours
+   TYPE Big Shoulders Display (marquee lettering) + Instrument Sans
+   LAYOUT red band with title and platform counters, controls row, then ranked rows; on phone rows stack */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140d0e);--ink:light-dark(#1b1214,#f3ecec);--mute:light-dark(#6c5d60,#ad9ea0);--line:light-dark(#eadfe0,#2e2224);--red:#b1121f;--red2:light-dark(#fbe9ea,#2a1214);--card:light-dark(#fff,#1b1214);--hi:light-dark(#0b7a3e,#3fd283);--mid:light-dark(#7a6a12,#d6c25a);--lo:light-dark(#8a7c7e,#8a7c7e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--red);color:#fff;padding-top:clamp(24px,4vw,48px);padding-bottom:22px;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.09) 0 2px,transparent 2px 22px)}
+h1{font:800 clamp(34px,6vw,58px)/1.02 "Big Shoulders Display",Impact,sans-serif;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.nav{display:inline-block;color:#ffd6d9;font-size:14px;margin-bottom:10px;text-decoration:none;border-bottom:1px solid rgba(255,214,217,.45)}
+.nav:hover{color:#fff}
+.sub{margin:0 0 18px;color:#ffe3e5;max-width:62ch}
+.plats{display:flex;flex-wrap:wrap;gap:10px}
+.plat{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 14px 6px 8px;border-radius:999px;border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:600 15px "Instrument Sans",sans-serif;cursor:pointer}
+.plat[aria-pressed=true]{background:#fff;color:#1b1214;border-color:#fff}
+.plat:focus-visible,.ctl:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+.dot{width:22px;height:22px;border-radius:50%;display:inline-block;flex:none}
+.plat b{font-variant-numeric:tabular-nums;font-weight:600;opacity:.75}
+.tools{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding-top:12px;padding-bottom:12px}
+.tools .wrap{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.ctl{font:16px "Instrument Sans",sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px}
+#q{flex:1 1 240px}
+label.rng{display:flex;align-items:center;gap:10px;font-weight:500;white-space:nowrap}
+input[type=range]{accent-color:var(--red);width:150px;height:44px}
+label.chk{display:flex;align-items:center;gap:8px;white-space:nowrap;min-height:44px;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--red)}
+.count{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+main{padding-top:8px;padding-bottom:48px}
+ol{list-style:none;margin:0;padding:0}
+li.f{display:grid;grid-template-columns:3.2em 5.6em minmax(0,1fr) auto;gap:4px 18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.rk{color:var(--mute);font-variant-numeric:tabular-nums;text-align:right;font-size:14px}
+.note{font:800 40px/1 "Big Shoulders Display",Impact,sans-serif;text-align:center;font-variant-numeric:tabular-nums;text-decoration:none;color:var(--lo)}
+.note.h{color:var(--hi)}.note.m{color:var(--mid)}
+.note small{display:block;font:500 12px "Instrument Sans",sans-serif;color:var(--mute);margin-top:4px;white-space:nowrap}
+.t{font-weight:600;font-size:18px;line-height:1.25;margin:0}
+.meta{color:var(--mute);font-size:14px;margin-top:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:13px;padding:2px 9px;border-radius:999px;background:var(--red2);color:var(--ink);white-space:nowrap}
+.age{font-size:13px;font-weight:600;padding:1px 7px;border-radius:5px;border:1.5px solid currentColor;white-space:nowrap}
+.bs{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;background:#ffd84d;color:#3a2a00;text-decoration:none;white-space:nowrap}
+.bs:hover{filter:brightness(1.05)}
+.age.a0{color:var(--hi)}.age.a10,.age.a12{color:#c27a00}.age.a16,.age.a18{color:var(--red)}
+.go{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.go a{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 14px;border-radius:999px;color:#fff;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.go a:hover{filter:brightness(1.12)}
+.empty{padding:48px 0;color:var(--mute);text-align:center}
+.more{display:block;margin:24px auto 0;min-height:44px;padding:10px 26px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--ink);font:600 16px "Instrument Sans",sans-serif;cursor:pointer}
+.more[hidden]{display:none}
+footer{color:var(--mute);font-size:14px;padding-bottom:32px}
+footer p{margin:4px 0;max-width:80ch}
+@media(max-width:640px){
+ li.f{grid-template-columns:4em minmax(0,1fr);grid-template-areas:"n t" "n g";gap:6px 14px}
+ .rk{display:none}.note{grid-area:n;font-size:34px}.info{grid-area:t}.go{grid-area:g;justify-content:flex-start}
+ .count{margin-left:0}
+ input[type=range]{width:120px}
+}
+@media(prefers-reduced-motion:no-preference){li.f{animation:in .35s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <a class="nav" href="cinema.html">Séances au cinéma à Paris →</a>
+  <h1>Les films gratuits du moment, classés par note</h1>
+  <p class="sub" id="sub">ARTE, TF1+, M6+ et france.tv, croisés avec les notes SensCritique.</p>
+  <div class="plats" id="plats" role="group" aria-label="Plateformes"></div>
+ </div>
+</header>
+<div class="tools band">
+ <div class="wrap">
+  <input class="ctl" id="q" type="search" placeholder="Titre ou réalisateur…" aria-label="Rechercher un film">
+  <label class="rng" for="min">Note min. <input id="min" type="range" min="0" max="9" step="0.5" value="0"> <b id="minv">0</b></label>
+  <select class="ctl" id="genre" aria-label="Genre"><option value="">Tous les genres</option></select>
+  <select class="ctl" id="age" aria-label="Âge">
+   <option value="">Tous les âges</option>
+   <optgroup label="Âge conseillé Benshi">
+    <option value="b3">Enfant de 3 ans</option><option value="b4">Enfant de 4 ans</option><option value="b5">Enfant de 5 ans</option><option value="b6">Enfant de 6 ans</option><option value="b7">Enfant de 7 ans</option><option value="b8">Enfant de 8 ans</option><option value="b10">Enfant de 10 ans</option><option value="b12">Enfant de 12 ans et +</option>
+   </optgroup>
+   <optgroup label="Classification CSA">
+    <option value="c0">Tous publics</option><option value="c10">Jusqu'à -10</option><option value="c12">Jusqu'à -12</option><option value="c16">Jusqu'à -16</option>
+   </optgroup>
+  </select>
+  <select class="ctl" id="votes" aria-label="Nombre de votants minimum">
+   <option value="0">Votants : tous</option><option value="100">100 votants et +</option><option value="1000">1 000 votants et +</option><option value="10000">10 000 votants et +</option>
+  </select>
+  <label class="chk"><input id="unrated" type="checkbox"> Films sans note</label>
+  <span class="count" id="count">Chargement…</span>
+ </div>
+</div>
+<main class="band"><div class="wrap"><ol id="list"></ol><button class="more" id="more" hidden>Afficher plus</button></div></main>
+<footer class="band"><div class="wrap">
+ <p id="gen"></p>
+ <p>Âge conseillé : guide Benshi (films pour enfants uniquement). Sinon, classification officielle CSA (TP, -10, -12, -16, -18) indiquée par les plateformes, absente pour certains films. Genres : JustWatch ou france.tv, à défaut SensCritique.</p>
+ <p>Catalogues : JustWatch (ARTE, TF1+, M6+, offres gratuites ou avec pub) et l'API france.tv (rayon cinéma). Notes : moyenne des membres SensCritique ; la correspondance se fait par titre et année, quelques erreurs restent possibles.</p>
+</div></footer>
+<script>
+{
+const COL={art:"#e8501a",tf1:"#1d4ed8",sxp:"#7e22ce",ftv:"#0f766e"};
+const D=/*__DATA__*/null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+let data,films=[],active=new Set(),shown=150;
+const PAGE=150;
+const st=(()=>{try{return JSON.parse(localStorage.getItem("fgn")||"{}")}catch(e){return{}}})();
+const save=()=>{try{localStorage.setItem("fgn",JSON.stringify({p:[...active],min:$("min").value,u:$("unrated").checked,g:$("genre").value,a:$("age").value,v:$("votes").value}))}catch(e){}};
+
+function start(d){
+ data=d;films=d.films;
+ const keys=Object.keys(d.platforms);
+ active=new Set((st.p&&st.p.length?st.p:keys).filter(k=>keys.includes(k)));
+ if(st.min)$("min").value=st.min;
+ $("unrated").checked=!!st.u;
+ const n={};for(const f of films)for(const o of f.offers)n[o.p]=(n[o.p]||0)+1;
+ const gc={};for(const f of films)for(const x of f.genres||[])gc[x]=(gc[x]||0)+1;
+ $("genre").insertAdjacentHTML("beforeend",Object.keys(gc).sort((a,b)=>a.localeCompare(b,"fr")).map(x=>`<option value="${esc(x)}">${esc(x)} (${gc[x]})</option>`).join(""));
+ if(st.g&&gc[st.g])$("genre").value=st.g;if(st.a)$("age").value=st.a;if(st.v)$("votes").value=st.v;
+ $("plats").innerHTML=keys.map(k=>`<button class="plat" data-p="${esc(k)}" aria-pressed="${active.has(k)}"><span class="dot" style="background:${COL[k]||"#888"}"></span>${esc(d.platforms[k])} <b>${n[k]||0}</b></button>`).join("");
+ const rated=films.filter(f=>f.sc&&f.sc.rating!=null).length;
+ $("sub").textContent=`${films.length} films gratuits sur ARTE, TF1+, M6+ et france.tv, dont ${rated} notés sur SensCritique.`;
+ const g=d.generated.split(/[- :]/);
+ $("gen").textContent=`Données collectées le ${g[2]}/${g[1]}/${g[0]} à ${g[3]}h${g[4]}.`;
+ render();
+}
+
+function filtered(){
+ const q=norm($("q").value.trim()),min=+$("min").value,u=$("unrated").checked,g=$("genre").value,af=$("age").value,vmin=+$("votes").value;
+ return films.filter(f=>{
+  if(!f.offers.some(o=>active.has(o.p)))return false;
+  const r=f.sc&&f.sc.rating;
+  if(r==null){if(!u)return false}else if(r<min||(f.sc.votes||0)<vmin)return false;
+  if(g&&!(f.genres||[]).includes(g))return false;
+  if(af[0]==="b"){if(!f.benshi||f.benshi.age>+af.slice(1))return false}
+  else if(af[0]==="c"){const a=f.age==="TP"?0:f.age?+f.age.slice(1):null;if(a==null||a>+af.slice(1))return false}
+  if(q&&!norm(f.title+" "+(f.director||"")+" "+(f.sc&&f.sc.scTitle||"")).includes(q))return false;
+  return true;
+ });
+}
+
+function row(f,i){
+ const r=f.sc&&f.sc.rating;
+ const cls=r==null?"":r>=7.5?"h":r>=6.5?"m":"";
+ const note=r==null?"–":r.toFixed(1).replace(".",",");
+ const v=f.sc&&f.sc.votes;
+ const vtxt=v==null?"SensCritique":`${v.toLocaleString("fr-FR")} vote${v>1?"s":""}`;
+ const noteEl=f.sc&&f.sc.url?`<a class="note ${cls}" href="${esc(f.sc.url)}" target="_blank" rel="noopener" title="Fiche SensCritique">${note}<small>${esc(vtxt)}</small></a>`:`<span class="note">${note}<small>non trouvé</small></span>`;
+ const dur=f.runtime?(f.runtime>=60?`${Math.floor(f.runtime/60)} h ${String(f.runtime%60).padStart(2,"0")}`:`${f.runtime} min`):"";
+ const meta=[f.year,f.director?`de ${f.director}`:"",dur].filter(Boolean).map(esc).join(" · ");
+ const age=f.age?`<span class="age a${f.age==="TP"?0:esc(f.age.slice(1))}" title="Classification CSA">${f.age==="TP"?"Tous publics":esc(f.age)+" ans"}</span>`:"";
+ const bs=f.benshi?`<a class="bs" href="${esc(f.benshi.url)}" target="_blank" rel="noopener" title="Âge conseillé par Benshi">Benshi : dès ${esc(f.benshi.age)} ans</a>`:"";
+ const tags=bs+(f.genres||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`).join("")+age;
+ const go=f.offers.filter(o=>active.has(o.p)).map(o=>`<a href="${esc(o.url)}" target="_blank" rel="noopener" style="background:${COL[o.p]||"#555"}">▶ ${esc(data.platforms[o.p])}</a>`).join("");
+ return `<li class="f"><span class="rk">${i+1}</span>${noteEl}<div class="info"><p class="t">${esc(f.title)}</p><div class="meta">${meta}</div>${tags?`<div class="tags">${tags}</div>`:""}</div><div class="go">${go}</div></li>`;
+}
+
+function render(){
+ const list=filtered();
+ $("count").textContent=`${list.length} film${list.length>1?"s":""}`;
+ $("list").innerHTML=list.length?list.slice(0,shown).map(row).join(""):`<li class="empty">Aucun film ne correspond à ces filtres.</li>`;
+ $("more").hidden=list.length<=shown;
+ $("more").textContent=`Afficher plus (${Math.max(0,list.length-shown)} restants)`;
+ $("minv").textContent=String($("min").value).replace(".",",");
+}
+
+$("plats").addEventListener("click",e=>{
+ const b=e.target.closest(".plat");if(!b)return;
+ const p=b.dataset.p;
+ if(active.has(p)&&active.size>1)active.delete(p);else active.add(p);
+ b.setAttribute("aria-pressed",active.has(p));
+ for(const x of document.querySelectorAll(".plat"))x.setAttribute("aria-pressed",active.has(x.dataset.p));
+ shown=PAGE;save();render();
+});
+$("q").addEventListener("input",()=>{shown=PAGE;render()});
+$("min").addEventListener("input",()=>{shown=PAGE;save();render()});
+for(const id of ["unrated","genre","age","votes"])$(id).addEventListener("change",()=>{shown=PAGE;save();render()});
+$("more").addEventListener("click",()=>{shown+=PAGE;render()});
+
+if(D)start(D);
+else fetch("films.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(start).catch(()=>{$("count").textContent="Données introuvables";$("list").innerHTML=`<li class="empty">Impossible de charger films.json.</li>`});
+}
+</script>
+</body>
+</html>
