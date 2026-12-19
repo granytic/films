@@ -16,7 +16,6 @@ import re
 import subprocess
 import sys
 import time
-from datetime import datetime
 from pathlib import Path
 
 import collect
@@ -241,7 +240,7 @@ def main():
         f.pop("original", None)
         f.pop("release", None)
     films.sort(key=lambda f: (f["sc"].get("rating") is None, -(f["sc"].get("rating") or 0), f["title"]))
-    data = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"),
+    data = {"generated": collect.paris_now(),
             "theaters": {t["id"]: {k: t[k] for k in ("name", "address", "arr")} for t in theaters},
             "films": films}
     save("cinema.json", data)

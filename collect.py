@@ -32,6 +32,15 @@ PLATFORMS = {
 
 # ---------------------------------------------------------------- utilitaires
 
+def paris_now():
+    """Heure de Paris, y compris sur les serveurs GitHub (qui sont en UTC)."""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("Europe/Paris")).strftime("%Y-%m-%d %H:%M")
+    except Exception:  # noqa: BLE001  (Windows sans base de fuseaux : heure locale)
+        return datetime.now().strftime("%Y-%m-%d %H:%M")
+
+
 def norm(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     s = re.sub(r"&", " et ", s)
@@ -447,7 +456,7 @@ def main():
         f.pop("original", None)
 
     films.sort(key=lambda f: (f["sc"]["rating"] is None, -(f["sc"]["rating"] or 0), f["title"]))
-    data = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "platforms": PLATFORMS, "films": films}
+    data = {"generated": paris_now(), "platforms": PLATFORMS, "films": films}
     (HERE / "films.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
