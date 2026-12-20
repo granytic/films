@@ -271,15 +271,48 @@ def fetch_francetv():
 
 # ---------------------------------------------------------------- SensCritique
 
+SC_FIELDS = "id title originalTitle url rating yearOfProduction dateRelease universe stats{ ratingCount } genresInfos{ label }"
 SC_Q = """query S($query:String,$limit:Int){ searchProductExplorer(query:$query, limit:$limit, offset:0){
-  items{ id title originalTitle url rating yearOfProduction dateRelease universe
-    stats{ ratingCount } genresInfos{ label } } } }"""
+  items{ %s } } }"""
+# Réalisateurs des fiches SensCritique, pour départager les homonymes (« La Guerre des otages » de 1979).
+# Si SensCritique refuse ce champ, on s'en passe (SC_DIRS[0] passe à False) et tout fonctionne comme avant.
+SC_DIRS = [True]
+SC_DIR_FIELD = " directors{ name }"
+
+
+def sc_post(build):
+    """Requête SensCritique, avec les réalisateurs si possible, sinon sans."""
+    payload = build(SC_DIR_FIELD if SC_DIRS[0] else "")
+    j = post_json("https://apollo.senscritique.com/", payload, SC_H, throttle=True)
+    if SC_DIRS[0] and (j or {}).get("errors") and "director" in json.dumps(j["errors"]).lower():
+        print("  SensCritique ne fournit pas les réalisateurs : vérification par réalisateur désactivée", file=sys.stderr)
+        SC_DIRS[0] = False
+        j = post_json("https://apollo.senscritique.com/", build(""), SC_H, throttle=True)
+    return j or {}
+
+
+def dir_names(v):
+    """Liste de noms de réalisateurs, depuis « A, B » ou une liste de {name}."""
+    if not v:
+        return []
+    if isinstance(v, str):
+        return [x.strip() for x in v.split(",") if x.strip()]
+    return [d.get("name") if isinstance(d, dict) else d for d in v if d]
+
+
+def same_director(a, b):
+    """True / False si on peut comparer les réalisateurs (par nom de famille), None sinon."""
+    sa = {norm(n).split()[-1] for n in dir_names(a) if norm(n)}
+    sb = {norm(n).split()[-1] for n in dir_names(b) if norm(n)}
+    if not sa or not sb:
+        return None
+    return bool(sa & sb)
 SC_H = {"Origin": "https://www.senscritique.com", "Referer": "https://www.senscritique.com/"}
 
 
 def sc_search(title):
-    j = post_json("https://apollo.senscritique.com/", {"query": SC_Q, "variables": {"query": title, "limit": 12}}, SC_H, throttle=True)
-    return [i for i in (j or {}).get("data", {}).get("searchProductExplorer", {}).get("items", []) if i.get("universe") == 1]
+    j = sc_post(lambda extra: {"query": SC_Q % (SC_FIELDS + extra), "variables": {"query": title, "limit": 12}})
+    return [i for i in ((j.get("data") or {}).get("searchProductExplorer") or {}).get("items", []) if i.get("universe") == 1]
 
 
 def title_sim(a, b):
@@ -323,7 +356,7 @@ def _score(c, variants, year):
     return sim * ys
 
 
-def sc_match(title, year, original=None):
+def sc_match(title, year, original=None, director=None):
     base = re.sub(r"\s*\(.*?\)\s*", " ", title).strip()
     variants = {norm(t) for t in (title, base, original) if t}
     variants |= {re.sub(r"\b\d+\b", lambda m: NUM_FR.get(m.group(0), m.group(0)), v) for v in variants}
@@ -332,6 +365,11 @@ def sc_match(title, year, original=None):
     for q in queries:
         for c in sc_search(q):
             s = _score(c, variants, year)
+            same = same_director(director, c.get("directors"))
+            if same is False:
+                continue  # homonyme : autre réalisateur
+            if same:
+                s *= 1.1
             if s > best_score:
                 best, best_score = c, s
         if best_score >= 0.85:
@@ -339,7 +377,8 @@ def sc_match(title, year, original=None):
     if best and best_score >= 0.6:
         return {"id": best["id"], "rating": best.get("rating"), "url": "https://www.senscritique.com" + best["url"],
                 "scTitle": best["title"], "votes": (best.get("stats") or {}).get("ratingCount"),
-                "genres": [g["label"] for g in best.get("genresInfos") or [] if g.get("label")]}
+                "genres": [g["label"] for g in best.get("genresInfos") or [] if g.get("label")],
+                "dirs": dir_names(best.get("directors"))}
     return {"id": None, "rating": None, "url": None}
 
 def sc_refresh(cache, batch=30):
@@ -348,9 +387,11 @@ def sc_refresh(cache, batch=30):
     fresh = {}
     for i in range(0, len(ids), batch):
         chunk = ids[i:i + batch]
-        q = "{ " + " ".join(f"p{x}:product(id:{x}){{ id rating stats{{ ratingCount }} genresInfos{{ label }} }}" for x in chunk) + " }"
+        def build(extra, chunk=chunk):
+            return {"query": "{ " + " ".join(f"p{x}:product(id:{x}){{ id rating stats{{ ratingCount }} genresInfos{{ label }}{extra} }}"
+                                             for x in chunk) + " }"}
         try:
-            j = post_json("https://apollo.senscritique.com/", {"query": q}, SC_H, throttle=True)
+            j = sc_post(build)
         except Exception as e:  # noqa: BLE001
             print("  rafraîchissement SensCritique impossible :", e, file=sys.stderr)
             return 0
@@ -367,6 +408,8 @@ def sc_refresh(cache, batch=30):
             v["rating"] = p.get("rating")
             v["votes"] = (p.get("stats") or {}).get("ratingCount")
             v["genres"] = [g["label"] for g in p.get("genresInfos") or [] if g.get("label")]
+            if p.get("directors"):
+                v["dirs"] = dir_names(p["directors"])
     return len(fresh)
 
 GENRE_MAP = {"Comédie Romantique": "Romance", "Thriller": "Mystère & Thriller", "Crime & Thriller": "Policier",
@@ -538,12 +581,17 @@ def main():
         k = f"{norm(f['title'])}|{f['year']}"
         if k not in cache:
             try:
-                cache[k] = sc_match(f["title"], f["year"], f.get("original"))
+                cache[k] = sc_match(f["title"], f["year"], f.get("original"), f.get("director"))
             except Exception as e:  # noqa: BLE001
                 print("  SC erreur:", f["title"], e, file=sys.stderr)
                 return f, {"id": None, "rating": None, "url": None}
         return f, cache[k]
 
+    # rapprochement contredit par le réalisateur (homonyme) : on cherche de nouveau
+    wrong = [f for f in films if same_director(f.get("director"), cache.get(f"{norm(f['title'])}|{f['year']}", {}).get("dirs")) is False]
+    for f in wrong:
+        print(f"  Mauvais rapprochement corrigé : {f['title']} ({f['year']}, {f.get('director')})", flush=True)
+        del cache[f"{norm(f['title'])}|{f['year']}"]
     # un film resté sans note dont on vient d'apprendre le titre original est recherché de nouveau
     for k in new_orig:
         if k in cache and not cache[k].get("id"):

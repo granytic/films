@@ -201,13 +201,17 @@ def main():
 
     # SensCritique (même cache que collect.py)
     cache = load("sc_cache.json")
+    for f in films:  # homonyme d'un autre réalisateur : on cherche de nouveau
+        k = f"{norm(f['title'])}|{f['year']}"
+        if collect.same_director(f.get("director"), cache.get(k, {}).get("dirs")) is False:
+            del cache[k]
     todo = [f for f in films if f"{norm(f['title'])}|{f['year']}" not in cache]
     print(f"Notes SensCritique… {len(films) - len(todo)} en cache, {len(todo)} à chercher", flush=True)
     for i, f in enumerate(todo, 1):
         try:
-            r = collect.sc_match(f["title"], f["year"], f.get("original"))
+            r = collect.sc_match(f["title"], f["year"], f.get("original"), f.get("director"))
             if not r.get("id") and f.get("release"):  # ressortie : l'année AlloCiné peut être celle de la reprise
-                r = collect.sc_match(f["title"], None, f.get("original"))
+                r = collect.sc_match(f["title"], None, f.get("original"), f.get("director"))
             cache[f"{norm(f['title'])}|{f['year']}"] = r
         except Exception as e:  # noqa: BLE001
             print("  SC erreur:", f["title"], e, file=sys.stderr)
