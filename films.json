@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 16:57",
+ "generated": "2026-12-20 18:04",
  "platforms": {
   "art": "ARTE",
   "tf1": "TF1+",
@@ -90,6 +90,35 @@
     "votes": 302,
     "genres": [
      "Société"
+    ]
+   }
+  },
+  {
+   "title": "\"Dune\" de Jodorowsky",
+   "year": 2013,
+   "runtime": 86,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/9180976-dune-de-jodorowsky.html",
+     "until": 1811732400
+    }
+   ],
+   "director": "Frank Pavich",
+   "age": "-12",
+   "genres": [
+    "Making-of"
+   ],
+   "sc": {
+    "id": 8804040,
+    "rating": 7.9,
+    "url": "https://www.senscritique.com/film/jodorowsky_s_dune/8804040",
+    "scTitle": "Jodorowsky's Dune",
+    "votes": 11429,
+    "genres": [
+     "Cinéma",
+     "Making-of"
     ]
    }
   },
@@ -1801,7 +1830,7 @@
     "rating": 7.1,
     "url": "https://www.senscritique.com/film/la_jeune_fille_qui_pleurait_des_perles/115919884",
     "scTitle": "La jeune fille qui pleurait des perles",
-    "votes": 344,
+    "votes": 345,
     "genres": [
      "Drame"
     ]
@@ -4601,7 +4630,7 @@
     "rating": 6.5,
     "url": "https://www.senscritique.com/film/confession_d_une_pecheresse/1324690",
     "scTitle": "Confession d'une pécheresse",
-    "votes": 38,
+    "votes": 39,
     "genres": [
      "Drame",
      "Romance"
@@ -13705,7 +13734,7 @@
     "rating": 5.3,
     "url": "https://www.senscritique.com/film/a_l_ombre_des_regards/39756191",
     "scTitle": "À l'ombre des regards",
-    "votes": 82,
+    "votes": 83,
     "genres": [
      "Drame",
      "Romance"
@@ -27121,27 +27150,6 @@
    }
   },
   {
-   "title": "\"Dune\" de Jodorowsky",
-   "year": 2013,
-   "runtime": 86,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/9180976-dune-de-jodorowsky.html",
-     "until": 1811732400
-    }
-   ],
-   "director": "Frank Pavich",
-   "age": "-12",
-   "genres": [],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null
-   }
-  },
-  {
    "title": "#Horror",
    "year": 2015,
    "runtime": 97,
@@ -39956,9 +39964,14 @@
     "Comédie"
    ],
    "sc": {
-    "id": null,
+    "id": 127343203,
     "rating": null,
-    "url": null
+    "url": "https://www.senscritique.com/film/die_goldenen_jahre/127343203",
+    "scTitle": "Die Goldenen Jahre",
+    "votes": 4,
+    "genres": [
+     "Comédie dramatique"
+    ]
    }
   },
   {
@@ -49305,7 +49318,7 @@
     "rating": null,
     "url": "https://www.senscritique.com/film/un_automne_a_deux/79364676",
     "scTitle": "Un automne à deux",
-    "votes": 10,
+    "votes": 11,
     "genres": [
      "Romance"
     ]
