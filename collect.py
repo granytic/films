@@ -570,8 +570,11 @@ def main():
         key = (norm(f["title"]), f["year"])
         m = merged.get(key)
         if not m:
-            # même titre sans année connue d'un côté
-            alt = next((k for k in merged if k[0] == key[0] and (k[1] is None or f["year"] is None)), None)
+            # même titre sans année connue d'un côté, ou à un an près avec le même réalisateur
+            # (« Rester vertical » : 2016 chez ARTE et TF1, 2015 chez france.tv)
+            alt = next((k for k in merged if k[0] == key[0] and (
+                k[1] is None or f["year"] is None
+                or (abs(k[1] - f["year"]) <= 1 and same_director(merged[k].get("director"), f.get("director"))))), None)
             m = merged.get(alt) if alt else None
         if not m:
             m = {k: f.get(k) for k in ("title", "original", "year", "runtime", "poster", "imdb")}
