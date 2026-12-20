@@ -102,6 +102,34 @@ JW_Q = """query($after:String,$pk:[String!]){
     } } } }"""
 
 
+JW_SEARCH_Q = """query($q:String!){
+  popularTitles(country:FR, first:5, filter:{objectTypes:[MOVIE], searchQuery:$q}){
+    edges{ node{ content(country:FR, language:"fr"){ title originalTitle originalReleaseYear } } } } }"""
+
+
+def jw_original(title, year):
+    """Titre original d'un film connu seulement par son titre français (france.tv).
+    Recherche JustWatch ; on garde le premier résultat dont le titre français a les mêmes mots
+    (ou en contient tous les mots) et de la même année (±1) ; sans année, les mêmes mots exactement."""
+    q = re.sub(r"[\"«»“”]", " ", title).strip()
+    j = post_json("https://apis.justwatch.com/graphql", {"query": JW_SEARCH_Q, "variables": {"q": q}}, tries=3)
+    for e in (j.get("data") or {}).get("popularTitles", {}).get("edges", []):
+        c = e["node"]["content"]
+        y = c.get("originalReleaseYear")
+        # mots du titre (sans les petits mots) : l'un des deux ensembles doit contenir l'autre
+        # (« Dune de Jodorowsky » / « Jodorowsky's Dune » oui, « Cercle des tricheuses » / « Cercle des neiges » non)
+        wa = {w for w in norm(title).split() if len(w) > 2}
+        wb = {w for w in norm(c.get("title")).split() if len(w) > 2}
+        same_words = bool(wa) and (wa == wb or (min(len(wa), len(wb)) >= 2 and (wa <= wb or wb <= wa)))
+        if year and y:
+            ok = same_words and abs(y - year) <= 1
+        else:  # sans année, il faut les mêmes mots, et au moins deux
+            ok = wa == wb and len(wa) >= 2
+        if ok:
+            return c.get("originalTitle") or ""
+    return ""
+
+
 def fetch_justwatch(pk):
     out, after = [], None
     while True:
@@ -418,6 +446,25 @@ def main():
     films = list(merged.values())
     print(f"{len(films)} films uniques", flush=True)
 
+    # titres originaux manquants (france.tv ne donne que le titre français)
+    ot_path = HERE / "titres_originaux.json"
+    otc = json.loads(ot_path.read_text(encoding="utf-8")) if ot_path.exists() else {}
+    new_orig = set()
+    missing = [f for f in films if not f.get("original")]
+    print(f"Titres originaux… {sum(1 for f in missing if norm(f['title']) + '|' + str(f['year']) not in otc)} à chercher", flush=True)
+    for f in missing:
+        k = f"{norm(f['title'])}|{f['year']}"
+        if k not in otc:
+            try:
+                otc[k] = jw_original(f["title"], f["year"])
+            except Exception as e:  # noqa: BLE001
+                print("  JustWatch erreur:", f["title"], e, file=sys.stderr)
+                continue
+            if otc[k] and norm(otc[k]) != norm(f["title"]):
+                new_orig.add(k)
+        f["original"] = otc[k] or None
+    ot_path.write_text(json.dumps(otc, ensure_ascii=False, indent=0), encoding="utf-8")
+
     cache_path = HERE / "sc_cache.json"
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() and "--rafraichir" not in sys.argv else {}
     if cache:
@@ -435,6 +482,10 @@ def main():
                 return f, {"id": None, "rating": None, "url": None}
         return f, cache[k]
 
+    # un film resté sans note dont on vient d'apprendre le titre original est recherché de nouveau
+    for k in new_orig:
+        if k in cache and not cache[k].get("id"):
+            del cache[k]
     todo = [f for f in films if f"{norm(f['title'])}|{f['year']}" not in cache]
     print(f"Notes SensCritique… {len(films) - len(todo)} en cache, {len(todo)} à chercher"
           f" (~{round(len(todo) * SC_INTERVAL * 1.3 / 60)} min)", flush=True)
