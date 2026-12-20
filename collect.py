@@ -6,6 +6,7 @@ Les correspondances SensCritique sont mises en cache dans sc_cache.json.
 """
 import html as htmlmod
 import json
+import os
 import re
 import subprocess
 import urllib.parse
@@ -114,27 +115,63 @@ JW_SEARCH_Q = """query($q:String!){
     edges{ node{ content(country:FR, language:"fr"){ title originalTitle originalReleaseYear } } } } }"""
 
 
+def same_film(title, year, cand_title, cand_year):
+    """Le candidat (titre français, année) désigne-t-il le même film ?
+    Mots du titre (sans les petits mots) : l'un des deux ensembles doit contenir l'autre
+    (« Dune de Jodorowsky » / « Jodorowsky's Dune » oui, « Cercle des tricheuses » / « Cercle des neiges » non),
+    et même année à un an près ; sans année, il faut exactement les mêmes mots, et au moins deux."""
+    wa = {w for w in norm(title).split() if len(w) > 2}
+    wb = {w for w in norm(cand_title).split() if len(w) > 2}
+    if year and cand_year:
+        same_words = bool(wa) and (wa == wb or (min(len(wa), len(wb)) >= 2 and (wa <= wb or wb <= wa)))
+        return same_words and abs(cand_year - year) <= 1
+    return wa == wb and len(wa) >= 2
+
+
+def search_query(title):
+    return re.sub(r"[\"«»“”]", " ", title).strip()
+
+
 def jw_original(title, year):
-    """Titre original d'un film connu seulement par son titre français (france.tv).
-    Recherche JustWatch ; on garde le premier résultat dont le titre français a les mêmes mots
-    (ou en contient tous les mots) et de la même année (±1) ; sans année, les mêmes mots exactement."""
-    q = re.sub(r"[\"«»“”]", " ", title).strip()
-    j = post_json("https://apis.justwatch.com/graphql", {"query": JW_SEARCH_Q, "variables": {"q": q}},
+    """Titre original d'un film connu seulement par son titre français (france.tv), via JustWatch."""
+    j = post_json("https://apis.justwatch.com/graphql", {"query": JW_SEARCH_Q, "variables": {"q": search_query(title)}},
                   tries=3, give_up_429=True)
     for e in (j.get("data") or {}).get("popularTitles", {}).get("edges", []):
         c = e["node"]["content"]
-        y = c.get("originalReleaseYear")
-        # mots du titre (sans les petits mots) : l'un des deux ensembles doit contenir l'autre
-        # (« Dune de Jodorowsky » / « Jodorowsky's Dune » oui, « Cercle des tricheuses » / « Cercle des neiges » non)
-        wa = {w for w in norm(title).split() if len(w) > 2}
-        wb = {w for w in norm(c.get("title")).split() if len(w) > 2}
-        same_words = bool(wa) and (wa == wb or (min(len(wa), len(wb)) >= 2 and (wa <= wb or wb <= wa)))
-        if year and y:
-            ok = same_words and abs(y - year) <= 1
-        else:  # sans année, il faut les mêmes mots, et au moins deux
-            ok = wa == wb and len(wa) >= 2
-        if ok:
+        if same_film(title, year, c.get("title"), c.get("originalReleaseYear")):
             return c.get("originalTitle") or ""
+    return ""
+
+
+TMDB_API = "https://api.themoviedb.org/3"
+
+
+def tmdb_original(title, year):
+    """Titre original via TMDb (themoviedb.org), en secours de JustWatch qui refuse la recherche depuis GitHub.
+    Clé à fournir dans la variable d'environnement TMDB_TOKEN : le « jeton d'accès en lecture » (long)
+    ou la « clé d'API » (courte) de https://www.themoviedb.org/settings/api. Sans clé, renvoie None."""
+    token = os.environ.get("TMDB_TOKEN", "").strip()
+    if not token:
+        return None
+    params = {"query": search_query(title), "language": "fr-FR", "include_adult": "false"}
+    headers = {"accept": "application/json"}
+    if len(token) > 40:
+        headers["Authorization"] = f"Bearer {token}"
+    else:
+        params["api_key"] = token
+    for i in range(3):
+        r = S.get(f"{TMDB_API}/search/movie", params=params, headers=headers, timeout=30)
+        if r.status_code == 429:
+            time.sleep(min(int(r.headers.get("retry-after") or 2), 10))
+            continue
+        r.raise_for_status()
+        break
+    else:
+        raise RateLimited("api.themoviedb.org refuse les requêtes (429)")
+    for c in r.json().get("results", [])[:7]:
+        y = int(c["release_date"][:4]) if c.get("release_date") else None
+        if same_film(title, year, c.get("title"), y):
+            return c.get("original_title") or ""
     return ""
 
 
@@ -457,21 +494,32 @@ def main():
     # titres originaux manquants (france.tv ne donne que le titre français)
     ot_path = HERE / "titres_originaux.json"
     otc = json.loads(ot_path.read_text(encoding="utf-8")) if ot_path.exists() else {}
-    new_orig = set()
+    new_orig, use_jw = set(), True
     missing = [f for f in films if not f.get("original")]
     print(f"Titres originaux… {sum(1 for f in missing if norm(f['title']) + '|' + str(f['year']) not in otc)} à chercher", flush=True)
     for f in missing:
         k = f"{norm(f['title'])}|{f['year']}"
         if k not in otc:
             try:
-                otc[k] = jw_original(f["title"], f["year"])
+                o = ""
+                if use_jw:
+                    try:
+                        o = jw_original(f["title"], f["year"])
+                    except RateLimited as e:
+                        # JustWatch refuse souvent la recherche depuis les serveurs de GitHub : TMDb prend le relais
+                        print(f"  {e} : on continue avec TMDb seul", flush=True)
+                        use_jw = False
+                if not o:
+                    t = tmdb_original(f["title"], f["year"])
+                    if t is None and not use_jw:
+                        continue  # ni JustWatch ni clé TMDb : cherché à un prochain passage
+                    o = t or ""
+                otc[k] = o
             except RateLimited as e:
-                # JustWatch refuse souvent la recherche depuis les serveurs de GitHub : on n'insiste pas,
-                # les titres manquants seront cherchés lors d'un prochain passage (ou depuis un PC)
                 print(f"  {e} : recherche des titres originaux interrompue", flush=True)
                 break
             except Exception as e:  # noqa: BLE001
-                print("  JustWatch erreur:", f["title"], e, file=sys.stderr)
+                print("  Titre original, erreur:", f["title"], e, file=sys.stderr)
                 continue
             if otc[k] and norm(otc[k]) != norm(f["title"]):
                 new_orig.add(k)
