@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 18:04",
+ "generated": "2026-12-20 18:52",
  "platforms": {
   "art": "ARTE",
   "tf1": "TF1+",
@@ -172,7 +172,7 @@
     "rating": 7.8,
     "url": "https://www.senscritique.com/film/incendies/406105",
     "scTitle": "Incendies",
-    "votes": 26845,
+    "votes": 26849,
     "genres": [
      "Drame"
     ]
@@ -923,7 +923,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/shanghai_blues/369179",
     "scTitle": "Shanghai Blues",
-    "votes": 577,
+    "votes": 578,
     "genres": [
      "Comédie",
      "Drame",
@@ -8001,7 +8001,7 @@
     "rating": 6,
     "url": "https://www.senscritique.com/film/l_ordre_des_medecins/31733281",
     "scTitle": "L'Ordre des médecins",
-    "votes": 765,
+    "votes": 766,
     "genres": [
      "Drame"
     ]
@@ -11712,7 +11712,7 @@
     "rating": 5.5,
     "url": "https://www.senscritique.com/film/abus_de_faiblesse/10618061",
     "scTitle": "Abus de faiblesse",
-    "votes": 529,
+    "votes": 530,
     "genres": [
      "Drame"
     ]
@@ -13447,7 +13447,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/les-aventures-de-flynn-carson-le-tresor-du-roi-salomon",
+     "url": "https://www.tf1.fr/tf1/les-aventures-de-flynn-carson-le-tresor-du-roi-salomon-372",
      "until": null
     }
    ],
@@ -23473,7 +23473,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/2012-ice-age",
+     "url": "https://www.tf1.fr/tf1/2012-lage-de-glace",
      "until": null
     }
    ],
@@ -31804,7 +31804,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/doomsday-meteor",
+     "url": "https://www.tf1.fr/tf1/doomsday-meteor-686",
      "until": null
     }
    ],
@@ -33002,7 +33002,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/gerta-et-le-monde-dechire-2-2",
+     "url": "https://www.tf1.fr/tf1/gerta-et-le-monde-dechire-1-2",
      "until": null
     }
    ],
@@ -37832,7 +37832,8 @@
    "director": "Clare Niederpruem",
    "age": null,
    "genres": [
-    "Drame"
+    "Drame",
+    "Romance"
    ],
    "sc": {
     "id": 140411601,
@@ -41328,7 +41329,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/ado-a-coacher-pere-a-seduire",
+     "url": "https://www.tf1.fr/tf1/ma-fille-sous-lemprise-de-son-petit-ami",
      "until": null
     }
    ],
@@ -43259,7 +43260,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/mefiez-vous-de-la-baby-sitter-362",
+     "url": "https://www.tf1.fr/tf1/mefiez-vous-de-la-baby-sitter",
      "until": null
     }
    ],
@@ -51794,7 +51795,7 @@
     "rating": null,
     "url": "https://www.senscritique.com/film/une_nouvelle_etoile_pour_noel/132126496",
     "scTitle": "Une nouvelle étoile pour Noël",
-    "votes": 4,
+    "votes": 5,
     "genres": [
      "Romance"
     ]
