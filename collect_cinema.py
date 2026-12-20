@@ -205,6 +205,7 @@ def main():
         k = f"{norm(f['title'])}|{f['year']}"
         if collect.same_director(f.get("director"), cache.get(k, {}).get("dirs")) is False:
             del cache[k]
+    collect.retry_misses(cache, [f"{norm(f['title'])}|{f['year']}" for f in films], limit=40)
     todo = [f for f in films if f"{norm(f['title'])}|{f['year']}" not in cache]
     print(f"Notes SensCritique… {len(films) - len(todo)} en cache, {len(todo)} à chercher", flush=True)
     for i, f in enumerate(todo, 1):

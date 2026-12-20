@@ -215,6 +215,27 @@ def ftv_slug(s):
     return norm(s).replace(" ", "-")
 
 
+def ftv_url(it):
+    """Adresse de la page du film. france.tv exige la bonne sous-catégorie dans le chemin
+    (/films/films-drame/…) : sinon il redirige vers la bonne page, ou vers un direct.
+    On essaie chaque sous-catégorie puis /films/, et on garde la page qui répond."""
+    slug = f"{it['id']}-{ftv_slug(it['title'])}.html"
+    paths = [sc["url_complete"].replace("_", "/") for sc in it.get("sub_categories") or []
+             if (sc.get("url_complete") or "").startswith("films_")] + ["films"]
+    urls = [f"https://www.france.tv/{p}/{slug}" for p in dict.fromkeys(paths)]
+    for u in urls:
+        try:
+            r = S.head(u, allow_redirects=False, timeout=20)
+        except Exception:  # noqa: BLE001
+            break
+        if r.status_code == 200:
+            return u
+        loc = r.headers.get("location") or ""
+        if r.status_code in (301, 302, 307, 308) and loc and "/direct" not in loc:
+            return requests.compat.urljoin(u, loc)
+    return urls[0]
+
+
 def ftv_genres(it, collection_label):
     out = []
     for sc in it.get("sub_categories") or []:
@@ -259,7 +280,7 @@ def fetch_francetv():
                     "poster": poster,
                     "imdb": None,
                     "platform": "ftv",
-                    "url": f"https://www.france.tv/films/{it['id']}-{ftv_slug(title)}.html",
+                    "url": ftv_url(it),
                     "director": it.get("director"),
                     "genres": ftv_genres(it, c.get("label")),
                     "age": norm_age(it.get("rating_csa_code")),
@@ -396,7 +417,24 @@ def sc_match(title, year, original=None, director=None):
                 "scTitle": best["title"], "votes": (best.get("stats") or {}).get("ratingCount"),
                 "genres": [g["label"] for g in best.get("genresInfos") or [] if g.get("label")],
                 "dirs": dir_names(best.get("directors"))}
-    return {"id": None, "rating": None, "url": None}
+    return {"id": None, "rating": None, "url": None, "checked": paris_now()[:10]}
+
+
+def retry_misses(cache, keys, days=7, limit=120):
+    """Films restés sans fiche : recherchés de nouveau au bout de `days` jours (les plus anciens
+    d'abord, `limit` par passage), car un échec peut venir d'une panne ou d'une règle depuis corrigée."""
+    today = datetime.fromisoformat(paris_now()[:10]).date()
+    old = []
+    for k in set(keys):
+        v = cache.get(k)
+        if v is not None and not v.get("id"):
+            t = v.get("checked") or ""
+            if not t or (today - datetime.fromisoformat(t).date()).days >= days:
+                old.append((t, k))
+    for _, k in sorted(old)[:limit]:
+        del cache[k]
+    return min(len(old), limit)
+
 
 def sc_refresh(cache, batch=30):
     """Met à jour note et votants des films déjà trouvés, par lots (peu de requêtes)."""
@@ -613,6 +651,9 @@ def main():
     for k in new_orig:
         if k in cache and not cache[k].get("id"):
             del cache[k]
+    n = retry_misses(cache, [f"{norm(f['title'])}|{f['year']}" for f in films])
+    if n:
+        print(f"  {n} films sans fiche SensCritique recherchés de nouveau", flush=True)
     todo = [f for f in films if f"{norm(f['title'])}|{f['year']}" not in cache]
     print(f"Notes SensCritique… {len(films) - len(todo)} en cache, {len(todo)} à chercher"
           f" (~{round(len(todo) * SC_INTERVAL * 1.3 / 60)} min)", flush=True)
