@@ -292,21 +292,38 @@ def sc_post(build):
 
 
 def dir_names(v):
-    """Liste de noms de réalisateurs, depuis « A, B » ou une liste de {name}."""
+    """Liste de noms de réalisateurs, depuis « A, B », « A et B » ou une liste de {name}.
+    Un pseudonyme entre parenthèses compte comme un nom de plus : « Quentin Dupieux (Mr. Oizo) »."""
     if not v:
         return []
     if isinstance(v, str):
-        return [x.strip() for x in v.split(",") if x.strip()]
-    return [d.get("name") if isinstance(d, dict) else d for d in v if d]
+        v = re.split(r",|;|/|&|\bet\b|\band\b", v)
+    out = []
+    for d in v:
+        d = d.get("name") if isinstance(d, dict) else d
+        if not d:
+            continue
+        out += [x.strip() for x in re.split(r"[()]", d) if x.strip()]
+    return out
+
+
+def _same_person(a, b):
+    """« Danny De Vito » / « Danny DeVito », « Jouzeau Raphaël » / « Raphaël Jouzeau »."""
+    ta, tb = a.split(), b.split()
+    if a.replace(" ", "") == b.replace(" ", ""):
+        return True
+    # nom de famille (dernier mot) de l'un présent dans l'autre, en mots ou collé
+    return any(len(t[-1]) >= 3 and (t[-1] in o or t[-1] in "".join(o))
+               for t, o in ((ta, tb), (tb, ta)))
 
 
 def same_director(a, b):
-    """True / False si on peut comparer les réalisateurs (par nom de famille), None sinon."""
-    sa = {norm(n).split()[-1] for n in dir_names(a) if norm(n)}
-    sb = {norm(n).split()[-1] for n in dir_names(b) if norm(n)}
-    if not sa or not sb:
+    """True / False si on peut comparer les réalisateurs, None sinon."""
+    na = [norm(n) for n in dir_names(a) if norm(n)]
+    nb = [norm(n) for n in dir_names(b) if norm(n)]
+    if not na or not nb:
         return None
-    return bool(sa & sb)
+    return any(_same_person(x, y) for x in na for y in nb)
 SC_H = {"Origin": "https://www.senscritique.com", "Referer": "https://www.senscritique.com/"}
 
 
