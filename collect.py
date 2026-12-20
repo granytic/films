@@ -348,8 +348,8 @@ def same_director(a, b):
 SC_H = {"Origin": "https://www.senscritique.com", "Referer": "https://www.senscritique.com/"}
 
 
-def sc_search(title):
-    j = sc_post(lambda extra: {"query": SC_Q % (SC_FIELDS + extra), "variables": {"query": title, "limit": 12}})
+def sc_search(title, limit=12):
+    j = sc_post(lambda extra: {"query": SC_Q % (SC_FIELDS + extra), "variables": {"query": title, "limit": limit}})
     return [i for i in ((j.get("data") or {}).get("searchProductExplorer") or {}).get("items", []) if i.get("universe") == 1]
 
 
@@ -399,13 +399,13 @@ def sc_match(title, year, original=None, director=None):
     variants = {norm(t) for t in (title, base, original) if t}
     variants |= {re.sub(r"\b\d+\b", lambda m: NUM_FR.get(m.group(0), m.group(0)), v) for v in variants}
     queries = [title] + [q for q in (base, original) if q and norm(q) != norm(title)]
-    # titre trop courant (« New York, New York ») : la recherche SensCritique ne remonte que les
-    # films populaires ; préciser le réalisateur ou l'année fait apparaître le bon
-    surnames = [norm(n).split()[-1] for n in dir_names(director)[:1] if norm(n)]
-    queries += [f"{search_query(title)} {x}" for x in surnames + ([str(year)] if year else [])]
+    # titre très courant (« New York, New York ») : le bon film est plus loin dans les résultats
+    # (27e), et SensCritique ignore réalisateur ou année ajoutés à la recherche → on élargit
+    queries.append((title, 50))
     best, best_score = None, 0.0
     for q in queries:
-        for c in sc_search(q):
+        q, limit = q if isinstance(q, tuple) else (q, 12)
+        for c in sc_search(q, limit):
             s = _score(c, variants, year)
             same = same_director(director, c.get("directors"))
             if same is False:
