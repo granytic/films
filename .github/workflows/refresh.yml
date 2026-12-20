@@ -80,7 +80,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add films.json cinema.json sc_cache.json benshi_cache.json allocine_cache.json titres_originaux.json
+          git add films.json cinema.json sc_cache.json benshi_cache.json allocine_cache.json titres_originaux.json youtube_cache.json
           git diff --cached --quiet || git commit -m "Données du $(TZ=Europe/Paris date +%d/%m/%Y)"
           # si le dépôt a bougé pendant la collecte, on rejoue nos données par-dessus
           git fetch origin main

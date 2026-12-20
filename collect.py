@@ -29,7 +29,16 @@ PLATFORMS = {
     "tf1": "TF1+",
     "sxp": "M6+",
     "ftv": "france.tv",
+    # « Autres » (désactivées par défaut sur la page) : catalogues gratuits sans publicité
+    "jwt": "JustWatch TV",
+    "ffr": "filmfriend",
+    "bsm": "Bloodstream",
+    "ctx": "Cultpix",
+    "ytf": "YouTube · CINE FEEL",
+    "ytg": "YouTube · CINEGOLD",
 }
+OTHERS = ["jwt", "ffr", "bsm", "ctx", "ytf", "ytg"]
+YOUTUBE = {"ytf": "CINE_FEEL_FILMS", "ytg": "CINEGOLD_1"}
 
 # ---------------------------------------------------------------- utilitaires
 
@@ -146,36 +155,68 @@ def jw_original(title, year):
 TMDB_API = "https://api.themoviedb.org/3"
 
 
-def tmdb_original(title, year):
-    """Titre original via TMDb (themoviedb.org), en secours de JustWatch qui refuse la recherche depuis GitHub.
-    Clé à fournir dans la variable d'environnement TMDB_TOKEN : le « jeton d'accès en lecture » (long)
-    ou la « clé d'API » (courte) de https://www.themoviedb.org/settings/api. Sans clé, renvoie None."""
+def tmdb_get(path, params=None):
+    """GET sur l'API TMDb (en français). None sans clé TMDB_TOKEN."""
     token = os.environ.get("TMDB_TOKEN", "").strip()
     if not token:
         return None
-    params = {"query": search_query(title), "language": "fr-FR", "include_adult": "false"}
+    params = {"language": "fr-FR", **(params or {})}
     headers = {"accept": "application/json"}
     if len(token) > 40:
         headers["Authorization"] = f"Bearer {token}"
     else:
         params["api_key"] = token
     for i in range(3):
-        r = S.get(f"{TMDB_API}/search/movie", params=params, headers=headers, timeout=30)
+        r = S.get(f"{TMDB_API}{path}", params=params, headers=headers, timeout=30)
         if r.status_code == 429:
             time.sleep(min(int(r.headers.get("retry-after") or 2), 10))
             continue
         r.raise_for_status()
-        break
-    else:
-        raise RateLimited("api.themoviedb.org refuse les requêtes (429)")
-    for c in r.json().get("results", [])[:7]:
+        return r.json()
+    raise RateLimited("api.themoviedb.org refuse les requêtes (429)")
+
+
+def tmdb_movie(title, year=None, runtime=None):
+    """Année, titre original, réalisateur et IMDb d'un film connu par son seul titre (vidéo YouTube).
+    Parmi les films TMDb de même titre, on garde celui dont la durée est la plus proche.
+    None sans clé TMDb, {} si rien ne convient."""
+    params = {"query": search_query(title), "include_adult": "false"}
+    if year:
+        params["year"] = year
+    j = tmdb_get("/search/movie", params)
+    if j is None:
+        return None
+    t = norm(title)
+    cands = [c for c in j.get("results", [])[:10] if t in (norm(c.get("title")), norm(c.get("original_title")))][:4]
+    best, gap = None, None
+    for c in cands:
+        d = tmdb_get(f"/movie/{c['id']}", {"append_to_response": "credits"}) or {}
+        g = abs((d.get("runtime") or 0) - runtime) if runtime and d.get("runtime") else 999
+        if best is None or g < gap:
+            best, gap = d, g
+    if not best or (runtime and gap != 999 and gap > 15):
+        return {}
+    dirs = [p["name"] for p in (best.get("credits") or {}).get("crew", []) if p.get("job") == "Director"]
+    return {"year": int(best["release_date"][:4]) if best.get("release_date") else None,
+            "original": best.get("original_title"), "director": ", ".join(dirs[:2]) or None,
+            "imdb": best.get("imdb_id") or None}
+
+
+def tmdb_original(title, year):
+    """Titre original via TMDb (themoviedb.org), en secours de JustWatch qui refuse la recherche depuis GitHub.
+    Clé à fournir dans la variable d'environnement TMDB_TOKEN : le « jeton d'accès en lecture » (long)
+    ou la « clé d'API » (courte) de https://www.themoviedb.org/settings/api. Sans clé, renvoie None."""
+    j = tmdb_get("/search/movie", {"query": search_query(title), "include_adult": "false"})
+    if j is None:
+        return None
+    for c in j.get("results", [])[:7]:
         y = int(c["release_date"][:4]) if c.get("release_date") else None
         if same_film(title, year, c.get("title"), y):
             return c.get("original_title") or ""
     return ""
 
 
-def fetch_justwatch(pk):
+def fetch_justwatch(pk, types=("FREE", "ADS")):
     out, after = [], None
     while True:
         j = post_json("https://apis.justwatch.com/graphql", {"query": JW_Q, "variables": {"pk": [pk], "after": after}})
@@ -183,7 +224,8 @@ def fetch_justwatch(pk):
         for e in pt["edges"]:
             n = e["node"]
             c = n["content"]
-            offers = [o for o in n["offers"] if o["package"]["shortName"] == pk and o["monetizationType"] in ("FREE", "ADS")]
+            offers = [o for o in n["offers"] if o["package"]["shortName"] == pk and o["monetizationType"] in types
+                      and o.get("standardWebURL")]
             if not offers:
                 continue
             poster = c.get("posterUrl")
@@ -288,6 +330,103 @@ def fetch_francetv():
                 }
     out = list(films.values())
     print(f"  france.tv: {len(out)} films", flush=True)
+    return out
+
+# ---------------------------------------------------------------- YouTube
+
+YT_GENRES = {"action", "aventure", "comédie", "drame", "romance", "thriller", "crime", "western", "guerre", "horreur",
+             "policier", "musique", "comédie musicale", "comédie romantique", "comédie dramatique", "fantastique",
+             "science-fiction", "historique", "drame historique", "biopic", "sport", "famille", "animation", "documentaire"}
+
+
+def _yt_find(o, key):
+    if isinstance(o, dict):
+        if key in o:
+            yield o[key]
+        for v in o.values():
+            yield from _yt_find(v, key)
+    elif isinstance(o, list):
+        for v in o:
+            yield from _yt_find(v, key)
+
+
+def _yt_page(items):
+    vids, tok = [], None
+    for it in items:
+        lk = ((it.get("richItemRenderer") or {}).get("content") or {}).get("lockupViewModel")
+        if lk:
+            title = lk["metadata"]["lockupMetadataViewModel"]["title"]["content"]
+            dur = next((b.get("text") for b in _yt_find(lk, "thumbnailBadgeViewModel")
+                        if re.match(r"^\d+(:\d\d)+$", b.get("text") or "")), None)
+            vids.append((lk.get("contentId"), title, dur))
+        c = it.get("continuationItemRenderer")
+        if c:
+            tok = c["continuationEndpoint"]["continuationCommand"]["token"]
+    return vids, tok
+
+
+def youtube_videos(handle):
+    """(id, titre, durée) de toutes les vidéos d'une chaîne, sans clé d'API (page publique + suite)."""
+    yt = requests.Session()
+    yt.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                                     "(KHTML, like Gecko) Chrome/131 Safari/537.36", "Accept-Language": "fr-FR,fr"})
+    yt.cookies.set("SOCS", "CAI", domain=".youtube.com")  # écran de consentement : refusé
+    h = yt.get(f"https://www.youtube.com/@{handle}/videos", timeout=30).text
+    m = re.search(r"var ytInitialData = (\{.*?\});</script>", h)
+    ver = re.search(r'"INNERTUBE_CLIENT_VERSION":"([^"]+)"', h)
+    if not m or not ver:
+        raise RuntimeError("page de la chaîne illisible")
+    vids, tok = _yt_page(next(_yt_find(json.loads(m.group(1)), "richGridRenderer"))["contents"])
+    for _ in range(50):
+        if not tok:
+            break
+        r = yt.post("https://www.youtube.com/youtubei/v1/browse", timeout=30, json={
+            "context": {"client": {"clientName": "WEB", "clientVersion": ver.group(1), "hl": "fr", "gl": "FR"}},
+            "continuation": tok}).json()
+        v, tok = _yt_page([x for a in _yt_find(r, "appendContinuationItemsAction") for x in a.get("continuationItems", [])])
+        vids += v
+    return vids
+
+
+def fetch_youtube(pk, cache):
+    """Films complets d'une chaîne YouTube. Titre de vidéo : « Titre (1989)⎪Acteur⎪Genre⎪Film complet⎪Code »."""
+    try:
+        vids = youtube_videos(YOUTUBE[pk])
+    except Exception as e:  # noqa: BLE001
+        print(f"  {PLATFORMS[pk]} : lecture impossible ({e})", file=sys.stderr)
+        return []
+    out = []
+    for vid, raw_title, dur in vids:
+        parts = [x.strip() for x in re.split(r"⎪|\s\|\s|\|", raw_title or "") if x.strip()]
+        if not parts or not dur or dur.count(":") != 2:
+            continue
+        h_, m_, _s = (int(x) for x in dur.split(":"))
+        runtime = h_ * 60 + m_
+        if runtime < 60:
+            continue
+        title = parts[0]
+        ym = re.search(r"\((\d{4})\)\s*$", title)
+        year = int(ym.group(1)) if ym else None
+        title = re.sub(r"\s*\(\d{4}\)\s*$", "", title).strip()
+        genres = []
+        for x in parts[1:]:
+            for g in re.split(r"\s*&\s*|,\s*", x):
+                if g.lower() in YT_GENRES and g.capitalize() not in genres:
+                    genres.append(g.capitalize())
+        if vid not in cache:
+            try:
+                info = tmdb_movie(title, year, runtime)
+            except Exception as e:  # noqa: BLE001
+                print("  TMDb :", title, e, file=sys.stderr)
+                info = None
+            if info is not None:
+                cache[vid] = info
+        info = cache.get(vid) or {}
+        out.append({"title": title, "original": info.get("original"), "year": year or info.get("year"),
+                    "runtime": runtime, "poster": None, "imdb": info.get("imdb"), "platform": pk,
+                    "url": f"https://www.youtube.com/watch?v={vid}", "director": info.get("director"),
+                    "genres": genres, "age": None})
+    print(f"  {PLATFORMS[pk]}: {len(out)} films", flush=True)
     return out
 
 # ---------------------------------------------------------------- SensCritique
@@ -567,6 +706,16 @@ def main():
     for pk in ("art", "tf1", "sxp"):
         raw += fetch_justwatch(pk)
     raw += fetch_francetv()
+    for pk in ("jwt", "ffr", "bsm", "ctx"):  # sans publicité uniquement
+        try:
+            raw += fetch_justwatch(pk, types=("FREE",))
+        except Exception as e:  # noqa: BLE001
+            print(f"  {PLATFORMS[pk]} : {e}", file=sys.stderr)
+    ypath = HERE / "youtube_cache.json"
+    ycache = json.loads(ypath.read_text(encoding="utf-8")) if ypath.exists() else {}
+    for pk in YOUTUBE:
+        raw += fetch_youtube(pk, ycache)
+    ypath.write_text(json.dumps(ycache, ensure_ascii=False), encoding="utf-8")
 
     # fusion : un film peut être sur plusieurs plateformes
     merged = {}
@@ -700,7 +849,7 @@ def main():
         f.pop("original", None)
 
     films.sort(key=lambda f: (f["sc"]["rating"] is None, -(f["sc"]["rating"] or 0), f["title"]))
-    data = {"generated": paris_now(), "platforms": PLATFORMS, "films": films}
+    data = {"generated": paris_now(), "platforms": PLATFORMS, "others": OTHERS, "films": films}
     (HERE / "films.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
