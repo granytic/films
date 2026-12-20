@@ -399,6 +399,10 @@ def sc_match(title, year, original=None, director=None):
     variants = {norm(t) for t in (title, base, original) if t}
     variants |= {re.sub(r"\b\d+\b", lambda m: NUM_FR.get(m.group(0), m.group(0)), v) for v in variants}
     queries = [title] + [q for q in (base, original) if q and norm(q) != norm(title)]
+    # titre trop courant (« New York, New York ») : la recherche SensCritique ne remonte que les
+    # films populaires ; préciser le réalisateur ou l'année fait apparaître le bon
+    surnames = [norm(n).split()[-1] for n in dir_names(director)[:1] if norm(n)]
+    queries += [f"{search_query(title)} {x}" for x in surnames + ([str(year)] if year else [])]
     best, best_score = None, 0.0
     for q in queries:
         for c in sc_search(q):
