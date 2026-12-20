@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 19:29",
+ "generated": "2026-12-20 22:41",
  "platforms": {
   "art": "ARTE",
   "tf1": "TF1+",
@@ -30,7 +30,7 @@
     "rating": 8.3,
     "url": "https://www.senscritique.com/film/la_bataille_du_chili_1ere_partie_l_insurrection_de_la_bourgeoisie/59878334",
     "scTitle": "La Bataille du Chili (1ère partie : L'Insurrection de la bourgeoisie)",
-    "votes": 296,
+    "votes": 297,
     "genres": [
      "Historique"
     ],
@@ -828,7 +828,7 @@
     "rating": 7.5,
     "url": "https://www.senscritique.com/film/tempete_a_washington/452280",
     "scTitle": "Tempête à Washington",
-    "votes": 903,
+    "votes": 905,
     "genres": [
      "Drame",
      "Thriller"
@@ -1009,7 +1009,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/shanghai_blues/369179",
     "scTitle": "Shanghai Blues",
-    "votes": 578,
+    "votes": 580,
     "genres": [
      "Comédie",
      "Drame",
@@ -2717,7 +2717,7 @@
     "rating": 6.9,
     "url": "https://www.senscritique.com/film/kairo/368400",
     "scTitle": "Kaïro",
-    "votes": 3982,
+    "votes": 3983,
     "genres": [
      "Épouvante-Horreur",
      "Science-fiction",
@@ -3954,7 +3954,7 @@
     "rating": 6.7,
     "url": "https://www.senscritique.com/film/pirates_et_guerriers/484026",
     "scTitle": "Pirates et Guerriers",
-    "votes": 123,
+    "votes": 124,
     "genres": [
      "Action",
      "Arts martiaux",
@@ -5815,7 +5815,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/deux_ou_trois_choses_que_je_sais_d_elle/438890",
     "scTitle": "Deux ou trois choses que je sais d'elle",
-    "votes": 1501,
+    "votes": 1502,
     "genres": [
      "Comédie",
      "Drame"
@@ -5854,6 +5854,38 @@
     ],
     "dirs": [
      "Catherine Breillat"
+    ]
+   }
+  },
+  {
+   "title": "Anna Karénine",
+   "year": 2012,
+   "runtime": 125,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/9149611-anna-karenine.html",
+     "until": null
+    }
+   ],
+   "director": "Joe Wright",
+   "age": "TP",
+   "genres": [
+    "Drame"
+   ],
+   "sc": {
+    "id": 419376,
+    "rating": 6.3,
+    "url": "https://www.senscritique.com/film/anna_karenine/419376",
+    "scTitle": "Anna Karénine",
+    "votes": 7071,
+    "genres": [
+     "Drame",
+     "Romance"
+    ],
+    "dirs": [
+     "Joe Wright"
     ]
    }
   },
@@ -5973,7 +6005,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/deux_ou_trois_choses_que_je_sais_d_elle/438890",
     "scTitle": "Deux ou trois choses que je sais d'elle",
-    "votes": 1501,
+    "votes": 1502,
     "genres": [
      "Comédie",
      "Drame"
@@ -7624,7 +7656,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/cette_femme_la/422758",
     "scTitle": "Cette femme-là",
-    "votes": 472,
+    "votes": 473,
     "genres": [
      "Drame",
      "Thriller"
@@ -7929,7 +7961,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/le_batteur_du_bolero/362081",
     "scTitle": "Le Batteur du Boléro",
-    "votes": 252,
+    "votes": 253,
     "genres": [
      "Comédie"
     ],
@@ -8447,7 +8479,7 @@
     "rating": 6,
     "url": "https://www.senscritique.com/film/la_femme_du_fossoyeur/44883059",
     "scTitle": "La Femme du fossoyeur",
-    "votes": 109,
+    "votes": 110,
     "genres": [
      "Drame"
     ],
@@ -11192,7 +11224,7 @@
     "rating": 5.7,
     "url": "https://www.senscritique.com/film/sous_le_vent_des_marquises/66443482",
     "scTitle": "Sous le vent des Marquises",
-    "votes": 308,
+    "votes": 309,
     "genres": [
      "Drame"
     ],
@@ -12319,7 +12351,7 @@
     "rating": 5.5,
     "url": "https://www.senscritique.com/film/abus_de_faiblesse/10618061",
     "scTitle": "Abus de faiblesse",
-    "votes": 530,
+    "votes": 531,
     "genres": [
      "Drame"
     ],
@@ -12493,7 +12525,7 @@
     "rating": 5.5,
     "url": "https://www.senscritique.com/film/la_princesse_de_cleves/418461",
     "scTitle": "La Princesse de Clèves",
-    "votes": 431,
+    "votes": 432,
     "genres": [
      "Comédie dramatique"
     ],
@@ -14266,13 +14298,13 @@
   {
    "title": "Romaine par moins 30",
    "year": 2009,
-   "runtime": 82,
+   "runtime": 85,
    "imdb": null,
    "offers": [
     {
      "p": "ftv",
      "url": "https://www.france.tv/films/9103539-romaine-par-moins-30.html",
-     "until": 1799097709
+     "until": null
     }
    ],
    "director": "Agnès Obadia",
@@ -14285,7 +14317,7 @@
     "rating": 5.3,
     "url": "https://www.senscritique.com/film/romaine_par_moins_30/408830",
     "scTitle": "Romaine par moins 30",
-    "votes": 632,
+    "votes": 635,
     "genres": [
      "Comédie"
     ],
@@ -16528,7 +16560,7 @@
   {
    "title": "À la recherche d'un Père Noël",
    "year": 2017,
-   "runtime": 90,
+   "runtime": 84,
    "imdb": "tt7385392",
    "offers": [
     {
@@ -17381,7 +17413,7 @@
    "title": "Amour aveugle",
    "year": 2017,
    "runtime": 105,
-   "imdb": "tt7390494",
+   "imdb": "tt1935089",
    "offers": [
     {
      "p": "tf1",
@@ -19279,7 +19311,7 @@
     "rating": 4.6,
     "url": "https://www.senscritique.com/film/les_cadeaux/92881772",
     "scTitle": "Les Cadeaux",
-    "votes": 580,
+    "votes": 581,
     "genres": [
      "Comédie"
     ],
@@ -20159,6 +20191,37 @@
    }
   },
   {
+   "title": "Permis de construire",
+   "year": 2021,
+   "runtime": 89,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/6475538-permis-de-construire.html",
+     "until": 1800394754
+    }
+   ],
+   "director": "Eric Fraticelli",
+   "age": "TP",
+   "genres": [
+    "Comédie"
+   ],
+   "sc": {
+    "id": 44461469,
+    "rating": 4.5,
+    "url": "https://www.senscritique.com/film/permis_de_construire/44461469",
+    "scTitle": "Permis de construire",
+    "votes": 1329,
+    "genres": [
+     "Comédie"
+    ],
+    "dirs": [
+     "Éric Fraticelli"
+    ]
+   }
+  },
+  {
    "title": "Pokémon, le film : Diancie et le cocon de l'annihilation",
    "year": 2014,
    "runtime": 76,
@@ -20304,7 +20367,7 @@
     "rating": 4.5,
     "url": "https://www.senscritique.com/film/silex_and_the_city/90853726",
     "scTitle": "Silex and the City",
-    "votes": 230,
+    "votes": 231,
     "genres": [
      "Animation",
      "Action",
@@ -45036,7 +45099,7 @@
     "rating": null,
     "url": "https://www.senscritique.com/film/marina_vlady_une_actrice_dans_la_guerre_froide/139902944",
     "scTitle": "Marina Vlady : Une actrice dans la Guerre Froide",
-    "votes": 4,
+    "votes": 8,
     "genres": [],
     "dirs": [
      "Aude Vassallo"
@@ -50613,7 +50676,7 @@
     "rating": null,
     "url": "https://www.senscritique.com/film/the_boatman/140562389",
     "scTitle": "The Boatman",
-    "votes": 12,
+    "votes": 14,
     "genres": [
      "Drame"
     ],
@@ -50939,7 +51002,7 @@
    "title": "Thor : God of Thunder",
    "year": 2015,
    "runtime": 91,
-   "imdb": "tt3157676",
+   "imdb": "tt21053530",
    "offers": [
     {
      "p": "tf1",
@@ -52566,6 +52629,7 @@
    "director": "Amy Force",
    "age": "TP",
    "genres": [
+    "Comédie",
     "Drame",
     "Romance"
    ],
