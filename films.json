@@ -420,37 +420,6 @@
    }
   },
   {
-   "title": "Fiume ou la mort !",
-   "year": 2026,
-   "runtime": 112,
-   "imdb": "tt34383611",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/fiume-ou-la-mort",
-     "until": null
-    }
-   ],
-   "director": "Igor Bezinović",
-   "age": null,
-   "genres": [
-    "Comédie",
-    "Documentaire",
-    "Histoire"
-   ],
-   "sc": {
-    "id": 108186341,
-    "rating": 7.6,
-    "url": "https://www.senscritique.com/film/fiume_o_morte/108186341",
-    "scTitle": "Fiume o morte !",
-    "votes": 43,
-    "genres": [
-     "Portrait",
-     "Historique"
-    ]
-   }
-  },
-  {
    "title": "La vie et rien d'autre",
    "year": 1989,
    "runtime": 131,
@@ -624,35 +593,6 @@
      "Drame",
      "Thriller",
      "Film noir"
-    ]
-   }
-  },
-  {
-   "title": "Guerre froide sous les tropiques",
-   "year": 2015,
-   "runtime": 87,
-   "imdb": "tt4117034",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/guerre-froide-sous-les-tropiques-p_6744",
-     "until": null
-    }
-   ],
-   "director": "Andi Niessner",
-   "age": null,
-   "genres": [
-    "Comédie"
-   ],
-   "sc": {
-    "id": 12586491,
-    "rating": 7.5,
-    "url": "https://www.senscritique.com/film/guerre_froide_l_homme_qui_sauva_le_monde/12586491",
-    "scTitle": "Guerre froide - L'homme qui sauva le monde",
-    "votes": 93,
-    "genres": [
-     "Portrait",
-     "Société"
     ]
    }
   },
@@ -854,47 +794,6 @@
     "genres": [
      "Drame"
     ]
-   }
-  },
-  {
-   "title": "Les 12 travaux d'Astérix",
-   "year": 1976,
-   "runtime": 82,
-   "imdb": "tt0072901",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/les-douze-travaux-dasterix-p_28640",
-     "until": null
-    }
-   ],
-   "director": "René Goscinny, Albert Uderzo",
-   "age": "TP",
-   "genres": [
-    "Action & Aventure",
-    "Animation",
-    "Comédie",
-    "Fantastique",
-    "Jeunesse"
-   ],
-   "sc": {
-    "id": 366683,
-    "rating": 7.4,
-    "url": "https://www.senscritique.com/film/les_douze_travaux_d_asterix/366683",
-    "scTitle": "Les Douze Travaux d'Astérix",
-    "votes": 32811,
-    "genres": [
-     "Animation",
-     "Aventure",
-     "Comédie",
-     "Fantastique"
-    ]
-   },
-   "benshi": {
-    "age": 6,
-    "url": "https://guide.benshi.fr/films/les-douze-travaux-d-asterix/499",
-    "title": "Les Douze Travaux d'Astérix",
-    "year": 1976
    }
   },
   {
@@ -1479,36 +1378,6 @@
    }
   },
   {
-   "title": "Le cercle des tricheuses",
-   "year": 2022,
-   "runtime": 84,
-   "imdb": "tt14947744",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/le-cercle-des-tricheuses",
-     "until": null
-    }
-   ],
-   "director": "Ted Campbell",
-   "age": "TP",
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 48869419,
-    "rating": 7.2,
-    "url": "https://www.senscritique.com/film/le_cercle_des_neiges/48869419",
-    "scTitle": "Le Cercle des neiges",
-    "votes": 13595,
-    "genres": [
-     "Drame",
-     "Historique"
-    ]
-   }
-  },
-  {
    "title": "Les Belles Cicatrices",
    "year": 2024,
    "runtime": 15,
@@ -1771,37 +1640,6 @@
     "url": "https://guide.benshi.fr/films/kirikou-et-la-sorciere/68",
     "title": "Kirikou et la sorcière",
     "year": 1998
-   }
-  },
-  {
-   "title": "La Promesse d'Irena",
-   "year": 2024,
-   "runtime": 121,
-   "imdb": "tt19869662",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/irenas-vow",
-     "until": null
-    }
-   ],
-   "director": "Louise Archambault",
-   "age": "-10",
-   "genres": [
-    "Drame",
-    "Histoire",
-    "Film de guerre"
-   ],
-   "sc": {
-    "id": 87062704,
-    "rating": 7.1,
-    "url": "https://www.senscritique.com/film/irena_s_vow/87062704",
-    "scTitle": "Irena's Vow",
-    "votes": 91,
-    "genres": [
-     "Drame",
-     "Guerre"
-    ]
    }
   },
   {
@@ -2272,41 +2110,6 @@
    }
   },
   {
-   "title": "Mesrine : L'Instinct de mort",
-   "year": 2008,
-   "runtime": 113,
-   "imdb": "tt1259014",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/mesrine-linstinct-de-mort-p_27832",
-     "until": null
-    }
-   ],
-   "director": "Jean-François Richet",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 465294,
-    "rating": 7,
-    "url": "https://www.senscritique.com/film/mesrine_1ere_partie_l_instinct_de_mort/465294",
-    "scTitle": "Mesrine - 1ère Partie : L'Instinct de mort",
-    "votes": 27400,
-    "genres": [
-     "Action",
-     "Biopic",
-     "Policier",
-     "Drame",
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "Mister Nobody contre Poutine",
    "year": 2025,
    "runtime": 89,
@@ -2661,35 +2464,6 @@
    }
   },
   {
-   "title": "La menace",
-   "year": 1977,
-   "runtime": 111,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/8022273-la-menace.html",
-     "until": 1825023599
-    }
-   ],
-   "director": "Alain Corneau",
-   "age": "-10",
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 479623,
-    "rating": 6.9,
-    "url": "https://www.senscritique.com/film/la_grande_menace/479623",
-    "scTitle": "La Grande menace",
-    "votes": 717,
-    "genres": [
-     "Thriller",
-     "Fantastique"
-    ]
-   }
-  },
-  {
    "title": "Le Comte de Monte-Cristo",
    "year": 1954,
    "runtime": 183,
@@ -2804,38 +2578,6 @@
    }
   },
   {
-   "title": "Le garçon dans les murs",
-   "year": 2023,
-   "runtime": 87,
-   "imdb": "tt26940797",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/le-garcon-dans-les-murs",
-     "until": null
-    }
-   ],
-   "director": "Constance Zimmer",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 28406348,
-    "rating": 6.9,
-    "url": "https://www.senscritique.com/film/le_garcon_et_le_heron/28406348",
-    "scTitle": "Le Garçon et le Héron",
-    "votes": 19730,
-    "genres": [
-     "Animation",
-     "Aventure",
-     "Drame",
-     "Fantastique"
-    ]
-   }
-  },
-  {
    "title": "Les géants",
    "year": 2010,
    "runtime": 80,
@@ -2889,41 +2631,6 @@
     "votes": 1987,
     "genres": [
      "Comédie dramatique"
-    ]
-   }
-  },
-  {
-   "title": "Mesrine : L'Ennemi public n°1",
-   "year": 2008,
-   "runtime": 133,
-   "imdb": "tt0411272",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/mesrine-lennemi-public-ndeg1-p_27862",
-     "until": null
-    }
-   ],
-   "director": "Jean-François Richet",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 453607,
-    "rating": 6.9,
-    "url": "https://www.senscritique.com/film/mesrine_2eme_partie_l_ennemi_public_ndeg1/453607",
-    "scTitle": "Mesrine - 2ème Partie : L'Ennemi public n°1",
-    "votes": 22512,
-    "genres": [
-     "Action",
-     "Biopic",
-     "Policier",
-     "Drame",
-     "Thriller"
     ]
    }
   },
@@ -3077,35 +2784,6 @@
     "votes": 134,
     "genres": [
      "Animation",
-     "Drame"
-    ]
-   }
-  },
-  {
-   "title": "Fidelity",
-   "year": 2014,
-   "runtime": 23,
-   "imdb": "tt4094196",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/065753-000-A/sadakat/",
-     "until": null
-    }
-   ],
-   "director": "İlker Çatak",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Jeunesse"
-   ],
-   "sc": {
-    "id": 19759206,
-    "rating": 6.8,
-    "url": "https://www.senscritique.com/film/sadakat/19759206",
-    "scTitle": "Sadakat",
-    "votes": 27,
-    "genres": [
      "Drame"
     ]
    }
@@ -3270,35 +2948,6 @@
    }
   },
   {
-   "title": "Ma Petite Amie Préférée",
-   "year": 2022,
-   "runtime": 93,
-   "imdb": "tt15540696",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/ma-petite-amie-preferee",
-     "until": null
-    }
-   ],
-   "director": "Amanda Raymond",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Romance"
-   ],
-   "sc": {
-    "id": 42259103,
-    "rating": 6.8,
-    "url": "https://www.senscritique.com/film/my_favorite_war/42259103",
-    "scTitle": "My Favorite War",
-    "votes": 177,
-    "genres": [
-     "Historique"
-    ]
-   }
-  },
-  {
    "title": "Matrix génération",
    "year": 2023,
    "runtime": 53,
@@ -3418,95 +3067,6 @@
      "Policier",
      "Drame",
      "Romance"
-    ]
-   }
-  },
-  {
-   "title": "Steve McQueen : la grande évasion",
-   "year": 2014,
-   "runtime": 90,
-   "imdb": "tt2649194",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/arte/i-am-steve-mcqueen-745/videos/i-am-steve-mcqueen-13904960.html",
-     "until": null
-    }
-   ],
-   "director": "Jeff Renfroe",
-   "age": null,
-   "genres": [
-    "Documentaire"
-   ],
-   "sc": {
-    "id": 42404140,
-    "rating": 6.8,
-    "url": "https://www.senscritique.com/film/i_am_steve_mcqueen/42404140",
-    "scTitle": "I Am Steve McQueen",
-    "votes": 27,
-    "genres": [
-     "Biopic"
-    ]
-   }
-  },
-  {
-   "title": "The Prince",
-   "year": 2014,
-   "runtime": 93,
-   "imdb": "tt1085492",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/the-prince-p_28392",
-     "until": null
-    }
-   ],
-   "director": "Brian A. Miller",
-   "age": null,
-   "genres": [
-    "Action & Aventure",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 9075334,
-    "rating": 6.8,
-    "url": "https://www.senscritique.com/film/le_petit_prince/9075334",
-    "scTitle": "Le Petit Prince",
-    "votes": 10099,
-    "genres": [
-     "Animation",
-     "Fantastique"
-    ]
-   }
-  },
-  {
-   "title": "Close to September",
-   "year": 2025,
-   "runtime": 29,
-   "imdb": "tt35405685",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/126161-000-A/casi-septiembre/",
-     "until": null
-    }
-   ],
-   "director": null,
-   "age": null,
-   "genres": [
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 96409901,
-    "rating": 6.7,
-    "url": "https://www.senscritique.com/film/5_septembre/96409901",
-    "scTitle": "5 Septembre",
-    "votes": 3358,
-    "genres": [
-     "Drame",
-     "Thriller",
-     "Historique"
     ]
    }
   },
@@ -3707,34 +3267,6 @@
     "url": "https://www.senscritique.com/film/le_roman_de_jim/74938659",
     "scTitle": "Le Roman de Jim",
     "votes": 7651,
-    "genres": [
-     "Comédie dramatique"
-    ]
-   }
-  },
-  {
-   "title": "Les reines maléfiques du lycée",
-   "year": 2024,
-   "runtime": 85,
-   "imdb": "tt31598188",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/les-reines-malefiques-du-lycee",
-     "until": null
-    }
-   ],
-   "director": "Patricia Frontain",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 40740292,
-    "rating": 6.7,
-    "url": "https://www.senscritique.com/film/les_reines_du_drame/40740292",
-    "scTitle": "Les Reines du drame",
-    "votes": 1488,
     "genres": [
      "Comédie dramatique"
     ]
@@ -4113,37 +3645,6 @@
    }
   },
   {
-   "title": "Clara et associés",
-   "year": 2004,
-   "runtime": 86,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/clara-et-associes",
-     "until": null
-    }
-   ],
-   "director": "Gérard Marx",
-   "age": "TP",
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 443712,
-    "rating": 6.6,
-    "url": "https://www.senscritique.com/film/les_associes/443712",
-    "scTitle": "Les Associés",
-    "votes": 4930,
-    "genres": [
-     "Comédie",
-     "Policier",
-     "Drame",
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "Dans la tête de Quentin Tarantino",
    "year": 2026,
    "runtime": 52,
@@ -4476,38 +3977,6 @@
     "votes": 58,
     "genres": [
      "Drame"
-    ]
-   }
-  },
-  {
-   "title": "Les secrets de l'hôtesse de l'air",
-   "year": 2025,
-   "runtime": 90,
-   "imdb": "tt36940464",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/les-secrets-de-lhotesse-de-lair",
-     "until": null
-    }
-   ],
-   "director": "Peter Sullivan",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 99419780,
-    "rating": 6.6,
-    "url": "https://www.senscritique.com/film/pressure/99419780",
-    "scTitle": "Pressure",
-    "votes": 1560,
-    "genres": [
-     "Drame",
-     "Historique",
-     "Thriller",
-     "Guerre"
     ]
    }
   },
@@ -5067,39 +4536,6 @@
    }
   },
   {
-   "title": "Une famille à tout prix !",
-   "year": 2020,
-   "runtime": 90,
-   "imdb": "tt12151870",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/une-famille-a-tout-prix",
-     "until": null
-    }
-   ],
-   "director": "David DeCoteau",
-   "age": "TP",
-   "genres": [
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 24772204,
-    "rating": 6.5,
-    "url": "https://www.senscritique.com/film/une_famille_sur_le_ring/24772204",
-    "scTitle": "Une famille sur le ring",
-    "votes": 1653,
-    "genres": [
-     "Biopic",
-     "Comédie",
-     "Sport",
-     "Comédie dramatique"
-    ]
-   }
-  },
-  {
    "title": "Aelita",
    "year": 1924,
    "runtime": 111,
@@ -5296,34 +4732,6 @@
    }
   },
   {
-   "title": "La double vie d'une mère",
-   "year": 2024,
-   "runtime": 86,
-   "imdb": "tt32589546",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/la-double-vie-dune-mere",
-     "until": null
-    }
-   ],
-   "director": "Christine Conradt",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 56544534,
-    "rating": 6.4,
-    "url": "https://www.senscritique.com/film/la_vie_de_ma_mere/56544534",
-    "scTitle": "La Vie de ma mère",
-    "votes": 1570,
-    "genres": [
-     "Comédie dramatique"
-    ]
-   }
-  },
-  {
    "title": "Le Hobbit : La Désolation de Smaug",
    "year": 2013,
    "runtime": 161,
@@ -5453,35 +4861,6 @@
    }
   },
   {
-   "title": "Les belles années",
-   "year": 2022,
-   "runtime": 91,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/7454885-les-belles-annees.html",
-     "until": 1803855599
-    }
-   ],
-   "director": "Barbara Kulcsar",
-   "age": "TP",
-   "genres": [
-    "Drame",
-    "Comédie"
-   ],
-   "sc": {
-    "id": 41204349,
-    "rating": 6.4,
-    "url": "https://www.senscritique.com/film/nos_plus_belles_annees/41204349",
-    "scTitle": "Nos plus belles années",
-    "votes": 316,
-    "genres": [
-     "Comédie dramatique"
-    ]
-   }
-  },
-  {
    "title": "Les mutins du Yorik",
    "year": 1959,
    "runtime": 98,
@@ -5567,36 +4946,6 @@
     "genres": [
      "Drame",
      "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "Retour sur Retour vers le futur",
-   "year": 2015,
-   "runtime": 95,
-   "imdb": "tt3118874",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/107165-000-A/retour-vers-le-futur-voyage-dans-le-temps/",
-     "until": null
-    }
-   ],
-   "director": "Jason Aron",
-   "age": "-12",
-   "genres": [
-    "Documentaire",
-    "Histoire",
-    "Jeunesse"
-   ],
-   "sc": {
-    "id": 12705340,
-    "rating": 6.4,
-    "url": "https://www.senscritique.com/film/back_in_time/12705340",
-    "scTitle": "Back in Time",
-    "votes": 399,
-    "genres": [
-     "Historique"
     ]
    }
   },
@@ -5715,41 +5064,6 @@
     "votes": 1900,
     "genres": [
      "Comédie"
-    ]
-   }
-  },
-  {
-   "title": "2 ou 3 choses que je sais d'elle",
-   "year": 1967,
-   "runtime": 87,
-   "imdb": "tt0060304",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/112234-000-A/deux-ou-trois-choses-que-je-sais-d-elle/",
-     "until": null
-    },
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/deux-ou-trois-choses-que-je-sais-delle",
-     "until": null
-    }
-   ],
-   "director": "Jean-Luc Godard",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "sc": {
-    "id": 438890,
-    "rating": 6.3,
-    "url": "https://www.senscritique.com/film/deux_ou_trois_choses_que_je_sais_d_elle/438890",
-    "scTitle": "Deux ou trois choses que je sais d'elle",
-    "votes": 1501,
-    "genres": [
-     "Comédie",
-     "Drame"
     ]
    }
   },
@@ -6267,36 +5581,6 @@
    }
   },
   {
-   "title": "Le temps des mots, le temps d'aimer",
-   "year": 2023,
-   "runtime": 85,
-   "imdb": "tt22054672",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/le-temps-des-mots-le-temps-daimer",
-     "until": null
-    }
-   ],
-   "director": "Michael Kennedy",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Romance"
-   ],
-   "sc": {
-    "id": 46655985,
-    "rating": 6.3,
-    "url": "https://www.senscritique.com/film/le_temps_daimer/46655985",
-    "scTitle": "Le Temps d’aimer",
-    "votes": 2325,
-    "genres": [
-     "Drame",
-     "Romance"
-    ]
-   }
-  },
-  {
    "title": "Les Petits Princes",
    "year": 2013,
    "runtime": 86,
@@ -6651,68 +5935,6 @@
    }
   },
   {
-   "title": "Coup de cœur en campagne",
-   "year": 2017,
-   "runtime": 96,
-   "imdb": "tt3901944",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/coup-de-coeur-en-campagne",
-     "until": null
-    }
-   ],
-   "director": "Andrew Cymek",
-   "age": "TP",
-   "genres": [
-    "Drame",
-    "Jeunesse",
-    "Musical",
-    "Romance",
-    "Film de guerre"
-   ],
-   "sc": {
-    "id": 38059747,
-    "rating": 6.2,
-    "url": "https://www.senscritique.com/film/coup_de_coeur_sauvage/38059747",
-    "scTitle": "Coup de cœur sauvage",
-    "votes": 24,
-    "genres": [
-     "Romance"
-    ]
-   }
-  },
-  {
-   "title": "Ensemble à tout Prix",
-   "year": 2019,
-   "runtime": 91,
-   "imdb": "tt5740852",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/ensemble-a-tout-prix-272",
-     "until": null
-    }
-   ],
-   "director": "Collin Schiffli",
-   "age": "-12",
-   "genres": [
-    "Policier",
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 40977667,
-    "rating": 6.2,
-    "url": "https://www.senscritique.com/film/all_creatures_here_below/40977667",
-    "scTitle": "All Creatures Here Below",
-    "votes": 39,
-    "genres": [
-     "Drame"
-    ]
-   }
-  },
-  {
    "title": "Frères",
    "year": 2024,
    "runtime": 102,
@@ -6925,36 +6147,6 @@
    }
   },
   {
-   "title": "L'amour au premier like",
-   "year": 2023,
-   "runtime": 87,
-   "imdb": "tt22492100",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/lamour-au-premier-like",
-     "until": null
-    }
-   ],
-   "director": "John Murlowski",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 47523393,
-    "rating": 6.2,
-    "url": "https://www.senscritique.com/film/la_probabilite_statistique_de_l_amour_au_premier_regard/47523393",
-    "scTitle": "La Probabilité statistique de l'amour au premier regard",
-    "votes": 911,
-    "genres": [
-     "Romance"
-    ]
-   }
-  },
-  {
    "title": "L'importance d'être constant",
    "year": 2002,
    "runtime": 97,
@@ -7088,34 +6280,6 @@
    }
   },
   {
-   "title": "Le Livre de l'amour",
-   "year": 2017,
-   "runtime": 107,
-   "imdb": "tt5143658",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/the-book-of-love",
-     "until": null
-    }
-   ],
-   "director": "Bill Purple",
-   "age": "-12",
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 19962719,
-    "rating": 6.2,
-    "url": "https://www.senscritique.com/film/the_book_of_love/19962719",
-    "scTitle": "The Book of Love",
-    "votes": 223,
-    "genres": [
-     "Drame"
-    ]
-   }
-  },
-  {
    "title": "Les 12 rendez-vous de Noël",
    "year": 2020,
    "runtime": 84,
@@ -7170,97 +6334,6 @@
     "votes": 212,
     "genres": [
      "Comédie dramatique"
-    ]
-   }
-  },
-  {
-   "title": "Les amants de Brasmort",
-   "year": 1950,
-   "runtime": 83,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/7782246-les-amants-de-brasmort.html",
-     "until": 1811800799
-    }
-   ],
-   "director": "Marcello Pagliero",
-   "age": "TP",
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 396178,
-    "rating": 6.2,
-    "url": "https://www.senscritique.com/film/les_amants_du_capricorne/396178",
-    "scTitle": "Les Amants du Capricorne",
-    "votes": 1144,
-    "genres": [
-     "Drame",
-     "Romance"
-    ]
-   }
-  },
-  {
-   "title": "Les jumeaux Winston : scandale et succession",
-   "year": 2025,
-   "runtime": 90,
-   "imdb": "tt28250567",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/les-jumeaux-winston-scandale-et-succession",
-     "until": null
-    }
-   ],
-   "director": "Dylan Vox",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 125427253,
-    "rating": 6.2,
-    "url": "https://www.senscritique.com/film/mon_pere_le_serial_killer/125427253",
-    "scTitle": "Mon père, le serial killer",
-    "votes": 150,
-    "genres": [
-     "Société"
-    ]
-   }
-  },
-  {
-   "title": "Myn Bala, les Guerriers de la steppe",
-   "year": 2012,
-   "runtime": 132,
-   "imdb": "tt1852040",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/myn-bala-les-guerriers-de-la-steppe",
-     "until": null
-    }
-   ],
-   "director": "Akan Satayev",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Drame",
-    "Histoire",
-    "Film de guerre"
-   ],
-   "sc": {
-    "id": 10712013,
-    "rating": 6.2,
-    "url": "https://www.senscritique.com/film/myn_bala_warriors_of_the_steppe/10712013",
-    "scTitle": "Myn Bala: Warriors of the Steppe",
-    "votes": 33,
-    "genres": [
-     "Action",
-     "Aventure",
-     "Drame",
-     "Historique"
     ]
    }
   },
@@ -7641,36 +6714,6 @@
    }
   },
   {
-   "title": "Des souvenirs interdits",
-   "year": 2025,
-   "runtime": 86,
-   "imdb": "tt32321779",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/des-souvenirs-interdits",
-     "until": null
-    }
-   ],
-   "director": null,
-   "age": null,
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 54976910,
-    "rating": 6.1,
-    "url": "https://www.senscritique.com/film/le_son_des_souvenirs/54976910",
-    "scTitle": "Le Son des souvenirs",
-    "votes": 1047,
-    "genres": [
-     "Drame",
-     "Romance"
-    ]
-   }
-  },
-  {
    "title": "Hanna K.",
    "year": 1983,
    "runtime": 100,
@@ -7888,35 +6931,6 @@
    }
   },
   {
-   "title": "Le déni de ma fille",
-   "year": 2026,
-   "runtime": 87,
-   "imdb": "tt39109885",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/le-deni-de-ma-fille",
-     "until": null
-    }
-   ],
-   "director": "Damián Romay",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 73084856,
-    "rating": 6.1,
-    "url": "https://www.senscritique.com/film/la_chambre_d_a_cote/73084856",
-    "scTitle": "La Chambre d'à côté",
-    "votes": 6593,
-    "genres": [
-     "Drame"
-    ]
-   }
-  },
-  {
    "title": "Ni Dieu ni père",
    "year": 2025,
    "runtime": 11,
@@ -8040,39 +7054,6 @@
    }
   },
   {
-   "title": "Schoolgirls",
-   "year": 2020,
-   "runtime": 97,
-   "imdb": "tt10434142",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/129336-000-A/las-ninas/",
-     "until": null
-    },
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/las-ninas",
-     "until": null
-    }
-   ],
-   "director": "Pilar Palomero",
-   "age": null,
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 42919934,
-    "rating": 6.1,
-    "url": "https://www.senscritique.com/film/las_ninas/42919934",
-    "scTitle": "Las niñas",
-    "votes": 257,
-    "genres": [
-     "Drame"
-    ]
-   }
-  },
-  {
    "title": "Shaolin Soccer",
    "year": 2001,
    "runtime": 113,
@@ -8137,34 +7118,6 @@
     "genres": [
      "Action",
      "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "Tu ne me voleras pas ma fille !",
-   "year": 2023,
-   "runtime": 83,
-   "imdb": "tt20757954",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/tu-ne-me-voleras-pas-ma-fille",
-     "until": null
-    }
-   ],
-   "director": "Pasha Patriki",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 73084856,
-    "rating": 6.1,
-    "url": "https://www.senscritique.com/film/la_chambre_d_a_cote/73084856",
-    "scTitle": "La Chambre d'à côté",
-    "votes": 6593,
-    "genres": [
-     "Drame"
     ]
    }
   },
@@ -8282,37 +7235,6 @@
     "votes": 56,
     "genres": [
      "Animation"
-    ]
-   }
-  },
-  {
-   "title": "Forever My Love",
-   "year": 1955,
-   "runtime": 102,
-   "imdb": "tt0048624",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/sissi",
-     "until": null
-    }
-   ],
-   "director": "Ernst Marischka",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Histoire",
-    "Romance"
-   ],
-   "sc": {
-    "id": 487773,
-    "rating": 6,
-    "url": "https://www.senscritique.com/film/sissi/487773",
-    "scTitle": "Sissi",
-    "votes": 2885,
-    "genres": [
-     "Romance"
     ]
    }
   },
@@ -8610,39 +7532,6 @@
     "genres": [
      "Thriller",
      "Science-fiction"
-    ]
-   }
-  },
-  {
-   "title": "Miracle à Manhattan",
-   "year": 2010,
-   "runtime": 90,
-   "imdb": "tt1708459",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/miracle-a-manhattan",
-     "until": null
-    }
-   ],
-   "director": "Michael M. Scott",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Fantastique",
-    "Jeunesse",
-    "Romance"
-   ],
-   "sc": {
-    "id": 18761974,
-    "rating": 6,
-    "url": "https://www.senscritique.com/film/miracle_de_noel_a_manhattan/18761974",
-    "scTitle": "Miracle de Noël à Manhattan",
-    "votes": 22,
-    "genres": [
-     "Fantastique",
-     "Jeunesse"
     ]
    }
   },
@@ -9476,36 +8365,6 @@
    }
   },
   {
-   "title": "Meisjesjaren ener koningin",
-   "year": 1954,
-   "runtime": 108,
-   "imdb": "tt0047259",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/les-jeunes-annees-dune-reine",
-     "until": null
-    }
-   ],
-   "director": "Ernst Marischka",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Histoire",
-    "Romance"
-   ],
-   "sc": {
-    "id": 441241,
-    "rating": 5.9,
-    "url": "https://www.senscritique.com/film/les_jeunes_annees_d_une_reine/441241",
-    "scTitle": "Les Jeunes années d'une reine",
-    "votes": 461,
-    "genres": [
-     "Romance"
-    ]
-   }
-  },
-  {
    "title": "Noël au manoir enchanté",
    "year": 2020,
    "runtime": 84,
@@ -9915,37 +8774,6 @@
    }
   },
   {
-   "title": "La ville du mensonge",
-   "year": 2025,
-   "runtime": 83,
-   "imdb": "tt33064327",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/la-ville-du-mensonge",
-     "until": null
-    }
-   ],
-   "director": "Mike Hoy",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 100478742,
-    "rating": 5.8,
-    "url": "https://www.senscritique.com/film/la_fabrique_du_mensonge/100478742",
-    "scTitle": "La Fabrique du mensonge",
-    "votes": 526,
-    "genres": [
-     "Biopic",
-     "Drame",
-     "Historique",
-     "Guerre"
-    ]
-   }
-  },
-  {
    "title": "Le Noël de Sophie",
    "year": 2019,
    "runtime": 84,
@@ -10096,36 +8924,6 @@
     "votes": 30,
     "genres": [
      "Policier"
-    ]
-   }
-  },
-  {
-   "title": "Les crimes d'une mère",
-   "year": 2022,
-   "runtime": 90,
-   "imdb": "tt15693760",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/les-crimes-dune-mere",
-     "until": null
-    }
-   ],
-   "director": "Dave Thomas",
-   "age": "TP",
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 44752367,
-    "rating": 5.8,
-    "url": "https://www.senscritique.com/film/les_crimes_du_futur/44752367",
-    "scTitle": "Les Crimes du futur",
-    "votes": 7619,
-    "genres": [
-     "Science-fiction",
-     "Épouvante-Horreur",
-     "Drame"
     ]
    }
   },
@@ -10492,36 +9290,6 @@
     "votes": 26,
     "genres": [
      "Drame"
-    ]
-   }
-  },
-  {
-   "title": "Un amour inattendu",
-   "year": 2022,
-   "runtime": 90,
-   "imdb": "tt22306920",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/un-amour-inattendu",
-     "until": null
-    }
-   ],
-   "director": "Aubrey Arnason",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 56133201,
-    "rating": 5.8,
-    "url": "https://www.senscritique.com/film/un_destin_inattendu/56133201",
-    "scTitle": "Un destin inattendu",
-    "votes": 64,
-    "genres": [
-     "Biopic"
     ]
    }
   },
@@ -10947,38 +9715,6 @@
    }
   },
   {
-   "title": "Ophélie",
-   "year": 2019,
-   "runtime": 114,
-   "imdb": "tt5690810",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/ophelie-p_28306",
-     "until": null
-    }
-   ],
-   "director": "Claire McCarthy",
-   "age": "-16",
-   "genres": [
-    "Drame",
-    "Histoire",
-    "Mystère & Thriller",
-    "Romance"
-   ],
-   "sc": {
-    "id": 22466768,
-    "rating": 5.7,
-    "url": "https://www.senscritique.com/film/ophelia/22466768",
-    "scTitle": "Ophelia",
-    "votes": 447,
-    "genres": [
-     "Drame",
-     "Romance"
-    ]
-   }
-  },
-  {
    "title": "Radioactive",
    "year": 2020,
    "runtime": 109,
@@ -11214,36 +9950,6 @@
     "votes": 110,
     "genres": [
      "Drame"
-    ]
-   }
-  },
-  {
-   "title": "Chloé & Théo",
-   "year": 2015,
-   "runtime": 81,
-   "imdb": "tt1754736",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/chloe-and-theo",
-     "until": null
-    }
-   ],
-   "director": "Ezna Sands",
-   "age": null,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "sc": {
-    "id": 15803957,
-    "rating": 5.6,
-    "url": "https://www.senscritique.com/film/chloe_and_theo/15803957",
-    "scTitle": "Chloe and Theo",
-    "votes": 83,
-    "genres": [
-     "Drame",
-     "Comédie"
     ]
    }
   },
@@ -11643,35 +10349,6 @@
    }
   },
   {
-   "title": "Ma sulfureuse meilleure amie",
-   "year": 2021,
-   "runtime": 82,
-   "imdb": "tt14162176",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/ma-sulfureuse-meilleure-amie",
-     "until": null
-    }
-   ],
-   "director": "Ruth Du",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 46349016,
-    "rating": 5.6,
-    "url": "https://www.senscritique.com/film/anne_frank_ma_meilleure_amie/46349016",
-    "scTitle": "Anne Frank, ma meilleure amie",
-    "votes": 513,
-    "genres": [
-     "Drame",
-     "Historique"
-    ]
-   }
-  },
-  {
    "title": "Margot va au Mariage",
    "year": 2007,
    "runtime": 91,
@@ -11937,36 +10614,6 @@
     "votes": 290,
     "genres": [
      "Comédie dramatique"
-    ]
-   }
-  },
-  {
-   "title": "Sous l’emprise du péché",
-   "year": 2025,
-   "runtime": 87,
-   "imdb": "tt37543196",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/sous-lemprise-du-peche",
-     "until": null
-    }
-   ],
-   "director": null,
-   "age": null,
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 64571326,
-    "rating": 5.6,
-    "url": "https://www.senscritique.com/film/mother_land/64571326",
-    "scTitle": "Mother Land",
-    "votes": 1423,
-    "genres": [
-     "Épouvante-Horreur",
-     "Thriller"
     ]
    }
   },
@@ -12584,34 +11231,6 @@
    }
   },
   {
-   "title": "Mystère à l'anglaise",
-   "year": 2024,
-   "runtime": 120,
-   "imdb": "tt27153457",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/mystere-a-langlaise",
-     "until": null
-    }
-   ],
-   "director": "Tim Clague, Danny Stack",
-   "age": "-12",
-   "genres": [
-    "Romance"
-   ],
-   "sc": {
-    "id": 59437201,
-    "rating": 5.5,
-    "url": "https://www.senscritique.com/film/diner_a_langlaise/59437201",
-    "scTitle": "Dîner à l’anglaise",
-    "votes": 433,
-    "genres": [
-     "Comédie"
-    ]
-   }
-  },
-  {
    "title": "Noël au château enchanté",
    "year": 2021,
    "runtime": 84,
@@ -12668,39 +11287,6 @@
     "votes": 31,
     "genres": [
      "Romance"
-    ]
-   }
-  },
-  {
-   "title": "Nuit d'enfer",
-   "year": 2019,
-   "runtime": 88,
-   "imdb": "tt8009314",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/burn",
-     "until": null
-    }
-   ],
-   "director": "Mike Gan",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Comédie",
-    "Policier",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 39729273,
-    "rating": 5.5,
-    "url": "https://www.senscritique.com/film/burn/39729273",
-    "scTitle": "Burn",
-    "votes": 212,
-    "genres": [
-     "Comédie",
-     "Policier",
-     "Thriller"
     ]
    }
   },
@@ -12918,34 +11504,6 @@
     "votes": 51,
     "genres": [
      "Comédie romantique"
-    ]
-   }
-  },
-  {
-   "title": "Un duplex pour trois",
-   "year": 2003,
-   "runtime": 86,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/8936598-un-duplex-pour-trois.html",
-     "until": 1806548400
-    }
-   ],
-   "director": "Danny De Vito",
-   "age": "TP",
-   "genres": [
-    "Comédie"
-   ],
-   "sc": {
-    "id": 484142,
-    "rating": 5.5,
-    "url": "https://www.senscritique.com/film/un_duplex_pour_3/484142",
-    "scTitle": "Un duplex pour 3",
-    "votes": 2657,
-    "genres": [
-     "Comédie"
     ]
    }
   },
@@ -13327,35 +11885,6 @@
    }
   },
   {
-   "title": "L'histoire de Karine",
-   "year": 2023,
-   "runtime": 103,
-   "imdb": "tt19512418",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/brillantes",
-     "until": null
-    }
-   ],
-   "director": "Sylvie Gautier",
-   "age": "TP",
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 46575003,
-    "rating": 5.4,
-    "url": "https://www.senscritique.com/film/brillantes/46575003",
-    "scTitle": "Brillantes",
-    "votes": 182,
-    "genres": [
-     "Comédie",
-     "Drame"
-    ]
-   }
-  },
-  {
    "title": "Le Noël des héros",
    "year": 2019,
    "runtime": 81,
@@ -13538,38 +12067,6 @@
    }
   },
   {
-   "title": "Madame Miracle",
-   "year": 2009,
-   "runtime": 90,
-   "imdb": "tt1431115",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/le-bonheur-en-cadeau",
-     "until": null
-    }
-   ],
-   "director": "Michael M. Scott",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Fantastique",
-    "Jeunesse",
-    "Romance"
-   ],
-   "sc": {
-    "id": 494022,
-    "rating": 5.4,
-    "url": "https://www.senscritique.com/film/le_bonheur_en_cadeau/494022",
-    "scTitle": "Le Bonheur en cadeau",
-    "votes": 82,
-    "genres": [
-     "Romance",
-     "Comédie dramatique"
-    ]
-   }
-  },
-  {
    "title": "Niko le petit renne : Mission Père Noël",
    "year": 2024,
    "runtime": 82,
@@ -13715,36 +12212,6 @@
     "votes": 31,
     "genres": [
      "Drame"
-    ]
-   }
-  },
-  {
-   "title": "Au cœur de l'hiver",
-   "year": 2020,
-   "runtime": 90,
-   "imdb": "tt11439610",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/un-hiver-romantique-p_16375",
-     "until": null
-    }
-   ],
-   "director": "Terry Ingram",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 41426647,
-    "rating": 5.3,
-    "url": "https://www.senscritique.com/film/un_hiver_romantique/41426647",
-    "scTitle": "Un hiver romantique",
-    "votes": 32,
-    "genres": [
-     "Romance"
     ]
    }
   },
@@ -13962,68 +12429,6 @@
     "votes": 306,
     "genres": [
      "Aventure"
-    ]
-   }
-  },
-  {
-   "title": "Les Voyeurs",
-   "year": 2021,
-   "runtime": 117,
-   "imdb": "tt11235772",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/the-voyeurs",
-     "until": null
-    }
-   ],
-   "director": "Michael Mohan",
-   "age": "-18",
-   "genres": [
-    "Drame",
-    "Mystère & Thriller",
-    "Romance"
-   ],
-   "sc": {
-    "id": 43820750,
-    "rating": 5.3,
-    "url": "https://www.senscritique.com/film/the_voyeurs/43820750",
-    "scTitle": "The Voyeurs",
-    "votes": 1158,
-    "genres": [
-     "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "Manhattan Nocturne",
-   "year": 2016,
-   "runtime": 113,
-   "imdb": "tt3100274",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/manhattan-nocturne-p_28457",
-     "until": null
-    }
-   ],
-   "director": "Brian DeCubellis",
-   "age": "-16",
-   "genres": [
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 19456691,
-    "rating": 5.3,
-    "url": "https://www.senscritique.com/film/manhattan_night/19456691",
-    "scTitle": "Manhattan Night",
-    "votes": 407,
-    "genres": [
-     "Drame",
-     "Policier",
-     "Thriller"
     ]
    }
   },
@@ -14455,35 +12860,6 @@
    }
   },
   {
-   "title": "La Cadillac de Dolan",
-   "year": 2009,
-   "runtime": 89,
-   "imdb": "tt0963965",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/la-cadillac-de-dolan",
-     "until": null
-    }
-   ],
-   "director": "Jeff Beesley",
-   "age": "-10",
-   "genres": [
-    "Policier",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 460973,
-    "rating": 5.2,
-    "url": "https://www.senscritique.com/film/dolan_s_cadillac/460973",
-    "scTitle": "Dolan's Cadillac",
-    "votes": 284,
-    "genres": [
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "La Clef",
    "year": 2007,
    "runtime": 115,
@@ -14577,90 +12953,6 @@
     "votes": 192,
     "genres": [
      "Comédie"
-    ]
-   }
-  },
-  {
-   "title": "La dernière vengeance d'une mère",
-   "year": 2024,
-   "runtime": 86,
-   "imdb": "tt29916286",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/la-derniere-vengeance-dun-mere",
-     "until": null
-    }
-   ],
-   "director": "David Benullo",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 45408131,
-    "rating": 5.2,
-    "url": "https://www.senscritique.com/film/la_vengeance_d_une_mere/45408131",
-    "scTitle": "La Vengeance d'une mère",
-    "votes": 33,
-    "genres": [
-     "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "La tentation d'une mère",
-   "year": 2022,
-   "runtime": 88,
-   "imdb": "tt10323178",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/la-tentation-dune-mere",
-     "until": null
-    }
-   ],
-   "director": "Damián Romay",
-   "age": "TP",
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 45408131,
-    "rating": 5.2,
-    "url": "https://www.senscritique.com/film/la_vengeance_d_une_mere/45408131",
-    "scTitle": "La Vengeance d'une mère",
-    "votes": 33,
-    "genres": [
-     "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "La vengeance d'une mythomane",
-   "year": 2023,
-   "runtime": 96,
-   "imdb": "tt23770688",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/la-vengeance-dune-mythomane",
-     "until": null
-    }
-   ],
-   "director": "Courtney Miller",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 45408131,
-    "rating": 5.2,
-    "url": "https://www.senscritique.com/film/la_vengeance_d_une_mere/45408131",
-    "scTitle": "La Vengeance d'une mère",
-    "votes": 33,
-    "genres": [
-     "Thriller"
     ]
    }
   },
@@ -15150,34 +13442,6 @@
    }
   },
   {
-   "title": "Une nouvelle femme de ménage",
-   "year": 2025,
-   "runtime": 90,
-   "imdb": "tt35407904",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/une-nouvelle-femme-de-menage",
-     "until": null
-    }
-   ],
-   "director": "Haylie Duff",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 103535925,
-    "rating": 5.2,
-    "url": "https://www.senscritique.com/film/la_femme_de_menage/103535925",
-    "scTitle": "La Femme de ménage",
-    "votes": 8269,
-    "genres": [
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "Yes, God, Yes",
    "year": 2020,
    "runtime": 78,
@@ -15500,39 +13764,6 @@
    }
   },
   {
-   "title": "Locked In",
-   "year": 2021,
-   "runtime": 90,
-   "imdb": "tt6439792",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/piegees",
-     "until": null
-    }
-   ],
-   "director": "Carlos V. Gutierrez",
-   "age": null,
-   "genres": [
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 43395219,
-    "rating": 5.1,
-    "url": "https://www.senscritique.com/film/locked_down/43395219",
-    "scTitle": "Locked Down",
-    "votes": 375,
-    "genres": [
-     "Comédie",
-     "Drame",
-     "Romance",
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "Miss Noël",
    "year": 2017,
    "runtime": 84,
@@ -15775,38 +14006,6 @@
    }
   },
   {
-   "title": "Un Noël fou fou fou",
-   "year": 2005,
-   "runtime": 90,
-   "imdb": "tt0479152",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/un-noel-de-folie",
-     "until": null
-    }
-   ],
-   "director": "Eleanore Lindo",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Jeunesse",
-    "Romance"
-   ],
-   "sc": {
-    "id": 13009284,
-    "rating": 5.1,
-    "url": "https://www.senscritique.com/film/un_noel_de_folie/13009284",
-    "scTitle": "Un Noël De Folie",
-    "votes": 24,
-    "genres": [
-     "Comédie",
-     "Drame"
-    ]
-   }
-  },
-  {
    "title": "Un héros pour Noël",
    "year": 2017,
    "runtime": 85,
@@ -16011,34 +14210,6 @@
     "votes": 66,
     "genres": [
      "Comédie romantique"
-    ]
-   }
-  },
-  {
-   "title": "Le calendrier de Noël",
-   "year": 2019,
-   "runtime": 90,
-   "imdb": "tt10925460",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/le-calendrier-secret-de-noel",
-     "until": null
-    }
-   ],
-   "director": "Sean McNamara",
-   "age": "TP",
-   "genres": [
-    "Romance"
-   ],
-   "sc": {
-    "id": 43310668,
-    "rating": 5,
-    "url": "https://www.senscritique.com/film/le_calendrier_secret_de_noel/43310668",
-    "scTitle": "Le Calendrier secret de Noël",
-    "votes": 46,
-    "genres": [
-     "Romance"
     ]
    }
   },
@@ -16460,35 +14631,6 @@
     "votes": 590,
     "genres": [
      "Drame"
-    ]
-   }
-  },
-  {
-   "title": "Un enfant à protéger…",
-   "year": 2023,
-   "runtime": 85,
-   "imdb": "tt27327680",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/un-enfant-a-proteger",
-     "until": null
-    }
-   ],
-   "director": "Damián Romay, Bruno Hernández",
-   "age": null,
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 102243532,
-    "rating": 5,
-    "url": "https://www.senscritique.com/film/la_main_sur_le_berceau/102243532",
-    "scTitle": "La Main sur le berceau",
-    "votes": 203,
-    "genres": [
-     "Épouvante-Horreur",
-     "Thriller"
     ]
    }
   },
@@ -17269,36 +15411,6 @@
    }
   },
   {
-   "title": "Une nourrice d'enfer",
-   "year": 2022,
-   "runtime": 88,
-   "imdb": "tt21872682",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/une-nourrice-denfer",
-     "until": null
-    }
-   ],
-   "director": "Colleen Davie Janes",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 46382569,
-    "rating": 4.9,
-    "url": "https://www.senscritique.com/film/nanny/46382569",
-    "scTitle": "Nanny",
-    "votes": 296,
-    "genres": [
-     "Épouvante-Horreur",
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "Winx Club 3D: L'Aventure Magique",
    "year": 2010,
    "runtime": 87,
@@ -17596,37 +15708,6 @@
    }
   },
   {
-   "title": "Lamborghini : L'homme derrière la légende",
-   "year": 2022,
-   "runtime": 97,
-   "imdb": "tt5533370",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/lamborghini-lhomme-derriere-la-legende",
-     "until": null
-    }
-   ],
-   "director": "Bobby Moresco",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Histoire"
-   ],
-   "sc": {
-    "id": 52977336,
-    "rating": 4.8,
-    "url": "https://www.senscritique.com/film/lamborghini_the_man_behind_the_legend/52977336",
-    "scTitle": "Lamborghini : The Man Behind the Legend",
-    "votes": 425,
-    "genres": [
-     "Biopic",
-     "Drame",
-     "Sport"
-    ]
-   }
-  },
-  {
    "title": "Le Sang du cartel",
    "year": 2019,
    "runtime": 93,
@@ -17715,37 +15796,6 @@
     "votes": 150,
     "genres": [
      "Science-fiction",
-     "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "Manipulation : La Voisine d'à côté",
-   "year": 2015,
-   "runtime": 91,
-   "imdb": "tt1629242",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/manipulation-la-voisine-da-cote",
-     "until": null
-    }
-   ],
-   "director": "Elizabeth Allen Rosenbaum",
-   "age": "-12",
-   "genres": [
-    "Drame",
-    "Mystère & Thriller",
-    "Romance"
-   ],
-   "sc": {
-    "id": 13574559,
-    "rating": 4.8,
-    "url": "https://www.senscritique.com/film/careful_what_you_wish_for/13574559",
-    "scTitle": "Careful What You Wish For",
-    "votes": 183,
-    "genres": [
-     "Drame",
      "Thriller"
     ]
    }
@@ -18215,71 +16265,6 @@
    }
   },
   {
-   "title": "Dragon Warriors",
-   "year": 2015,
-   "runtime": 114,
-   "imdb": "tt2170369",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/dragon-warriors",
-     "until": null
-    }
-   ],
-   "director": "Maclain Nelson, Stephen Shimek",
-   "age": null,
-   "genres": [
-    "Action & Aventure",
-    "Comédie",
-    "Fantastique"
-   ],
-   "sc": {
-    "id": 12578245,
-    "rating": 4.7,
-    "url": "https://www.senscritique.com/film/dragon_nest_le_reveil_du_dragon/12578245",
-    "scTitle": "Dragon Nest : Le Réveil du dragon",
-    "votes": 89,
-    "genres": [
-     "Animation",
-     "Aventure",
-     "Fantasy",
-     "Romance"
-    ]
-   }
-  },
-  {
-   "title": "L'amour en double",
-   "year": 2023,
-   "runtime": 100,
-   "imdb": "tt14770620",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/lamour-en-double",
-     "until": null
-    }
-   ],
-   "director": "Andy Fickman",
-   "age": null,
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 55553207,
-    "rating": 4.7,
-    "url": "https://www.senscritique.com/film/one_true_loves/55553207",
-    "scTitle": "One True Loves",
-    "votes": 29,
-    "genres": [
-     "Comédie",
-     "Drame",
-     "Romance"
-    ]
-   }
-  },
-  {
    "title": "La prunelle de mes yeux",
    "year": 2016,
    "runtime": 84,
@@ -18454,35 +16439,6 @@
     "votes": 39,
     "genres": [
      "Romance"
-    ]
-   }
-  },
-  {
-   "title": "Mange, prie, meurs",
-   "year": 2025,
-   "runtime": 85,
-   "imdb": "tt37593100",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/mange-prie-meurs",
-     "until": null
-    }
-   ],
-   "director": "Yan-Kay Crystal Lowe",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 136386128,
-    "rating": 4.7,
-    "url": "https://www.senscritique.com/film/mange_prie_aboie/136386128",
-    "scTitle": "Mange, prie, aboie",
-    "votes": 98,
-    "genres": [
-     "Comédie"
     ]
    }
   },
@@ -19036,68 +16992,6 @@
    }
   },
   {
-   "title": "L'Étrange Noël de Lauren",
-   "year": 2014,
-   "runtime": 88,
-   "imdb": "tt4180032",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/l-etrange-noel-de-lauren-p_5440",
-     "until": null
-    }
-   ],
-   "director": "Peter Sullivan",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 18360364,
-    "rating": 4.6,
-    "url": "https://www.senscritique.com/film/noel_sous_les_couvertures/18360364",
-    "scTitle": "Noël sous les couvertures",
-    "votes": 103,
-    "genres": [
-     "Romance"
-    ]
-   }
-  },
-  {
-   "title": "La Traque du diable",
-   "year": 2019,
-   "runtime": 100,
-   "imdb": "tt5792656",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/la-traque-du-diable",
-     "until": null
-    }
-   ],
-   "director": "Jason Cabell",
-   "age": null,
-   "genres": [
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 39872411,
-    "rating": 4.6,
-    "url": "https://www.senscritique.com/film/running_with_the_devil/39872411",
-    "scTitle": "Running with the Devil",
-    "votes": 247,
-    "genres": [
-     "Policier",
-     "Drame",
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "Le Cœur a ses raisons : Le Journal d'une institutrice",
    "year": 2013,
    "runtime": 90,
@@ -19405,63 +17299,6 @@
    }
   },
   {
-   "title": "À la Poursuite du Manuscrit Sacré",
-   "year": 2016,
-   "runtime": 92,
-   "imdb": "tt4827878",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/a-la-poursuite-du-manuscrit-sacre-p_7955",
-     "until": null
-    }
-   ],
-   "director": "Amin Matalqa",
-   "age": "TP",
-   "genres": [
-    "Action & Aventure",
-    "Drame"
-   ],
-   "sc": {
-    "id": 22834842,
-    "rating": 4.6,
-    "url": "https://www.senscritique.com/film/the_rendezvous/22834842",
-    "scTitle": "The Rendezvous",
-    "votes": 23,
-    "genres": [
-     "Aventure",
-     "Action"
-    ]
-   }
-  },
-  {
-   "title": "1 transat pour 8",
-   "year": 2006,
-   "runtime": 90,
-   "imdb": "tt0496585",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/un-transat-pour-huit",
-     "until": null
-    }
-   ],
-   "director": "Pierre Joassin",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Romance"
-   ],
-   "sc": {
-    "id": 9008807,
-    "rating": 4.5,
-    "url": "https://www.senscritique.com/film/un_transat_pour_huit/9008807",
-    "scTitle": "Un transat pour huit",
-    "votes": 21,
-    "genres": []
-   }
-  },
-  {
    "title": "C'est pas ma faute !",
    "year": 1999,
    "runtime": 90,
@@ -19699,36 +17536,6 @@
     "genres": [
      "Comédie",
      "Romance"
-    ]
-   }
-  },
-  {
-   "title": "L'amour à nouveau",
-   "year": 2018,
-   "runtime": 75,
-   "imdb": "tt9256578",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/lamour-a-nouveau",
-     "until": null
-    }
-   ],
-   "director": "Mike Mayhall, Dan Garcia",
-   "age": null,
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 39946870,
-    "rating": 4.5,
-    "url": "https://www.senscritique.com/film/falling_inn_love/39946870",
-    "scTitle": "Falling Inn Love",
-    "votes": 904,
-    "genres": [
-     "Comédie romantique"
     ]
    }
   },
@@ -20026,37 +17833,6 @@
    }
   },
   {
-   "title": "Ransom games",
-   "year": 2016,
-   "runtime": 107,
-   "imdb": "tt2782844",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/ransom-games",
-     "until": null
-    }
-   ],
-   "director": "Jim Gillespie",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 15733286,
-    "rating": 4.5,
-    "url": "https://www.senscritique.com/film/billionaire_ransom/15733286",
-    "scTitle": "Billionaire Ransom",
-    "votes": 96,
-    "genres": [
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "Six Bullets",
    "year": 2012,
    "runtime": 115,
@@ -20113,37 +17889,6 @@
     "votes": 227,
     "genres": [
      "Comédie"
-    ]
-   }
-  },
-  {
-   "title": "The Lock Master",
-   "year": 2023,
-   "runtime": 91,
-   "imdb": "tt15829724",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/the-lock-master-p_28671",
-     "until": null
-    }
-   ],
-   "director": "Nicolas Duchemin Harvard",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 54813354,
-    "rating": 4.5,
-    "url": "https://www.senscritique.com/film/the_locksmith/54813354",
-    "scTitle": "The Locksmith",
-    "votes": 33,
-    "genres": [
-     "Thriller"
     ]
    }
   },
@@ -20237,34 +17982,6 @@
      "Policier",
      "Drame",
      "Épouvante-Horreur",
-     "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "Creuser pour survivre",
-   "year": 2022,
-   "runtime": 90,
-   "imdb": "tt14830582",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/creuser-pour-survivre",
-     "until": null
-    }
-   ],
-   "director": "K. Asher Levin",
-   "age": "-12",
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 52383631,
-    "rating": 4.4,
-    "url": "https://www.senscritique.com/film/dig/52383631",
-    "scTitle": "Dig",
-    "votes": 25,
-    "genres": [
      "Thriller"
     ]
    }
@@ -20598,39 +18315,6 @@
     "votes": 395,
     "genres": [
      "Comédie"
-    ]
-   }
-  },
-  {
-   "title": "Alien Predator",
-   "year": 2018,
-   "runtime": 87,
-   "imdb": "tt8633296",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/alien-predator",
-     "until": null
-    }
-   ],
-   "director": "Jared Cohn",
-   "age": "-16",
-   "genres": [
-    "Action & Aventure",
-    "Fantastique",
-    "Horreur",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 11683232,
-    "rating": 4.3,
-    "url": "https://www.senscritique.com/film/the_predator/11683232",
-    "scTitle": "The Predator",
-    "votes": 6621,
-    "genres": [
-     "Action",
-     "Science-fiction"
     ]
    }
   },
@@ -21115,37 +18799,6 @@
    }
   },
   {
-   "title": "Braquage à l'américaine",
-   "year": 2014,
-   "runtime": 94,
-   "imdb": "tt2923316",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/american-heist",
-     "until": null
-    }
-   ],
-   "director": "Sarik Andreasyan",
-   "age": "-10",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 12000649,
-    "rating": 4.2,
-    "url": "https://www.senscritique.com/film/american_heist/12000649",
-    "scTitle": "American Heist",
-    "votes": 405,
-    "genres": [
-     "Action"
-    ]
-   }
-  },
-  {
    "title": "Curvature",
    "year": 2017,
    "runtime": 90,
@@ -21235,34 +18888,6 @@
     "votes": 150,
     "genres": [
      "Drame"
-    ]
-   }
-  },
-  {
-   "title": "L'effet Miroir",
-   "year": 2018,
-   "runtime": 104,
-   "imdb": "tt6083648",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/the-watcher",
-     "until": null
-    }
-   ],
-   "director": "Tim Hunter",
-   "age": "-12",
-   "genres": [
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 27365326,
-    "rating": 4.2,
-    "url": "https://www.senscritique.com/film/the_watcher/27365326",
-    "scTitle": "The Watcher",
-    "votes": 270,
-    "genres": [
-     "Thriller"
     ]
    }
   },
@@ -21419,36 +19044,6 @@
    }
   },
   {
-   "title": "Une lune de miel mortelle",
-   "year": 2025,
-   "runtime": 90,
-   "imdb": "tt34224050",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/une-lune-de-miel-mortelle",
-     "until": null
-    }
-   ],
-   "director": "Haylie Duff",
-   "age": null,
-   "genres": [
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 106233985,
-    "rating": 4.2,
-    "url": "https://www.senscritique.com/film/lune_de_miel_avec_ma_mere/106233985",
-    "scTitle": "Lune de miel avec ma mère",
-    "votes": 492,
-    "genres": [
-     "Comédie"
-    ]
-   }
-  },
-  {
    "title": "Veux-tu toujours m'épouser ?",
    "year": 2013,
    "runtime": 90,
@@ -21474,39 +19069,6 @@
     "votes": 26,
     "genres": [
      "Comédie romantique"
-    ]
-   }
-  },
-  {
-   "title": "‎Les Justiciers de l'Ombre",
-   "year": 2025,
-   "runtime": 91,
-   "imdb": "tt18469390",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/les-justiciers-de-lombre",
-     "until": null
-    }
-   ],
-   "director": "Phil Blattenberger",
-   "age": "-12",
-   "genres": [
-    "Policier",
-    "Drame",
-    "Mystère & Thriller",
-    "Film de guerre",
-    "Western"
-   ],
-   "sc": {
-    "id": 105304357,
-    "rating": 4.2,
-    "url": "https://www.senscritique.com/film/laws_of_man/105304357",
-    "scTitle": "Laws of Man",
-    "votes": 25,
-    "genres": [
-     "Policier",
-     "Thriller"
     ]
    }
   },
@@ -21571,34 +19133,6 @@
      "Drame",
      "Historique",
      "Western"
-    ]
-   }
-  },
-  {
-   "title": "D'amour et d'orchidée",
-   "year": 2016,
-   "runtime": 87,
-   "imdb": "tt5288136",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/d-amour-et-d-orchidee-p_6518",
-     "until": null
-    }
-   ],
-   "director": "W.D. Hogan",
-   "age": null,
-   "genres": [
-    "Romance"
-   ],
-   "sc": {
-    "id": 17367697,
-    "rating": 4.1,
-    "url": "https://www.senscritique.com/film/the_late_bloomer/17367697",
-    "scTitle": "The Late Bloomer",
-    "votes": 342,
-    "genres": [
-     "Comédie"
     ]
    }
   },
@@ -21785,35 +19319,6 @@
    }
   },
   {
-   "title": "Methgator",
-   "year": 2024,
-   "runtime": 85,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/methgator",
-     "until": null
-    }
-   ],
-   "director": "Christopher Ray",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure"
-   ],
-   "sc": {
-    "id": 96439169,
-    "rating": 4.1,
-    "url": "https://www.senscritique.com/film/attack_of_the_meth_gator/96439169",
-    "scTitle": "Attack of the Meth Gator",
-    "votes": 25,
-    "genres": [
-     "Épouvante-Horreur",
-     "Science-fiction"
-    ]
-   }
-  },
-  {
    "title": "Playback",
    "year": 2012,
    "runtime": 95,
@@ -21931,38 +19436,6 @@
     "genres": [
      "Fantastique",
      "Romance"
-    ]
-   }
-  },
-  {
-   "title": "Under Still Waters",
-   "year": 2008,
-   "runtime": 85,
-   "imdb": "tt0902337",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/under-still-waters",
-     "until": null
-    }
-   ],
-   "director": "Carolyn Miller",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Horreur",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 397355,
-    "rating": 4.1,
-    "url": "https://www.senscritique.com/film/la_malediction_des_profondeurs/397355",
-    "scTitle": "La Malédiction des profondeurs",
-    "votes": 117,
-    "genres": [
-     "Épouvante-Horreur",
-     "Thriller"
     ]
    }
   },
@@ -22109,39 +19582,6 @@
     "votes": 1659,
     "genres": [
      "Comédie"
-    ]
-   }
-  },
-  {
-   "title": "La Fille du roi",
-   "year": 2022,
-   "runtime": 94,
-   "imdb": "tt2328678",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/the-kings-daughter",
-     "until": null
-    }
-   ],
-   "director": "Sean McNamara",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Fantastique",
-    "Jeunesse",
-    "Romance"
-   ],
-   "sc": {
-    "id": 11851295,
-    "rating": 4,
-    "url": "https://www.senscritique.com/film/the_king_s_daughter/11851295",
-    "scTitle": "The King's Daughter",
-    "votes": 111,
-    "genres": [
-     "Aventure",
-     "Action",
-     "Romance"
     ]
    }
   },
@@ -22359,37 +19799,6 @@
    }
   },
   {
-   "title": "Confessions d'une Camgirl",
-   "year": 2021,
-   "runtime": 87,
-   "imdb": "tt14864222",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/confessions-dune-camgirl",
-     "until": null
-    }
-   ],
-   "director": "Curtis Crawford",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 45433882,
-    "rating": 3.9,
-    "url": "https://www.senscritique.com/film/confessions_d_une_fille_invisible/45433882",
-    "scTitle": "Confessions d'une fille invisible",
-    "votes": 148,
-    "genres": [
-     "Comédie",
-     "Drame",
-     "Jeunesse"
-    ]
-   }
-  },
-  {
    "title": "Dark Game",
    "year": 2024,
    "runtime": 100,
@@ -22479,40 +19888,6 @@
     "genres": [
      "Action",
      "Sport"
-    ]
-   }
-  },
-  {
-   "title": "Le Sang de la rédemption",
-   "year": 2013,
-   "runtime": 85,
-   "imdb": "tt2510268",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/le-sang-de-la-redemption-blood-of-redemption",
-     "until": null
-    }
-   ],
-   "director": "Giorgio Serafini",
-   "age": "-10",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 10405872,
-    "rating": 3.9,
-    "url": "https://www.senscritique.com/film/blood_of_redemption/10405872",
-    "scTitle": "Blood of Redemption",
-    "votes": 38,
-    "genres": [
-     "Action",
-     "Policier",
-     "Drame",
-     "Thriller"
     ]
    }
   },
@@ -22664,36 +20039,6 @@
    }
   },
   {
-   "title": "Rituel meurtrier",
-   "year": 2023,
-   "runtime": 92,
-   "imdb": "tt13141250",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/the-ritual-killer",
-     "until": null
-    }
-   ],
-   "director": "George Gallo",
-   "age": null,
-   "genres": [
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 45424348,
-    "rating": 3.9,
-    "url": "https://www.senscritique.com/film/the_ritual_killer/45424348",
-    "scTitle": "The Ritual Killer",
-    "votes": 189,
-    "genres": [
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "Sherlock Holmes : Les Mystères de Londres",
    "year": 2010,
    "runtime": 89,
@@ -22758,37 +20103,6 @@
    }
   },
   {
-   "title": "Valentine",
-   "year": 2003,
-   "runtime": 90,
-   "imdb": "tt0380791",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/valentine",
-     "until": null
-    }
-   ],
-   "director": "Eric Summer",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 405896,
-    "rating": 3.9,
-    "url": "https://www.senscritique.com/film/mortelle_st_valentin/405896",
-    "scTitle": "Mortelle St-Valentin",
-    "votes": 1745,
-    "genres": [
-     "Thriller",
-     "Épouvante-Horreur"
-    ]
-   }
-  },
-  {
    "title": "Diablo : The Ultimate Race",
    "year": 2019,
    "runtime": 110,
@@ -22814,35 +20128,6 @@
     "votes": 41,
     "genres": [
      "Action"
-    ]
-   }
-  },
-  {
-   "title": "Divorce Invitation",
-   "year": 2012,
-   "runtime": 110,
-   "imdb": "tt2006721",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/divorce-invitation",
-     "until": null
-    }
-   ],
-   "director": "S.V. Krishna Reddy",
-   "age": null,
-   "genres": [
-    "Comédie",
-    "Romance"
-   ],
-   "sc": {
-    "id": 10586337,
-    "rating": 3.8,
-    "url": "https://www.senscritique.com/film/divorce_invitation/10586337",
-    "scTitle": "Un Mariage encombrant",
-    "votes": 24,
-    "genres": [
-     "Comédie romantique"
     ]
    }
   },
@@ -23278,37 +20563,6 @@
    }
   },
   {
-   "title": "Soif de vengeance",
-   "year": 2022,
-   "runtime": 96,
-   "imdb": "tt14849038",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/vendetta",
-     "until": null
-    }
-   ],
-   "director": "Jared Cohn",
-   "age": "-10",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 47207013,
-    "rating": 3.7,
-    "url": "https://www.senscritique.com/film/vendetta/47207013",
-    "scTitle": "Vendetta",
-    "votes": 59,
-    "genres": [
-     "Action",
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "The Duke",
    "year": 2016,
    "runtime": 91,
@@ -23402,35 +20656,6 @@
     "votes": 161,
     "genres": [
      "Comédie romantique"
-    ]
-   }
-  },
-  {
-   "title": "Un Noël tout doux",
-   "year": 2023,
-   "runtime": 90,
-   "imdb": "tt28155419",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/une-styliste-a-noel-chez-les-alpagas",
-     "until": null
-    }
-   ],
-   "director": "Michael Kennedy",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Romance"
-   ],
-   "sc": {
-    "id": 53190570,
-    "rating": 3.7,
-    "url": "https://www.senscritique.com/film/notre_noel_a_la_ferme/53190570",
-    "scTitle": "Notre Noël à la ferme",
-    "votes": 49,
-    "genres": [
-     "Comédie"
     ]
    }
   },
@@ -24319,39 +21544,6 @@
    }
   },
   {
-   "title": "La Nouvelle ère de glace",
-   "year": 2011,
-   "runtime": 91,
-   "imdb": "tt1846444",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/2012-ice-age",
-     "until": null
-    }
-   ],
-   "director": "Trey Stokes, Travis Fort",
-   "age": null,
-   "genres": [
-    "Action & Aventure",
-    "Drame",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 467672,
-    "rating": 3.4,
-    "url": "https://www.senscritique.com/film/2012_ice_age/467672",
-    "scTitle": "2012 : Ice Age",
-    "votes": 248,
-    "genres": [
-     "Action",
-     "Science-fiction",
-     "Catastrophe"
-    ]
-   }
-  },
-  {
    "title": "Le Combat final",
    "year": 2016,
    "runtime": 121,
@@ -24694,139 +21886,6 @@
    }
   },
   {
-   "title": "Occupation",
-   "year": 2018,
-   "runtime": 92,
-   "imdb": "tt5207004",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/occupation",
-     "until": null
-    }
-   ],
-   "director": "Michael Miller",
-   "age": null,
-   "genres": [
-    "Action & Aventure",
-    "Drame",
-    "Science-Fiction",
-    "Film de guerre"
-   ],
-   "sc": {
-    "id": 32728900,
-    "rating": 3.3,
-    "url": "https://www.senscritique.com/film/invaders/32728900",
-    "scTitle": "Invaders",
-    "votes": 114,
-    "genres": [
-     "Science-fiction",
-     "Action"
-    ]
-   }
-  },
-  {
-   "title": "S'échapper à tout prix",
-   "year": 2021,
-   "runtime": 90,
-   "imdb": "tt13033790",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/sechapper-a-tout-prix",
-     "until": null
-    }
-   ],
-   "director": "David Benullo",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Horreur",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 44861001,
-    "rating": 3.3,
-    "url": "https://www.senscritique.com/film/hostage_game/44861001",
-    "scTitle": "Hostage Game",
-    "votes": 36,
-    "genres": [
-     "Action",
-     "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "Sharknado : The 4th Awakens",
-   "year": 2016,
-   "runtime": 90,
-   "imdb": "tt4831420",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/sharknado-4-le-4eme-reveil",
-     "until": null
-    }
-   ],
-   "director": "Anthony C. Ferrante",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Comédie",
-    "Horreur",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 16656537,
-    "rating": 3.3,
-    "url": "https://www.senscritique.com/film/sharknado_4_le_4eme_reveil/16656537",
-    "scTitle": "Sharknado 4, le 4ème réveil",
-    "votes": 509,
-    "genres": [
-     "Science-fiction",
-     "Comédie",
-     "Catastrophe"
-    ]
-   }
-  },
-  {
-   "title": "The Last Sharknado : It's About Time !",
-   "year": 2018,
-   "runtime": 90,
-   "imdb": "tt8031422",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/sharknado-6-le-dernier-sharknado",
-     "until": null
-    }
-   ],
-   "director": "Anthony C. Ferrante",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Comédie",
-    "Fantastique",
-    "Horreur",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 30779743,
-    "rating": 3.3,
-    "url": "https://www.senscritique.com/film/sharknado_6/30779743",
-    "scTitle": "Sharknado 6",
-    "votes": 249,
-    "genres": [
-     "Science-fiction",
-     "Comédie",
-     "Catastrophe"
-    ]
-   }
-  },
-  {
    "title": "A.R.I.",
    "year": 2022,
    "runtime": 89,
@@ -24946,41 +22005,6 @@
      "Aventure",
      "Science-fiction",
      "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "Sharknado 5 : Fourmillement planétaire",
-   "year": 2017,
-   "runtime": 89,
-   "imdb": "tt6298780",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/sharknado-5-le-grouillement-final",
-     "until": null
-    }
-   ],
-   "director": "Anthony C. Ferrante",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Comédie",
-    "Fantastique",
-    "Horreur",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 24018746,
-    "rating": 3.2,
-    "url": "https://www.senscritique.com/film/sharknado_5_global_swarming/24018746",
-    "scTitle": "Sharknado 5 : Global Swarming",
-    "votes": 363,
-    "genres": [
-     "Science-fiction",
-     "Comédie",
-     "Catastrophe"
     ]
    }
   },
@@ -25166,39 +22190,6 @@
     "votes": 99,
     "genres": [
      "Comédie"
-    ]
-   }
-  },
-  {
-   "title": "Menace sismique",
-   "year": 2009,
-   "runtime": 90,
-   "imdb": "tt1436432",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/megafault",
-     "until": null
-    }
-   ],
-   "director": "David Michael Latt",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Drame",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 421670,
-    "rating": 3.1,
-    "url": "https://www.senscritique.com/film/secousse_sismique/421670",
-    "scTitle": "Secousse sismique",
-    "votes": 40,
-    "genres": [
-     "Drame",
-     "Science-fiction",
-     "Catastrophe"
     ]
    }
   },
@@ -26009,38 +23000,6 @@
    }
   },
   {
-   "title": "David et Goliath",
-   "year": 2016,
-   "runtime": 75,
-   "imdb": "tt4352408",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/david-et-goliath",
-     "until": null
-    }
-   ],
-   "director": "Wallace Brothers",
-   "age": "-10",
-   "genres": [
-    "Action & Aventure",
-    "Drame"
-   ],
-   "sc": {
-    "id": 22104949,
-    "rating": 2.8,
-    "url": "https://www.senscritique.com/film/david_and_goliath/22104949",
-    "scTitle": "David and Goliath",
-    "votes": 119,
-    "genres": [
-     "Drame",
-     "Aventure",
-     "Action",
-     "Péplum"
-    ]
-   }
-  },
-  {
    "title": "End of a Gun",
    "year": 2016,
    "runtime": 87,
@@ -26194,36 +23153,6 @@
    }
   },
   {
-   "title": "Jeu fatal",
-   "year": 2021,
-   "runtime": 100,
-   "imdb": "tt14577300",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/fortress-i",
-     "until": null
-    }
-   ],
-   "director": "James Cullen Bressack",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 45425826,
-    "rating": 2.8,
-    "url": "https://www.senscritique.com/film/fortress/45425826",
-    "scTitle": "Fortress",
-    "votes": 169,
-    "genres": [
-     "Action",
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "La Légende des mondes",
    "year": 2012,
    "runtime": 87,
@@ -26251,104 +23180,6 @@
      "Action",
      "Aventure",
      "Fantasy"
-    ]
-   }
-  },
-  {
-   "title": "Le Trésor perdu de Tom Sawyer",
-   "year": 2023,
-   "runtime": 88,
-   "imdb": "tt14033342",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/le-tresor-perdu-de-tom-sawyer",
-     "until": null
-    }
-   ],
-   "director": "Kirk Harris",
-   "age": null,
-   "genres": [
-    "Action & Aventure",
-    "Jeunesse"
-   ],
-   "sc": {
-    "id": 55470673,
-    "rating": 2.8,
-    "url": "https://www.senscritique.com/film/the_quest_for_tom_sawyer_s_gold/55470673",
-    "scTitle": "The Quest for Tom Sawyer's Gold",
-    "votes": 27,
-    "genres": [
-     "Aventure"
-    ]
-   }
-  },
-  {
-   "title": "Lost Time, Monde perdu",
-   "year": 2009,
-   "runtime": 90,
-   "imdb": "tt1410205",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/lost-time-monde-perdu-p_28571",
-     "until": null
-    }
-   ],
-   "director": "C. Thomas Howell",
-   "age": "TP",
-   "genres": [
-    "Action & Aventure",
-    "Drame",
-    "Fantastique",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 18883520,
-    "rating": 2.8,
-    "url": "https://www.senscritique.com/film/les_rescapes_du_monde_perdu/18883520",
-    "scTitle": "Les rescapés du monde perdu",
-    "votes": 91,
-    "genres": [
-     "Action",
-     "Fantastique",
-     "Science-fiction"
-    ]
-   }
-  },
-  {
-   "title": "Menace planétaire",
-   "year": 2010,
-   "runtime": 94,
-   "imdb": "tt1265621",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/quantum-apocalypse-menace-planetaire",
-     "until": null
-    }
-   ],
-   "director": "Justin Jones",
-   "age": "TP",
-   "genres": [
-    "Action & Aventure",
-    "Drame",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 464724,
-    "rating": 2.8,
-    "url": "https://www.senscritique.com/film/quantum_apocalypse/464724",
-    "scTitle": "Quantum Apocalypse",
-    "votes": 46,
-    "genres": [
-     "Action",
-     "Science-fiction",
-     "Thriller",
-     "Drame",
-     "Aventure"
     ]
    }
   },
@@ -26381,39 +23212,6 @@
      "Action",
      "Science-fiction",
      "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "Summer Shark Attack",
-   "year": 2016,
-   "runtime": 88,
-   "imdb": "tt5606742",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/summer-shark-attack",
-     "until": null
-    }
-   ],
-   "director": "Misty Talley",
-   "age": "-10",
-   "genres": [
-    "Action & Aventure",
-    "Comédie",
-    "Drame",
-    "Horreur",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 20677313,
-    "rating": 2.8,
-    "url": "https://www.senscritique.com/film/ozark_sharks/20677313",
-    "scTitle": "Ozark Sharks",
-    "votes": 37,
-    "genres": [
-     "Science-fiction"
     ]
    }
   },
@@ -26691,36 +23489,6 @@
    }
   },
   {
-   "title": "Permis de tuer",
-   "year": 2016,
-   "runtime": 90,
-   "imdb": "tt5470222",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/permis-de-tuer",
-     "until": null
-    }
-   ],
-   "director": "Keoni Waxman",
-   "age": null,
-   "genres": [
-    "Action & Aventure",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 23255926,
-    "rating": 2.7,
-    "url": "https://www.senscritique.com/film/contract_to_kill/23255926",
-    "scTitle": "Contract to Kill",
-    "votes": 52,
-    "genres": [
-     "Action",
-     "Thriller"
-    ]
-   }
-  },
-  {
    "title": "Rage of Stars",
    "year": 2026,
    "runtime": 106,
@@ -26908,40 +23676,6 @@
      "Aventure",
      "Action",
      "Fantastique"
-    ]
-   }
-  },
-  {
-   "title": "Traque sans merci",
-   "year": 2008,
-   "runtime": 96,
-   "imdb": "tt1107859",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/traque-sans-merci",
-     "until": null
-    }
-   ],
-   "director": "Jeff F. King",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 396095,
-    "rating": 2.7,
-    "url": "https://www.senscritique.com/film/killing_point/396095",
-    "scTitle": "Killing Point",
-    "votes": 140,
-    "genres": [
-     "Action",
-     "Policier",
-     "Drame",
-     "Thriller"
     ]
    }
   },
@@ -27207,37 +23941,6 @@
      "Action",
      "Science-fiction",
      "Thriller"
-    ]
-   }
-  },
-  {
-   "title": "Grimm Avengers 2",
-   "year": 2018,
-   "runtime": 88,
-   "imdb": "tt8159584",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/avengers-grimm-time-wars",
-     "until": null
-    }
-   ],
-   "director": "Maximilian Elfeldt",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Fantastique"
-   ],
-   "sc": {
-    "id": 35283375,
-    "rating": 2.5,
-    "url": "https://www.senscritique.com/film/avengers_grimm_time_wars/35283375",
-    "scTitle": "Avengers Grimm : Time Wars",
-    "votes": 38,
-    "genres": [
-     "Action",
-     "Aventure",
-     "Fantasy"
     ]
    }
   },
@@ -27661,37 +24364,6 @@
    }
   },
   {
-   "title": "Mars Apocalypse",
-   "year": 2015,
-   "runtime": 90,
-   "imdb": "tt4943934",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/mars-apocalypse",
-     "until": null
-    }
-   ],
-   "director": "Scott Wheeler",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Horreur",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 17099330,
-    "rating": 2.3,
-    "url": "https://www.senscritique.com/film/martian_land/17099330",
-    "scTitle": "Martian Land",
-    "votes": 45,
-    "genres": [
-     "Science-fiction"
-    ]
-   }
-  },
-  {
    "title": "Planet Dune",
    "year": 2021,
    "runtime": 86,
@@ -27880,38 +24552,6 @@
     "votes": 100,
     "genres": [
      "Action"
-    ]
-   }
-  },
-  {
-   "title": "La Saison des Requins",
-   "year": 2020,
-   "runtime": 87,
-   "imdb": "tt12906784",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/shark-season-p_28432",
-     "until": null
-    }
-   ],
-   "director": "Jared Cohn",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Horreur",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 42344762,
-    "rating": 2.1,
-    "url": "https://www.senscritique.com/film/shark_season/42344762",
-    "scTitle": "Shark Season",
-    "votes": 32,
-    "genres": [
-     "Action",
-     "Épouvante-Horreur",
-     "Thriller"
     ]
    }
   },
@@ -28114,6 +24754,30 @@
    }
   },
   {
+   "title": "1 transat pour 8",
+   "year": 2006,
+   "runtime": 90,
+   "imdb": "tt0496585",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/un-transat-pour-huit",
+     "until": null
+    }
+   ],
+   "director": "Pierre Joassin",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "12 défis pour Noël",
    "year": 2023,
    "runtime": 89,
@@ -28132,14 +24796,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 70835165,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/douze_defis_pour_noel/70835165",
-    "scTitle": "Douze défis pour Noël",
-    "votes": 8,
-    "genres": [
-     "Comédie romantique"
-    ]
+    "url": null
    }
   },
   {
@@ -28200,6 +24859,35 @@
    }
   },
   {
+   "title": "2 ou 3 choses que je sais d'elle",
+   "year": 1967,
+   "runtime": 87,
+   "imdb": "tt0060304",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/112234-000-A/deux-ou-trois-choses-que-je-sais-d-elle/",
+     "until": null
+    },
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/deux-ou-trois-choses-que-je-sais-delle",
+     "until": null
+    }
+   ],
+   "director": "Jean-Luc Godard",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "20 ans à nouveau!",
    "year": 2021,
    "runtime": 84,
@@ -28220,16 +24908,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 45448482,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/vingt_ans_a_nouveau/45448482",
-    "scTitle": "Vingt ans à nouveau !",
-    "votes": 10,
-    "genres": [
-     "Romance",
-     "Comédie",
-     "Fantastique"
-    ]
+    "url": null
    }
   },
   {
@@ -28386,14 +25067,9 @@
     "Drame"
    ],
    "sc": {
-    "id": 134091777,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/l_art_fait_mouche/134091777",
-    "scTitle": "L'art fait mouche",
-    "votes": 13,
-    "genres": [
-     "Comédie"
-    ]
+    "url": null
    }
   },
   {
@@ -28474,14 +25150,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 45440777,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/influence_les_armes_de_la_com/45440777",
-    "scTitle": "Influence - Les Armes de la com",
-    "votes": 10,
-    "genres": [
-     "Politique"
-    ]
+    "url": null
    }
   },
   {
@@ -28503,14 +25174,9 @@
     "Histoire"
    ],
    "sc": {
-    "id": 42254593,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/one_man_and_his_shoes/42254593",
-    "scTitle": "One Man and His Shoes",
-    "votes": 3,
-    "genres": [
-     "Biopic"
-    ]
+    "url": null
    }
   },
   {
@@ -28533,15 +25199,9 @@
     "Jeunesse"
    ],
    "sc": {
-    "id": 39653727,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/adventures_of_aladdin/39653727",
-    "scTitle": "Adventures of Aladdin",
-    "votes": 19,
-    "genres": [
-     "Fantastique",
-     "Aventure"
-    ]
+    "url": null
    }
   },
   {
@@ -28571,6 +25231,33 @@
     "genres": [
      "Catastrophe"
     ]
+   }
+  },
+  {
+   "title": "Alien Predator",
+   "year": 2018,
+   "runtime": 87,
+   "imdb": "tt8633296",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/alien-predator",
+     "until": null
+    }
+   ],
+   "director": "Jared Cohn",
+   "age": "-16",
+   "genres": [
+    "Action & Aventure",
+    "Fantastique",
+    "Horreur",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -28887,14 +25574,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 40798876,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/love_romance_chocolate/40798876",
-    "scTitle": "Love, Romance & Chocolate",
-    "votes": 18,
-    "genres": [
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -29171,16 +25853,9 @@
     "Histoire"
    ],
    "sc": {
-    "id": 43076148,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/arthur_merlin_knights_of_camelot/43076148",
-    "scTitle": "Arthur & Merlin: Knights of Camelot",
-    "votes": 7,
-    "genres": [
-     "Action",
-     "Aventure",
-     "Historique"
-    ]
+    "url": null
    }
   },
   {
@@ -29290,6 +25965,31 @@
     "genres": [
      "Action"
     ]
+   }
+  },
+  {
+   "title": "Au cœur de l'hiver",
+   "year": 2020,
+   "runtime": 90,
+   "imdb": "tt11439610",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/un-hiver-romantique-p_16375",
+     "until": null
+    }
+   ],
+   "director": "Terry Ingram",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -29790,15 +26490,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 56531466,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/black_warrant/56531466",
-    "scTitle": "Black Warrant",
-    "votes": 14,
-    "genres": [
-     "Action",
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -29888,6 +26582,32 @@
      "Aventure",
      "Science-fiction"
     ]
+   }
+  },
+  {
+   "title": "Braquage à l'américaine",
+   "year": 2014,
+   "runtime": 94,
+   "imdb": "tt2923316",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/american-heist",
+     "until": null
+    }
+   ],
+   "director": "Sarik Andreasyan",
+   "age": "-10",
+   "genres": [
+    "Action & Aventure",
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -30168,14 +26888,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 68699756,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/noel_a_mistletoe_lake/68699756",
-    "scTitle": "Noël à Mistletoe Lake",
-    "votes": 6,
-    "genres": [
-     "Comédie romantique"
-    ]
+    "url": null
    }
   },
   {
@@ -30230,14 +26945,9 @@
     "Film de guerre"
    ],
    "sc": {
-    "id": 127590103,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/operation_seawolf/127590103",
-    "scTitle": "Operation Seawolf",
-    "votes": 7,
-    "genres": [
-     "Guerre"
-    ]
+    "url": null
    }
   },
   {
@@ -30481,6 +27191,30 @@
    }
   },
   {
+   "title": "Chloé & Théo",
+   "year": 2015,
+   "runtime": 81,
+   "imdb": "tt1754736",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/chloe-and-theo",
+     "until": null
+    }
+   ],
+   "director": "Ezna Sands",
+   "age": null,
+   "genres": [
+    "Comédie",
+    "Drame"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Chronique des rendez-vous désastreux",
    "year": 2017,
    "runtime": 84,
@@ -30510,6 +27244,29 @@
    }
   },
   {
+   "title": "Clara et associés",
+   "year": 2004,
+   "runtime": 86,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/clara-et-associes",
+     "until": null
+    }
+   ],
+   "director": "Gérard Marx",
+   "age": "TP",
+   "genres": [
+    "Drame"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Clint Eastwood: la dernière des légendes",
    "year": 2018,
    "runtime": 78,
@@ -30534,6 +27291,30 @@
     "scTitle": "Clint Eastwood: la dernière des légendes",
     "votes": 7,
     "genres": []
+   }
+  },
+  {
+   "title": "Close to September",
+   "year": 2025,
+   "runtime": 29,
+   "imdb": "tt35405685",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/126161-000-A/casi-septiembre/",
+     "until": null
+    }
+   ],
+   "director": null,
+   "age": null,
+   "genres": [
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -30739,6 +27520,30 @@
    }
   },
   {
+   "title": "Confessions d'une Camgirl",
+   "year": 2021,
+   "runtime": 87,
+   "imdb": "tt14864222",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/confessions-dune-camgirl",
+     "until": null
+    }
+   ],
+   "director": "Curtis Crawford",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Confessions d'une accro à Noël",
    "year": 2026,
    "runtime": 90,
@@ -30908,6 +27713,33 @@
    }
   },
   {
+   "title": "Coup de cœur en campagne",
+   "year": 2017,
+   "runtime": 96,
+   "imdb": "tt3901944",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/coup-de-coeur-en-campagne",
+     "until": null
+    }
+   ],
+   "director": "Andrew Cymek",
+   "age": "TP",
+   "genres": [
+    "Drame",
+    "Jeunesse",
+    "Musical",
+    "Romance",
+    "Film de guerre"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Coup de foudre au gala de Noël",
    "year": 2024,
    "runtime": 84,
@@ -30927,14 +27759,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 98767619,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/operation_nutcracker/98767619",
-    "scTitle": "Operation Nutcracker",
-    "votes": 8,
-    "genres": [
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -31893,12 +28720,32 @@
     "Drame"
    ],
    "sc": {
-    "id": 90988642,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/atestace/90988642",
-    "scTitle": "Atestace",
-    "votes": 13,
-    "genres": []
+    "url": null
+   }
+  },
+  {
+   "title": "Creuser pour survivre",
+   "year": 2022,
+   "runtime": 90,
+   "imdb": "tt14830582",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/creuser-pour-survivre",
+     "until": null
+    }
+   ],
+   "director": "K. Asher Levin",
+   "age": "-12",
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -31950,14 +28797,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 110132664,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/mama_dearest/110132664",
-    "scTitle": "Mama Dearest",
-    "votes": 3,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -32054,6 +28896,29 @@
     "Policier",
     "Drame",
     "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "D'amour et d'orchidée",
+   "year": 2016,
+   "runtime": 87,
+   "imdb": "tt5288136",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/d-amour-et-d-orchidee-p_6518",
+     "until": null
+    }
+   ],
+   "director": "W.D. Hogan",
+   "age": null,
+   "genres": [
+    "Romance"
    ],
    "sc": {
     "id": null,
@@ -32295,6 +29160,30 @@
    }
   },
   {
+   "title": "David et Goliath",
+   "year": 2016,
+   "runtime": 75,
+   "imdb": "tt4352408",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/david-et-goliath",
+     "until": null
+    }
+   ],
+   "director": "Wallace Brothers",
+   "age": "-10",
+   "genres": [
+    "Action & Aventure",
+    "Drame"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "De l'amour au meurtre",
    "year": 2019,
    "runtime": 92,
@@ -32410,6 +29299,30 @@
      "Comédie dramatique",
      "Romance"
     ]
+   }
+  },
+  {
+   "title": "Des souvenirs interdits",
+   "year": 2025,
+   "runtime": 86,
+   "imdb": "tt32321779",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/des-souvenirs-interdits",
+     "until": null
+    }
+   ],
+   "director": null,
+   "age": null,
+   "genres": [
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -32570,6 +29483,30 @@
    }
   },
   {
+   "title": "Divorce Invitation",
+   "year": 2012,
+   "runtime": 110,
+   "imdb": "tt2006721",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/divorce-invitation",
+     "until": null
+    }
+   ],
+   "director": "S.V. Krishna Reddy",
+   "age": null,
+   "genres": [
+    "Comédie",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Doomsday Meteor",
    "year": 2023,
    "runtime": 86,
@@ -32612,14 +29549,9 @@
     "Drame"
    ],
    "sc": {
-    "id": 71120190,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/let_s_get_physical/71120190",
-    "scTitle": "Let's Get Physical",
-    "votes": 1,
-    "genres": [
-     "Érotique"
-    ]
+    "url": null
    }
   },
   {
@@ -32657,6 +29589,31 @@
    }
   },
   {
+   "title": "Dragon Warriors",
+   "year": 2015,
+   "runtime": 114,
+   "imdb": "tt2170369",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/dragon-warriors",
+     "until": null
+    }
+   ],
+   "director": "Maclain Nelson, Stephen Shimek",
+   "age": null,
+   "genres": [
+    "Action & Aventure",
+    "Comédie",
+    "Fantastique"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Dreissig Jahre",
    "year": 1989,
    "runtime": 90,
@@ -32675,14 +29632,9 @@
     "Drame"
    ],
    "sc": {
-    "id": 453724,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/a_trente_ans/453724",
-    "scTitle": "A trente ans",
-    "votes": 0,
-    "genres": [
-     "Comédie dramatique"
-    ]
+    "url": null
    }
   },
   {
@@ -33115,15 +30067,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 79133347,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/locked_up/79133347",
-    "scTitle": "Locked Up",
-    "votes": 12,
-    "genres": [
-     "Drame",
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -33152,6 +30098,31 @@
     "genres": [
      "Thriller"
     ]
+   }
+  },
+  {
+   "title": "Ensemble à tout Prix",
+   "year": 2019,
+   "runtime": 91,
+   "imdb": "tt5740852",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/ensemble-a-tout-prix-272",
+     "until": null
+    }
+   ],
+   "director": "Collin Schiffli",
+   "age": "-12",
+   "genres": [
+    "Policier",
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -33556,6 +30527,30 @@
    }
   },
   {
+   "title": "Fidelity",
+   "year": 2014,
+   "runtime": 23,
+   "imdb": "tt4094196",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/065753-000-A/sadakat/",
+     "until": null
+    }
+   ],
+   "director": "İlker Çatak",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Jeunesse"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Filip Nikolic : le destin brisé d'une icône",
    "year": 2025,
    "runtime": 13,
@@ -33584,6 +30579,31 @@
    }
   },
   {
+   "title": "Fiume ou la mort !",
+   "year": 2026,
+   "runtime": 112,
+   "imdb": "tt34383611",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/fiume-ou-la-mort",
+     "until": null
+    }
+   ],
+   "director": "Igor Bezinović",
+   "age": null,
+   "genres": [
+    "Comédie",
+    "Documentaire",
+    "Histoire"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Flirt et passe-passe",
    "year": 2022,
    "runtime": 90,
@@ -33600,6 +30620,32 @@
    "genres": [
     "Comédie",
     "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Forever My Love",
+   "year": 1955,
+   "runtime": 102,
+   "imdb": "tt0048624",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/sissi",
+     "until": null
+    }
+   ],
+   "director": "Ernst Marischka",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Histoire",
     "Romance"
    ],
    "sc": {
@@ -33912,6 +30958,30 @@
    }
   },
   {
+   "title": "Grimm Avengers 2",
+   "year": 2018,
+   "runtime": 88,
+   "imdb": "tt8159584",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/avengers-grimm-time-wars",
+     "until": null
+    }
+   ],
+   "director": "Maximilian Elfeldt",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Fantastique"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Grossesse en péril",
    "year": 2017,
    "runtime": 120,
@@ -33937,6 +31007,29 @@
     "genres": [
      "Thriller"
     ]
+   }
+  },
+  {
+   "title": "Guerre froide sous les tropiques",
+   "year": 2015,
+   "runtime": 87,
+   "imdb": "tt4117034",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/guerre-froide-sous-les-tropiques-p_6744",
+     "until": null
+    }
+   ],
+   "director": "Andi Niessner",
+   "age": null,
+   "genres": [
+    "Comédie"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -34685,6 +31778,30 @@
    }
   },
   {
+   "title": "Jeu fatal",
+   "year": 2021,
+   "runtime": 100,
+   "imdb": "tt14577300",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/fortress-i",
+     "until": null
+    }
+   ],
+   "director": "James Cullen Bressack",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Jeu mortel",
    "year": 2023,
    "runtime": 84,
@@ -34848,15 +31965,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 13583393,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/un_noel_inattendu/13583393",
-    "scTitle": "Un Noël inattendu",
-    "votes": 12,
-    "genres": [
-     "Comédie romantique",
-     "Comédie"
-    ]
+    "url": null
    }
   },
   {
@@ -34964,14 +32075,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 48595119,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/maries_a_noel/48595119",
-    "scTitle": "Mariés à Noël !",
-    "votes": 15,
-    "genres": [
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -35114,14 +32220,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 45454518,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/la_mort_m_a_sauve_la_vie/45454518",
-    "scTitle": "La Mort m'a sauvé la vie",
-    "votes": 9,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -35386,6 +32487,31 @@
    }
   },
   {
+   "title": "L'amour au premier like",
+   "year": 2023,
+   "runtime": 87,
+   "imdb": "tt22492100",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/lamour-au-premier-like",
+     "until": null
+    }
+   ],
+   "director": "John Murlowski",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "L'amour c'est mieux en vrai",
    "year": 2019,
    "runtime": 81,
@@ -35456,14 +32582,34 @@
     "Romance"
    ],
    "sc": {
-    "id": 44616303,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/love_academy/44616303",
-    "scTitle": "Love Academy",
-    "votes": 4,
-    "genres": [
-     "Romance"
-    ]
+    "url": null
+   }
+  },
+  {
+   "title": "L'amour en double",
+   "year": 2023,
+   "runtime": 100,
+   "imdb": "tt14770620",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/lamour-en-double",
+     "until": null
+    }
+   ],
+   "director": "Andy Fickman",
+   "age": null,
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -35667,15 +32813,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 10376683,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/love_hurts/10376683",
-    "scTitle": "Love Hurts",
-    "votes": 10,
-    "genres": [
-     "Comédie",
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -35695,6 +32835,31 @@
    "genres": [
     "Comédie",
     "Fantastique",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "L'amour à nouveau",
+   "year": 2018,
+   "runtime": 75,
+   "imdb": "tt9256578",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/lamour-a-nouveau",
+     "until": null
+    }
+   ],
+   "director": "Mike Mayhall, Dan Garcia",
+   "age": null,
+   "genres": [
+    "Comédie",
+    "Drame",
     "Romance"
    ],
    "sc": {
@@ -35888,6 +33053,52 @@
    }
   },
   {
+   "title": "L'effet Miroir",
+   "year": 2018,
+   "runtime": 104,
+   "imdb": "tt6083648",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/the-watcher",
+     "until": null
+    }
+   ],
+   "director": "Tim Hunter",
+   "age": "-12",
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "L'histoire de Karine",
+   "year": 2023,
+   "runtime": 103,
+   "imdb": "tt19512418",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/brillantes",
+     "until": null
+    }
+   ],
+   "director": "Sylvie Gautier",
+   "age": "TP",
+   "genres": [
+    "Drame"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "L'homme de ma vie et moi",
    "year": 2023,
    "runtime": 91,
@@ -36008,17 +33219,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 66121049,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/due_justice/66121049",
-    "scTitle": "Due Justice",
-    "votes": 17,
-    "genres": [
-     "Action",
-     "Policier",
-     "Drame",
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -36075,6 +33278,31 @@
      "Historique",
      "Guerre"
     ]
+   }
+  },
+  {
+   "title": "L'Étrange Noël de Lauren",
+   "year": 2014,
+   "runtime": 88,
+   "imdb": "tt4180032",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/l-etrange-noel-de-lauren-p_5440",
+     "until": null
+    }
+   ],
+   "director": "Peter Sullivan",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -36259,6 +33487,30 @@
    }
   },
   {
+   "title": "La Cadillac de Dolan",
+   "year": 2009,
+   "runtime": 89,
+   "imdb": "tt0963965",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/la-cadillac-de-dolan",
+     "until": null
+    }
+   ],
+   "director": "Jeff Beesley",
+   "age": "-10",
+   "genres": [
+    "Policier",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "La Chocolaterie de Noël",
    "year": 2024,
    "runtime": 84,
@@ -36432,6 +33684,32 @@
    }
   },
   {
+   "title": "La Fille du roi",
+   "year": 2022,
+   "runtime": 94,
+   "imdb": "tt2328678",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/the-kings-daughter",
+     "until": null
+    }
+   ],
+   "director": "Sean McNamara",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Fantastique",
+    "Jeunesse",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "La Guerre des mafias",
    "year": 2024,
    "runtime": 98,
@@ -36450,15 +33728,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 46555863,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/mafia_wars/46555863",
-    "scTitle": "Mafia Wars",
-    "votes": 15,
-    "genres": [
-     "Action",
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -36539,14 +33811,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 44791281,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/the_wrong_mommy/44791281",
-    "scTitle": "The Wrong Mommy",
-    "votes": 2,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -36700,6 +33967,57 @@
    }
   },
   {
+   "title": "La Nouvelle ère de glace",
+   "year": 2011,
+   "runtime": 91,
+   "imdb": "tt1846444",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/2012-ice-age",
+     "until": null
+    }
+   ],
+   "director": "Trey Stokes, Travis Fort",
+   "age": null,
+   "genres": [
+    "Action & Aventure",
+    "Drame",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "La Promesse d'Irena",
+   "year": 2024,
+   "runtime": 121,
+   "imdb": "tt19869662",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/irenas-vow",
+     "until": null
+    }
+   ],
+   "director": "Louise Archambault",
+   "age": "-10",
+   "genres": [
+    "Drame",
+    "Histoire",
+    "Film de guerre"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "La Reine de la déco",
    "year": 2017,
    "runtime": 76,
@@ -36784,6 +34102,56 @@
     "genres": [
      "Drame"
     ]
+   }
+  },
+  {
+   "title": "La Saison des Requins",
+   "year": 2020,
+   "runtime": 87,
+   "imdb": "tt12906784",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/shark-season-p_28432",
+     "until": null
+    }
+   ],
+   "director": "Jared Cohn",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Horreur",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "La Traque du diable",
+   "year": 2019,
+   "runtime": 100,
+   "imdb": "tt5792656",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/la-traque-du-diable",
+     "until": null
+    }
+   ],
+   "director": "Jason Cabell",
+   "age": null,
+   "genres": [
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -37027,6 +34395,29 @@
    }
   },
   {
+   "title": "La dernière vengeance d'une mère",
+   "year": 2024,
+   "runtime": 86,
+   "imdb": "tt29916286",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/la-derniere-vengeance-dun-mere",
+     "until": null
+    }
+   ],
+   "director": "David Benullo",
+   "age": null,
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "La disparue de Yellowstone",
    "year": 2022,
    "runtime": 85,
@@ -37070,12 +34461,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 122926065,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/un_mariage_a_yosemite/122926065",
-    "scTitle": "Un mariage à Yosemite",
-    "votes": 0,
-    "genres": []
+    "url": null
    }
   },
   {
@@ -37091,6 +34479,29 @@
     }
    ],
    "director": null,
+   "age": null,
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "La double vie d'une mère",
+   "year": 2024,
+   "runtime": 86,
+   "imdb": "tt32589546",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/la-double-vie-dune-mere",
+     "until": null
+    }
+   ],
+   "director": "Christine Conradt",
    "age": null,
    "genres": [
     "Mystère & Thriller"
@@ -37446,6 +34857,29 @@
    }
   },
   {
+   "title": "La menace",
+   "year": 1977,
+   "runtime": 111,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/8022273-la-menace.html",
+     "until": 1825023599
+    }
+   ],
+   "director": "Alain Corneau",
+   "age": "-10",
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "La mort au premier virage",
    "year": 2021,
    "runtime": 87,
@@ -37579,16 +35013,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 47206220,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/night_of_the_sicario/47206220",
-    "scTitle": "Night of the Sicario",
-    "votes": 8,
-    "genres": [
-     "Action",
-     "Drame",
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -37992,15 +35419,32 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 75116585,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/miss_influencer/75116585",
-    "scTitle": "Miss Influencer",
-    "votes": 2,
-    "genres": [
-     "Comédie",
-     "Thriller"
-    ]
+    "url": null
+   }
+  },
+  {
+   "title": "La tentation d'une mère",
+   "year": 2022,
+   "runtime": 88,
+   "imdb": "tt10323178",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/la-tentation-dune-mere",
+     "until": null
+    }
+   ],
+   "director": "Damián Romay",
+   "age": "TP",
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -38031,6 +35475,29 @@
      "Drame",
      "Thriller"
     ]
+   }
+  },
+  {
+   "title": "La vengeance d'une mythomane",
+   "year": 2023,
+   "runtime": 96,
+   "imdb": "tt23770688",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/la-vengeance-dune-mythomane",
+     "until": null
+    }
+   ],
+   "director": "Courtney Miller",
+   "age": null,
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -38100,6 +35567,29 @@
    "age": null,
    "genres": [
     "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "La ville du mensonge",
+   "year": 2025,
+   "runtime": 83,
+   "imdb": "tt33064327",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/la-ville-du-mensonge",
+     "until": null
+    }
+   ],
+   "director": "Mike Hoy",
+   "age": null,
+   "genres": [
     "Mystère & Thriller"
    ],
    "sc": {
@@ -38180,16 +35670,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 15800486,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/awaken/15800486",
-    "scTitle": "Awaken",
-    "votes": 5,
-    "genres": [
-     "Thriller",
-     "Épouvante-Horreur",
-     "Action"
-    ]
+    "url": null
    }
   },
   {
@@ -38208,6 +35691,30 @@
    "age": null,
    "genres": [
     "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Lamborghini : L'homme derrière la légende",
+   "year": 2022,
+   "runtime": 97,
+   "imdb": "tt5533370",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/lamborghini-lhomme-derriere-la-legende",
+     "until": null
+    }
+   ],
+   "director": "Bobby Moresco",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Histoire"
    ],
    "sc": {
     "id": null,
@@ -38377,14 +35884,32 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 127218868,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/boy_in_the_pool/127218868",
-    "scTitle": "Boy in the Pool",
-    "votes": 11,
-    "genres": [
-     "Drame"
-    ]
+    "url": null
+   }
+  },
+  {
+   "title": "Le Livre de l'amour",
+   "year": 2017,
+   "runtime": 107,
+   "imdb": "tt5143658",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/the-book-of-love",
+     "until": null
+    }
+   ],
+   "director": "Bill Purple",
+   "age": "-12",
+   "genres": [
+    "Drame"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -38612,6 +36137,32 @@
    }
   },
   {
+   "title": "Le Sang de la rédemption",
+   "year": 2013,
+   "runtime": 85,
+   "imdb": "tt2510268",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/le-sang-de-la-redemption-blood-of-redemption",
+     "until": null
+    }
+   ],
+   "director": "Giorgio Serafini",
+   "age": "-10",
+   "genres": [
+    "Action & Aventure",
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Le Secret des Burnett",
    "year": 2017,
    "runtime": 90,
@@ -38661,16 +36212,9 @@
     "Western"
    ],
    "sc": {
-    "id": 47039663,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/hostile_territory/47039663",
-    "scTitle": "Hostile Territory",
-    "votes": 15,
-    "genres": [
-     "Drame",
-     "Historique",
-     "Western"
-    ]
+    "url": null
    }
   },
   {
@@ -38699,6 +36243,30 @@
     "genres": [
      "Romance"
     ]
+   }
+  },
+  {
+   "title": "Le Trésor perdu de Tom Sawyer",
+   "year": 2023,
+   "runtime": 88,
+   "imdb": "tt14033342",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/le-tresor-perdu-de-tom-sawyer",
+     "until": null
+    }
+   ],
+   "director": "Kirk Harris",
+   "age": null,
+   "genres": [
+    "Action & Aventure",
+    "Jeunesse"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -38834,6 +36402,53 @@
     "genres": [
      "Romance"
     ]
+   }
+  },
+  {
+   "title": "Le calendrier de Noël",
+   "year": 2019,
+   "runtime": 90,
+   "imdb": "tt10925460",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/le-calendrier-secret-de-noel",
+     "until": null
+    }
+   ],
+   "director": "Sean McNamara",
+   "age": "TP",
+   "genres": [
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Le cercle des tricheuses",
+   "year": 2022,
+   "runtime": 84,
+   "imdb": "tt14947744",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/le-cercle-des-tricheuses",
+     "until": null
+    }
+   ],
+   "director": "Ted Campbell",
+   "age": "TP",
+   "genres": [
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -39116,6 +36731,30 @@
    }
   },
   {
+   "title": "Le déni de ma fille",
+   "year": 2026,
+   "runtime": 87,
+   "imdb": "tt39109885",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/le-deni-de-ma-fille",
+     "until": null
+    }
+   ],
+   "director": "Damián Romay",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Le fabuleux bal des neiges",
    "year": 2019,
    "runtime": 90,
@@ -39223,6 +36862,30 @@
    }
   },
   {
+   "title": "Le garçon dans les murs",
+   "year": 2023,
+   "runtime": 87,
+   "imdb": "tt26940797",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/le-garcon-dans-les-murs",
+     "until": null
+    }
+   ],
+   "director": "Constance Zimmer",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Le grand bal du réveillon",
    "year": 2019,
    "runtime": 90,
@@ -39302,14 +36965,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 133863265,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/girl_in_the_attic/133863265",
-    "scTitle": "Girl in the Attic",
-    "votes": 0,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -39680,14 +37338,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 103486773,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/the_boarding_school_murders/103486773",
-    "scTitle": "The Boarding School Murders",
-    "votes": 1,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -39966,6 +37619,30 @@
    }
   },
   {
+   "title": "Le temps des mots, le temps d'aimer",
+   "year": 2023,
+   "runtime": 85,
+   "imdb": "tt22054672",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/le-temps-des-mots-le-temps-daimer",
+     "until": null
+    }
+   ],
+   "director": "Michael Kennedy",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Le temps est à l'orage",
    "year": 2009,
    "runtime": 86,
@@ -40035,17 +37712,9 @@
     "Science-Fiction"
    ],
    "sc": {
-    "id": 46842260,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/devil_s_triangle/46842260",
-    "scTitle": "Devil's Triangle",
-    "votes": 18,
-    "genres": [
-     "Action",
-     "Fantastique",
-     "Épouvante-Horreur",
-     "Science-fiction"
-    ]
+    "url": null
    }
   },
   {
@@ -40137,6 +37806,39 @@
    }
   },
   {
+   "title": "Les 12 travaux d'Astérix",
+   "year": 1976,
+   "runtime": 82,
+   "imdb": "tt0072901",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/les-douze-travaux-dasterix-p_28640",
+     "until": null
+    }
+   ],
+   "director": "René Goscinny, Albert Uderzo",
+   "age": "TP",
+   "genres": [
+    "Action & Aventure",
+    "Animation",
+    "Comédie",
+    "Fantastique",
+    "Jeunesse"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   },
+   "benshi": {
+    "age": 6,
+    "url": "https://guide.benshi.fr/films/les-douze-travaux-d-asterix/499",
+    "title": "Les Douze Travaux d'Astérix",
+    "year": 1976
+   }
+  },
+  {
    "title": "Les 5 trésors de Noël",
    "year": 2024,
    "runtime": 84,
@@ -40156,16 +37858,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 104174343,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/les_cinq_tresors_de_noel/104174343",
-    "scTitle": "Les Cinq Trésors de Noël",
-    "votes": 6,
-    "genres": [
-     "Comédie",
-     "Policier",
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -40265,14 +37960,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 104327288,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/trivia_at_st_nick_s/104327288",
-    "scTitle": "Trivia at St. Nick's",
-    "votes": 4,
-    "genres": [
-     "Comédie romantique"
-    ]
+    "url": null
    }
   },
   {
@@ -40436,15 +38126,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 46460393,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/une_insurrection_americaine_de_charlottesville_au_capitole/46460393",
-    "scTitle": "Une insurrection américaine - De Charlottesville au Capitole",
-    "votes": 14,
-    "genres": [
-     "Politique",
-     "Société"
-    ]
+    "url": null
    }
   },
   {
@@ -40475,6 +38159,78 @@
     "genres": [
      "Romance"
     ]
+   }
+  },
+  {
+   "title": "Les Voyeurs",
+   "year": 2021,
+   "runtime": 117,
+   "imdb": "tt11235772",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/the-voyeurs",
+     "until": null
+    }
+   ],
+   "director": "Michael Mohan",
+   "age": "-18",
+   "genres": [
+    "Drame",
+    "Mystère & Thriller",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Les amants de Brasmort",
+   "year": 1950,
+   "runtime": 83,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/7782246-les-amants-de-brasmort.html",
+     "until": 1811800799
+    }
+   ],
+   "director": "Marcello Pagliero",
+   "age": "TP",
+   "genres": [
+    "Drame"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Les belles années",
+   "year": 2022,
+   "runtime": 91,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/7454885-les-belles-annees.html",
+     "until": 1803855599
+    }
+   ],
+   "director": "Barbara Kulcsar",
+   "age": "TP",
+   "genres": [
+    "Drame",
+    "Comédie"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -40509,6 +38265,29 @@
    }
   },
   {
+   "title": "Les crimes d'une mère",
+   "year": 2022,
+   "runtime": 90,
+   "imdb": "tt15693760",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/les-crimes-dune-mere",
+     "until": null
+    }
+   ],
+   "director": "Dave Thomas",
+   "age": "TP",
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Les derniers mots de Kate",
    "year": 2024,
    "runtime": 88,
@@ -40526,14 +38305,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 125334382,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/les_derniers_mots_de_marpa_the_burmese_days/125334382",
-    "scTitle": "Les derniers mots de Marpa - The Burmese Days",
-    "votes": 1,
-    "genres": [
-     "Comédie romantique"
-    ]
+    "url": null
    }
   },
   {
@@ -40794,6 +38568,29 @@
    }
   },
   {
+   "title": "Les jumeaux Winston : scandale et succession",
+   "year": 2025,
+   "runtime": 90,
+   "imdb": "tt28250567",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/les-jumeaux-winston-scandale-et-succession",
+     "until": null
+    }
+   ],
+   "director": "Dylan Vox",
+   "age": null,
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Les lettres de Noël",
    "year": 2024,
    "runtime": 84,
@@ -40907,6 +38704,29 @@
     }
    ],
    "director": "Soran Mardookhi",
+   "age": null,
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Les reines maléfiques du lycée",
+   "year": 2024,
+   "runtime": 85,
+   "imdb": "tt31598188",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/les-reines-malefiques-du-lycee",
+     "until": null
+    }
+   ],
+   "director": "Patricia Frontain",
    "age": null,
    "genres": [
     "Mystère & Thriller"
@@ -41035,6 +38855,30 @@
    "director": "Paula Elle",
    "age": "TP",
    "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Les secrets de l'hôtesse de l'air",
+   "year": 2025,
+   "runtime": 90,
+   "imdb": "tt36940464",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/les-secrets-de-lhotesse-de-lair",
+     "until": null
+    }
+   ],
+   "director": "Peter Sullivan",
+   "age": null,
+   "genres": [
+    "Drame",
     "Mystère & Thriller"
    ],
    "sc": {
@@ -41326,14 +39170,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 45158665,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/rumeur_indecente_au_lycee/45158665",
-    "scTitle": "Rumeur indécente au lycée",
-    "votes": 8,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -41417,6 +39256,58 @@
     "genres": [
      "Thriller"
     ]
+   }
+  },
+  {
+   "title": "Locked In",
+   "year": 2021,
+   "runtime": 90,
+   "imdb": "tt6439792",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/piegees",
+     "until": null
+    }
+   ],
+   "director": "Carlos V. Gutierrez",
+   "age": null,
+   "genres": [
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Lost Time, Monde perdu",
+   "year": 2009,
+   "runtime": 90,
+   "imdb": "tt1410205",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/lost-time-monde-perdu-p_28571",
+     "until": null
+    }
+   ],
+   "director": "C. Thomas Howell",
+   "age": "TP",
+   "genres": [
+    "Action & Aventure",
+    "Drame",
+    "Fantastique",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -41574,6 +39465,30 @@
     "Action & Aventure",
     "Drame",
     "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Ma Petite Amie Préférée",
+   "year": 2022,
+   "runtime": 93,
+   "imdb": "tt15540696",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/ma-petite-amie-preferee",
+     "until": null
+    }
+   ],
+   "director": "Amanda Raymond",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Romance"
    ],
    "sc": {
     "id": null,
@@ -41823,12 +39738,9 @@
     "Documentaire"
    ],
    "sc": {
-    "id": 1375596,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/deshabillant_ma_mere/1375596",
-    "scTitle": "Déshabillant ma mère",
-    "votes": 19,
-    "genres": []
+    "url": null
    }
   },
   {
@@ -41904,6 +39816,29 @@
     "genres": [
      "Drame"
     ]
+   }
+  },
+  {
+   "title": "Ma sulfureuse meilleure amie",
+   "year": 2021,
+   "runtime": 82,
+   "imdb": "tt14162176",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/ma-sulfureuse-meilleure-amie",
+     "until": null
+    }
+   ],
+   "director": "Ruth Du",
+   "age": null,
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -42052,6 +39987,32 @@
     "genres": [
      "Comédie"
     ]
+   }
+  },
+  {
+   "title": "Madame Miracle",
+   "year": 2009,
+   "runtime": 90,
+   "imdb": "tt1431115",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/le-bonheur-en-cadeau",
+     "until": null
+    }
+   ],
+   "director": "Michael M. Scott",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Fantastique",
+    "Jeunesse",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -42278,6 +40239,80 @@
    }
   },
   {
+   "title": "Mange, prie, meurs",
+   "year": 2025,
+   "runtime": 85,
+   "imdb": "tt37593100",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/mange-prie-meurs",
+     "until": null
+    }
+   ],
+   "director": "Yan-Kay Crystal Lowe",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Manhattan Nocturne",
+   "year": 2016,
+   "runtime": 113,
+   "imdb": "tt3100274",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/manhattan-nocturne-p_28457",
+     "until": null
+    }
+   ],
+   "director": "Brian DeCubellis",
+   "age": "-16",
+   "genres": [
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Manipulation : La Voisine d'à côté",
+   "year": 2015,
+   "runtime": 91,
+   "imdb": "tt1629242",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/manipulation-la-voisine-da-cote",
+     "until": null
+    }
+   ],
+   "director": "Elizabeth Allen Rosenbaum",
+   "age": "-12",
+   "genres": [
+    "Drame",
+    "Mystère & Thriller",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Mariage dans les Hamptons",
    "year": 2023,
    "runtime": 90,
@@ -42496,6 +40531,32 @@
    }
   },
   {
+   "title": "Mars Apocalypse",
+   "year": 2015,
+   "runtime": 90,
+   "imdb": "tt4943934",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/mars-apocalypse",
+     "until": null
+    }
+   ],
+   "director": "Scott Wheeler",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Horreur",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Match à Manhattan",
    "year": 2023,
    "runtime": 90,
@@ -42553,6 +40614,83 @@
      "Action",
      "Science-fiction"
     ]
+   }
+  },
+  {
+   "title": "Meisjesjaren ener koningin",
+   "year": 1954,
+   "runtime": 108,
+   "imdb": "tt0047259",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/les-jeunes-annees-dune-reine",
+     "until": null
+    }
+   ],
+   "director": "Ernst Marischka",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Histoire",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Menace planétaire",
+   "year": 2010,
+   "runtime": 94,
+   "imdb": "tt1265621",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/quantum-apocalypse-menace-planetaire",
+     "until": null
+    }
+   ],
+   "director": "Justin Jones",
+   "age": "TP",
+   "genres": [
+    "Action & Aventure",
+    "Drame",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Menace sismique",
+   "year": 2009,
+   "runtime": 90,
+   "imdb": "tt1436432",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/megafault",
+     "until": null
+    }
+   ],
+   "director": "David Michael Latt",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Drame",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -42652,6 +40790,81 @@
    "age": null,
    "genres": [
     "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Mesrine : L'Ennemi public n°1",
+   "year": 2008,
+   "runtime": 133,
+   "imdb": "tt0411272",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/mesrine-lennemi-public-ndeg1-p_27862",
+     "until": null
+    }
+   ],
+   "director": "Jean-François Richet",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Mesrine : L'Instinct de mort",
+   "year": 2008,
+   "runtime": 113,
+   "imdb": "tt1259014",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/mesrine-linstinct-de-mort-p_27832",
+     "until": null
+    }
+   ],
+   "director": "Jean-François Richet",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Methgator",
+   "year": 2024,
+   "runtime": 85,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/methgator",
+     "until": null
+    }
+   ],
+   "director": "Christopher Ray",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure"
    ],
    "sc": {
     "id": null,
@@ -42897,16 +41110,36 @@
     "Drame"
    ],
    "sc": {
-    "id": 128394143,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/notre_miracle_de_noel/128394143",
-    "scTitle": "Notre miracle de Noël",
-    "votes": 8,
-    "genres": [
-     "Comédie romantique",
-     "Comédie",
-     "Romance"
-    ]
+    "url": null
+   }
+  },
+  {
+   "title": "Miracle à Manhattan",
+   "year": 2010,
+   "runtime": 90,
+   "imdb": "tt1708459",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/miracle-a-manhattan",
+     "until": null
+    }
+   ],
+   "director": "Michael M. Scott",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Fantastique",
+    "Jeunesse",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -43559,6 +41792,55 @@
    }
   },
   {
+   "title": "Myn Bala, les Guerriers de la steppe",
+   "year": 2012,
+   "runtime": 132,
+   "imdb": "tt1852040",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/myn-bala-les-guerriers-de-la-steppe",
+     "until": null
+    }
+   ],
+   "director": "Akan Satayev",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Drame",
+    "Histoire",
+    "Film de guerre"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Mystère à l'anglaise",
+   "year": 2024,
+   "runtime": 120,
+   "imdb": "tt27153457",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/mystere-a-langlaise",
+     "until": null
+    }
+   ],
+   "director": "Tim Clague, Danny Stack",
+   "age": "-12",
+   "genres": [
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Méditation et tentation",
    "year": 2020,
    "runtime": 83,
@@ -43892,14 +42174,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 67893070,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/un_prince_sous_le_sapin/67893070",
-    "scTitle": "Un Prince sous le sapin",
-    "votes": 11,
-    "genres": [
-     "Comédie dramatique"
-    ]
+    "url": null
    }
   },
   {
@@ -44675,6 +42952,32 @@
    }
   },
   {
+   "title": "Nuit d'enfer",
+   "year": 2019,
+   "runtime": 88,
+   "imdb": "tt8009314",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/burn",
+     "until": null
+    }
+   ],
+   "director": "Mike Gan",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Comédie",
+    "Policier",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Nuit de cauchemar à l'aéroport",
    "year": 2024,
    "runtime": 85,
@@ -44764,14 +43067,35 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 109656458,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/chapel/109656458",
-    "scTitle": "Chapel",
-    "votes": 2,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
+   }
+  },
+  {
+   "title": "Occupation",
+   "year": 2018,
+   "runtime": 92,
+   "imdb": "tt5207004",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/occupation",
+     "until": null
+    }
+   ],
+   "director": "Michael Miller",
+   "age": null,
+   "genres": [
+    "Action & Aventure",
+    "Drame",
+    "Science-Fiction",
+    "Film de guerre"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -44815,6 +43139,32 @@
     "Action & Aventure",
     "Policier",
     "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Ophélie",
+   "year": 2019,
+   "runtime": 114,
+   "imdb": "tt5690810",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/ophelie-p_28306",
+     "until": null
+    }
+   ],
+   "director": "Claire McCarthy",
+   "age": "-16",
+   "genres": [
+    "Drame",
+    "Histoire",
+    "Mystère & Thriller",
+    "Romance"
    ],
    "sc": {
     "id": null,
@@ -45157,14 +43507,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 102787198,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/the_holiday_junkie/102787198",
-    "scTitle": "The Holiday Junkie",
-    "votes": 7,
-    "genres": [
-     "Drame"
-    ]
+    "url": null
    }
   },
   {
@@ -45249,6 +43594,30 @@
     "genres": [
      "Drame"
     ]
+   }
+  },
+  {
+   "title": "Permis de tuer",
+   "year": 2016,
+   "runtime": 90,
+   "imdb": "tt5470222",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/permis-de-tuer",
+     "until": null
+    }
+   ],
+   "director": "Keoni Waxman",
+   "age": null,
+   "genres": [
+    "Action & Aventure",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -45406,14 +43775,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 53942665,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/prisoner_of_love/53942665",
-    "scTitle": "Prisoner of Love",
-    "votes": 3,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -45536,14 +43900,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 96973083,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/cruise_ship_murder/96973083",
-    "scTitle": "Cruise Ship Murder",
-    "votes": 0,
-    "genres": [
-     "Drame"
-    ]
+    "url": null
    }
   },
   {
@@ -45712,14 +44071,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 105375093,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/prey_for_the_bride/105375093",
-    "scTitle": "Prey for the Bride",
-    "votes": 17,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -45890,15 +44244,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 8814856,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/house_hunting/8814856",
-    "scTitle": "House Hunting",
-    "votes": 15,
-    "genres": [
-     "Fantastique",
-     "Épouvante-Horreur"
-    ]
+    "url": null
    }
   },
   {
@@ -45946,14 +44294,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 44890695,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/prete_a_tout_pour_qu_il_m_appartienne/44890695",
-    "scTitle": "Prête à tout pour qu'il m'appartienne",
-    "votes": 3,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -46024,15 +44367,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 129171261,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/the_disappearance_of_cari_farver/129171261",
-    "scTitle": "The Disappearance of Cari Farver",
-    "votes": 0,
-    "genres": [
-     "Drame",
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -46205,6 +44542,32 @@
    }
   },
   {
+   "title": "Ransom games",
+   "year": 2016,
+   "runtime": 107,
+   "imdb": "tt2782844",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/ransom-games",
+     "until": null
+    }
+   ],
+   "director": "Jim Gillespie",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Red Sky",
    "year": 2014,
    "runtime": 100,
@@ -46358,6 +44721,31 @@
    }
   },
   {
+   "title": "Retour sur Retour vers le futur",
+   "year": 2015,
+   "runtime": 95,
+   "imdb": "tt3118874",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/107165-000-A/retour-vers-le-futur-voyage-dans-le-temps/",
+     "until": null
+    }
+   ],
+   "director": "Jason Aron",
+   "age": "-12",
+   "genres": [
+    "Documentaire",
+    "Histoire",
+    "Jeunesse"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Retour vers l'amour",
    "year": 2021,
    "runtime": 84,
@@ -46386,6 +44774,31 @@
      "Drame",
      "Romance"
     ]
+   }
+  },
+  {
+   "title": "Rituel meurtrier",
+   "year": 2023,
+   "runtime": 92,
+   "imdb": "tt13141250",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/the-ritual-killer",
+     "until": null
+    }
+   ],
+   "director": "George Gallo",
+   "age": null,
+   "genres": [
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -46711,6 +45124,32 @@
    }
   },
   {
+   "title": "S'échapper à tout prix",
+   "year": 2021,
+   "runtime": 90,
+   "imdb": "tt13033790",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/sechapper-a-tout-prix",
+     "until": null
+    }
+   ],
+   "director": "David Benullo",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Policier",
+    "Horreur",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Saisis ta chance à Noël",
    "year": 2024,
    "runtime": 85,
@@ -46840,12 +45279,37 @@
     "Drame"
    ],
    "sc": {
-    "id": 19484567,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/below_the_beltway/19484567",
-    "scTitle": "Below the beltway",
-    "votes": 0,
-    "genres": []
+    "url": null
+   }
+  },
+  {
+   "title": "Schoolgirls",
+   "year": 2020,
+   "runtime": 97,
+   "imdb": "tt10434142",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/129336-000-A/las-ninas/",
+     "until": null
+    },
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/las-ninas",
+     "until": null
+    }
+   ],
+   "director": "Pilar Palomero",
+   "age": null,
+   "genres": [
+    "Drame"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -47005,6 +45469,86 @@
    }
   },
   {
+   "title": "Sharknado 5 : Fourmillement planétaire",
+   "year": 2017,
+   "runtime": 89,
+   "imdb": "tt6298780",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/sharknado-5-le-grouillement-final",
+     "until": null
+    }
+   ],
+   "director": "Anthony C. Ferrante",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Comédie",
+    "Fantastique",
+    "Horreur",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Sharknado : The 4th Awakens",
+   "year": 2016,
+   "runtime": 90,
+   "imdb": "tt4831420",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/sharknado-4-le-4eme-reveil",
+     "until": null
+    }
+   ],
+   "director": "Anthony C. Ferrante",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Comédie",
+    "Horreur",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Soif de vengeance",
+   "year": 2022,
+   "runtime": 96,
+   "imdb": "tt14849038",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/vendetta",
+     "until": null
+    }
+   ],
+   "director": "Jared Cohn",
+   "age": "-10",
+   "genres": [
+    "Action & Aventure",
+    "Policier",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Sous l'emprise d'une secte",
    "year": 2024,
    "runtime": 90,
@@ -47085,6 +45629,30 @@
    }
   },
   {
+   "title": "Sous l’emprise du péché",
+   "year": 2025,
+   "runtime": 87,
+   "imdb": "tt37543196",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/sous-lemprise-du-peche",
+     "until": null
+    }
+   ],
+   "director": null,
+   "age": null,
+   "genres": [
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Special Ops : Revenge",
    "year": 2020,
    "runtime": 102,
@@ -47101,6 +45669,29 @@
    "genres": [
     "Action & Aventure",
     "Comédie"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Steve McQueen : la grande évasion",
+   "year": 2014,
+   "runtime": 90,
+   "imdb": "tt2649194",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/arte/i-am-steve-mcqueen-745/videos/i-am-steve-mcqueen-13904960.html",
+     "until": null
+    }
+   ],
+   "director": "Jeff Renfroe",
+   "age": null,
+   "genres": [
+    "Documentaire"
    ],
    "sc": {
     "id": null,
@@ -47186,6 +45777,34 @@
    }
   },
   {
+   "title": "Summer Shark Attack",
+   "year": 2016,
+   "runtime": 88,
+   "imdb": "tt5606742",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/summer-shark-attack",
+     "until": null
+    }
+   ],
+   "director": "Misty Talley",
+   "age": "-10",
+   "genres": [
+    "Action & Aventure",
+    "Comédie",
+    "Drame",
+    "Horreur",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Sur la liste du père Noël",
    "year": 2025,
    "runtime": 84,
@@ -47205,14 +45824,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 133830811,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/she_s_making_a_list/133830811",
-    "scTitle": "She's making a list",
-    "votes": 5,
-    "genres": [
-     "Comédie romantique"
-    ]
+    "url": null
    }
   },
   {
@@ -47264,15 +45878,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 43799541,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/faraway_eyes/43799541",
-    "scTitle": "Faraway Eyes",
-    "votes": 9,
-    "genres": [
-     "Comédie",
-     "Fantastique"
-    ]
+    "url": null
    }
   },
   {
@@ -47347,12 +45955,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 19468524,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/take_it_back/19468524",
-    "scTitle": "Take It Back",
-    "votes": 0,
-    "genres": []
+    "url": null
    }
   },
   {
@@ -47376,14 +45981,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 64418986,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/the_dirty_south/64418986",
-    "scTitle": "The Dirty South",
-    "votes": 8,
-    "genres": [
-     "Action"
-    ]
+    "url": null
    }
   },
   {
@@ -47489,15 +46089,9 @@
     "Documentaire"
    ],
    "sc": {
-    "id": 99981981,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/the_emu_war/99981981",
-    "scTitle": "The Emu War",
-    "votes": 0,
-    "genres": [
-     "Guerre",
-     "Comédie"
-    ]
+    "url": null
    }
   },
   {
@@ -47580,6 +46174,60 @@
    }
   },
   {
+   "title": "The Last Sharknado : It's About Time !",
+   "year": 2018,
+   "runtime": 90,
+   "imdb": "tt8031422",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/sharknado-6-le-dernier-sharknado",
+     "until": null
+    }
+   ],
+   "director": "Anthony C. Ferrante",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Comédie",
+    "Fantastique",
+    "Horreur",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "The Lock Master",
+   "year": 2023,
+   "runtime": 91,
+   "imdb": "tt15829724",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/the-lock-master-p_28671",
+     "until": null
+    }
+   ],
+   "director": "Nicolas Duchemin Harvard",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "The Model Murders",
    "year": 2019,
    "runtime": 85,
@@ -47598,14 +46246,33 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 42651012,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/trapped_model/42651012",
-    "scTitle": "Trapped Model",
-    "votes": 1,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
+   }
+  },
+  {
+   "title": "The Prince",
+   "year": 2014,
+   "runtime": 93,
+   "imdb": "tt1085492",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/the-prince-p_28392",
+     "until": null
+    }
+   ],
+   "director": "Brian A. Miller",
+   "age": null,
+   "genres": [
+    "Action & Aventure",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -47936,15 +46603,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 96973088,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/danger_in_the_dorm/96973088",
-    "scTitle": "Danger in the Dorm",
-    "votes": 2,
-    "genres": [
-     "Policier",
-     "Drame"
-    ]
+    "url": null
    }
   },
   {
@@ -47962,6 +46623,32 @@
    "director": "Haylie Duff",
    "age": "TP",
    "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Traque sans merci",
+   "year": 2008,
+   "runtime": 96,
+   "imdb": "tt1107859",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/traque-sans-merci",
+     "until": null
+    }
+   ],
+   "director": "Jeff F. King",
+   "age": "-12",
+   "genres": [
+    "Action & Aventure",
+    "Policier",
+    "Drame",
     "Mystère & Thriller"
    ],
    "sc": {
@@ -48121,16 +46808,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 128412647,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/trois_freres_noel_et_un_garcon/128412647",
-    "scTitle": "Trois frères, Noël et un garçon",
-    "votes": 8,
-    "genres": [
-     "Comédie romantique",
-     "Comédie",
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -48211,6 +46891,29 @@
     "genres": [
      "Thriller"
     ]
+   }
+  },
+  {
+   "title": "Tu ne me voleras pas ma fille !",
+   "year": 2023,
+   "runtime": 83,
+   "imdb": "tt20757954",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/tu-ne-me-voleras-pas-ma-fille",
+     "until": null
+    }
+   ],
+   "director": "Pasha Patriki",
+   "age": null,
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -48527,6 +47230,32 @@
    }
   },
   {
+   "title": "Un Noël fou fou fou",
+   "year": 2005,
+   "runtime": 90,
+   "imdb": "tt0479152",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/un-noel-de-folie",
+     "until": null
+    }
+   ],
+   "director": "Eleanore Lindo",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Jeunesse",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Un Noël givré",
    "year": 2023,
    "runtime": 84,
@@ -48722,16 +47451,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 128412640,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/merry_christmas_ted_cooper/128412640",
-    "scTitle": "Merry Christmas, Ted Cooper!",
-    "votes": 0,
-    "genres": [
-     "Romance",
-     "Comédie",
-     "Comédie romantique"
-    ]
+    "url": null
    }
   },
   {
@@ -48923,12 +47645,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 22092774,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/a_doggone_christmas/22092774",
-    "scTitle": "A Doggone Christmas",
-    "votes": 1,
-    "genres": []
+    "url": null
    }
   },
   {
@@ -49083,6 +47802,30 @@
      "Comédie",
      "Drame"
     ]
+   }
+  },
+  {
+   "title": "Un Noël tout doux",
+   "year": 2023,
+   "runtime": 90,
+   "imdb": "tt28155419",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/une-styliste-a-noel-chez-les-alpagas",
+     "until": null
+    }
+   ],
+   "director": "Michael Kennedy",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -49348,6 +48091,31 @@
    }
   },
   {
+   "title": "Un amour inattendu",
+   "year": 2022,
+   "runtime": 90,
+   "imdb": "tt22306920",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/un-amour-inattendu",
+     "until": null
+    }
+   ],
+   "director": "Aubrey Arnason",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Un amour inévitable",
    "year": 2021,
    "runtime": 84,
@@ -49575,14 +48343,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 98767618,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/falling_like_snowflakes/98767618",
-    "scTitle": "Coup de foudre sous les flocons",
-    "votes": 3,
-    "genres": [
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -49970,12 +48733,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 110507135,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/his_hers/110507135",
-    "scTitle": "His & hers",
-    "votes": 2,
-    "genres": []
+    "url": null
    }
   },
   {
@@ -50098,6 +48858,52 @@
     "genres": [
      "Romance"
     ]
+   }
+  },
+  {
+   "title": "Un duplex pour trois",
+   "year": 2003,
+   "runtime": 86,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/8936598-un-duplex-pour-trois.html",
+     "until": 1806548400
+    }
+   ],
+   "director": "Danny De Vito",
+   "age": "TP",
+   "genres": [
+    "Comédie"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Un enfant à protéger…",
+   "year": 2023,
+   "runtime": 85,
+   "imdb": "tt27327680",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/un-enfant-a-proteger",
+     "until": null
+    }
+   ],
+   "director": "Damián Romay, Bruno Hernández",
+   "age": null,
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -50264,14 +49070,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 89349028,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/un_mariage_sous_les_tropiques/89349028",
-    "scTitle": "Un mariage sous les tropiques",
-    "votes": 4,
-    "genres": [
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -50464,15 +49265,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 49638214,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/the_boathouse/49638214",
-    "scTitle": "The Boathouse",
-    "votes": 3,
-    "genres": [
-     "Drame",
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -50575,15 +49370,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 58656717,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/un_baby_sitter_trop_seduisant/58656717",
-    "scTitle": "Un baby-sitter trop séduisant",
-    "votes": 1,
-    "genres": [
-     "Drame",
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -50711,14 +49500,9 @@
     "Jeunesse"
    ],
    "sc": {
-    "id": 16047953,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/sur_la_route_de_noel/16047953",
-    "scTitle": "Sur la route de Noël",
-    "votes": 17,
-    "genres": [
-     "Comédie romantique"
-    ]
+    "url": null
    }
   },
   {
@@ -51001,6 +49785,32 @@
    }
   },
   {
+   "title": "Under Still Waters",
+   "year": 2008,
+   "runtime": 85,
+   "imdb": "tt0902337",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/under-still-waters",
+     "until": null
+    }
+   ],
+   "director": "Carolyn Miller",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Horreur",
+    "Mystère & Thriller",
+    "Science-Fiction"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Une Américaine en Italie",
    "year": 2024,
    "runtime": 84,
@@ -51019,14 +49829,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 96973085,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/two_scoops_of_italy/96973085",
-    "scTitle": "Two Scoops of Italy",
-    "votes": 4,
-    "genres": [
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -51398,6 +50203,31 @@
    }
   },
   {
+   "title": "Une famille à tout prix !",
+   "year": 2020,
+   "runtime": 90,
+   "imdb": "tt12151870",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/une-famille-a-tout-prix",
+     "until": null
+    }
+   ],
+   "director": "David DeCoteau",
+   "age": "TP",
+   "genres": [
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Une faute à pardonner",
    "year": 2021,
    "runtime": 86,
@@ -51572,6 +50402,31 @@
     "genres": [
      "Romance"
     ]
+   }
+  },
+  {
+   "title": "Une lune de miel mortelle",
+   "year": 2025,
+   "runtime": 90,
+   "imdb": "tt34224050",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/une-lune-de-miel-mortelle",
+     "until": null
+    }
+   ],
+   "director": "Haylie Duff",
+   "age": null,
+   "genres": [
+    "Policier",
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -51829,6 +50684,53 @@
    }
   },
   {
+   "title": "Une nourrice d'enfer",
+   "year": 2022,
+   "runtime": 88,
+   "imdb": "tt21872682",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/une-nourrice-denfer",
+     "until": null
+    }
+   ],
+   "director": "Colleen Davie Janes",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Une nouvelle femme de ménage",
+   "year": 2025,
+   "runtime": 90,
+   "imdb": "tt35407904",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/une-nouvelle-femme-de-menage",
+     "until": null
+    }
+   ],
+   "director": "Haylie Duff",
+   "age": null,
+   "genres": [
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
    "title": "Une nouvelle tradition pour Noël",
    "year": 2016,
    "runtime": 84,
@@ -52070,14 +50972,9 @@
     "Romance"
    ],
    "sc": {
-    "id": 109463013,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/the_reluctant_royal/109463013",
-    "scTitle": "The Reluctant Royal",
-    "votes": 0,
-    "genres": [
-     "Romance"
-    ]
+    "url": null
    }
   },
   {
@@ -52127,15 +51024,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 55210428,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/a_rose_for_her_grave_the_randy_roth_story/55210428",
-    "scTitle": "A Rose for Her Grave: The Randy Roth Story",
-    "votes": 2,
-    "genres": [
-     "Drame",
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -52187,14 +51078,9 @@
     "Mystère & Thriller"
    ],
    "sc": {
-    "id": 53385663,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/deadly_garage_sale/53385663",
-    "scTitle": "Deadly Garage Sale",
-    "votes": 2,
-    "genres": [
-     "Thriller"
-    ]
+    "url": null
    }
   },
   {
@@ -52305,6 +51191,31 @@
    "age": null,
    "genres": [
     "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
+   }
+  },
+  {
+   "title": "Valentine",
+   "year": 2003,
+   "runtime": 90,
+   "imdb": "tt0380791",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/valentine",
+     "until": null
+    }
+   ],
+   "director": "Eric Summer",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Romance"
    ],
    "sc": {
     "id": null,
@@ -52591,15 +51502,9 @@
     "Drame"
    ],
    "sc": {
-    "id": 107990841,
+    "id": null,
     "rating": null,
-    "url": "https://www.senscritique.com/film/letters_from_wolf_street/107990841",
-    "scTitle": "Letters from Wolf Street",
-    "votes": 6,
-    "genres": [
-     "Société",
-     "Portrait"
-    ]
+    "url": null
    }
   },
   {
@@ -52714,6 +51619,30 @@
     "genres": [
      "Comédie romantique"
     ]
+   }
+  },
+  {
+   "title": "À la Poursuite du Manuscrit Sacré",
+   "year": 2016,
+   "runtime": 92,
+   "imdb": "tt4827878",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/a-la-poursuite-du-manuscrit-sacre-p_7955",
+     "until": null
+    }
+   ],
+   "director": "Amin Matalqa",
+   "age": "TP",
+   "genres": [
+    "Action & Aventure",
+    "Drame"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   },
   {
@@ -52833,6 +51762,33 @@
     "genres": [
      "Thriller"
     ]
+   }
+  },
+  {
+   "title": "‎Les Justiciers de l'Ombre",
+   "year": 2025,
+   "runtime": 91,
+   "imdb": "tt18469390",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/les-justiciers-de-lombre",
+     "until": null
+    }
+   ],
+   "director": "Phil Blattenberger",
+   "age": "-12",
+   "genres": [
+    "Policier",
+    "Drame",
+    "Mystère & Thriller",
+    "Film de guerre",
+    "Western"
+   ],
+   "sc": {
+    "id": null,
+    "rating": null,
+    "url": null
    }
   }
  ]

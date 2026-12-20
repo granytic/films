@@ -209,11 +209,28 @@ def sc_search(title):
     return [i for i in (j or {}).get("data", {}).get("searchProductExplorer", {}).get("items", []) if i.get("universe") == 1]
 
 
+def title_sim(a, b):
+    """Similarité de deux titres normalisés, 0 si ce n'est manifestement pas le même film.
+    Accepté : titres quasi identiques (≥ 0,9) ou l'un contenu mot pour mot dans l'autre
+    (« scarface le balafre » / « scarface »). Refusé : « le cercle des tricheuses » / « le cercle des neiges »."""
+    if not a or not b:
+        return 0
+    r = SequenceMatcher(None, a, b).ratio()
+    if r >= 0.9:
+        return r
+    short, long_ = sorted((a, b), key=len)
+    if len(short) >= 4 and f" {short} " in f" {long_} ":
+        return max(r, 0.8)
+    return 0
+
+
 def _score(c, variants, year):
     names = [n for n in (norm(c.get("title")), norm(c.get("originalTitle"))) if n]
     if not names:
         return 0
-    sim = max(SequenceMatcher(None, v, n).ratio() for v in variants for n in names)
+    sim = max(title_sim(v, n) for v in variants for n in names)
+    if not sim:
+        return 0
     years = {c.get("yearOfProduction")}
     if c.get("dateRelease"):
         years.add(int(c["dateRelease"][:4]))
@@ -236,6 +253,7 @@ def _score(c, variants, year):
 def sc_match(title, year, original=None):
     base = re.sub(r"\s*\(.*?\)\s*", " ", title).strip()
     variants = {norm(t) for t in (title, base, original) if t}
+    variants |= {re.sub(r"\b\d+\b", lambda m: NUM_FR.get(m.group(0), m.group(0)), v) for v in variants}
     queries = [title] + [q for q in (base, original) if q and norm(q) != norm(title)]
     best, best_score = None, 0.0
     for q in queries:
