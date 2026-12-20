@@ -61,7 +61,11 @@ _last = [0.0]
 SC_INTERVAL = 0.7  # secondes entre deux requêtes SensCritique (évite le blocage 429)
 
 
-def post_json(url, payload, headers=None, tries=6, throttle=False):
+class RateLimited(RuntimeError):
+    pass
+
+
+def post_json(url, payload, headers=None, tries=6, throttle=False, give_up_429=False):
     for i in range(tries):
         if throttle:
             wait = _last[0] + SC_INTERVAL - time.time()
@@ -78,8 +82,11 @@ def post_json(url, payload, headers=None, tries=6, throttle=False):
         if r.status_code == 200:
             return r.json()
         if r.status_code == 429:
+            site = requests.utils.urlparse(url).hostname
+            if give_up_429:
+                raise RateLimited(f"{site} refuse les requêtes (429)")
             pause = min(int(r.headers.get("retry-after") or 60), 240)
-            print(f"  SensCritique limite les requêtes, pause {pause}s…", flush=True)
+            print(f"  {site} limite les requêtes, pause {pause}s…", flush=True)
             time.sleep(pause)
             continue
         if r.status_code in (502, 503, 504):
@@ -112,7 +119,8 @@ def jw_original(title, year):
     Recherche JustWatch ; on garde le premier résultat dont le titre français a les mêmes mots
     (ou en contient tous les mots) et de la même année (±1) ; sans année, les mêmes mots exactement."""
     q = re.sub(r"[\"«»“”]", " ", title).strip()
-    j = post_json("https://apis.justwatch.com/graphql", {"query": JW_SEARCH_Q, "variables": {"q": q}}, tries=3)
+    j = post_json("https://apis.justwatch.com/graphql", {"query": JW_SEARCH_Q, "variables": {"q": q}},
+                  tries=3, give_up_429=True)
     for e in (j.get("data") or {}).get("popularTitles", {}).get("edges", []):
         c = e["node"]["content"]
         y = c.get("originalReleaseYear")
@@ -457,12 +465,18 @@ def main():
         if k not in otc:
             try:
                 otc[k] = jw_original(f["title"], f["year"])
+            except RateLimited as e:
+                # JustWatch refuse souvent la recherche depuis les serveurs de GitHub : on n'insiste pas,
+                # les titres manquants seront cherchés lors d'un prochain passage (ou depuis un PC)
+                print(f"  {e} : recherche des titres originaux interrompue", flush=True)
+                break
             except Exception as e:  # noqa: BLE001
                 print("  JustWatch erreur:", f["title"], e, file=sys.stderr)
                 continue
             if otc[k] and norm(otc[k]) != norm(f["title"]):
                 new_orig.add(k)
-        f["original"] = otc[k] or None
+    for f in missing:
+        f["original"] = otc.get(f"{norm(f['title'])}|{f['year']}") or None
     ot_path.write_text(json.dumps(otc, ensure_ascii=False, indent=0), encoding="utf-8")
 
     cache_path = HERE / "sc_cache.json"
