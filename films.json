@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 22:41",
+ "generated": "2026-12-20 22:57",
  "platforms": {
   "art": "ARTE",
   "tf1": "TF1+",
@@ -47,7 +47,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/5707716-20-jours-a-marioupol.html",
+     "url": "https://www.france.tv/france-2/25-nuances-de-doc/5707716-20-jours-a-marioupol.html",
      "until": 1802392020
     }
    ],
@@ -110,7 +110,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9180976-dune-de-jodorowsky.html",
+     "url": "https://www.france.tv/documentaires/9180976-dune-de-jodorowsky.html",
      "until": 1811732400
     }
    ],
@@ -142,7 +142,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9042841-10e-chambre-instants-d-audience.html",
+     "url": "https://www.france.tv/documentaires/documentaires-societe/9042841-10e-chambre-instants-d-audience.html",
      "until": 1806530399
     }
    ],
@@ -166,6 +166,37 @@
    }
   },
   {
+   "title": "La Vie moderne",
+   "year": null,
+   "runtime": 83,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/documentaires/documentaires-societe/9042850-la-vie-moderne.html",
+     "until": 1806530399
+    }
+   ],
+   "director": "Raymond Depardon et Claudine Nougaret",
+   "age": "TP",
+   "genres": [
+    "Documentaire"
+   ],
+   "sc": {
+    "id": 378371,
+    "rating": 7.9,
+    "url": "https://www.senscritique.com/film/profils_paysans_chapitre_3_la_vie_moderne/378371",
+    "scTitle": "Profils paysans - Chapitre 3 : La Vie moderne",
+    "votes": 1459,
+    "genres": [
+     "Portrait"
+    ],
+    "dirs": [
+     "Raymond Depardon"
+    ]
+   }
+  },
+  {
    "title": "Incendies",
    "year": 2010,
    "runtime": 125,
@@ -173,7 +204,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9140425-incendies.html",
+     "url": "https://www.france.tv/films/films-drame/9140425-incendies.html",
      "until": 1800137128
     }
    ],
@@ -204,7 +235,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8284521-les-enfants-loups-ame-et-yuki.html",
+     "url": "https://www.france.tv/films/films-d-animation/8284521-les-enfants-loups-ame-yuki.html",
      "until": 1811800799
     }
    ],
@@ -243,7 +274,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9042856-urgences.html",
+     "url": "https://www.france.tv/documentaires/documentaires-societe/urgences/9042856-emission-du-mercredi-11-novembre-2026.html",
      "until": 1806530399
     }
    ],
@@ -347,7 +378,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9163531-le-cabinet-du-docteur-caligari.html",
+     "url": "https://www.france.tv/films/films-suspense/9163531-le-cabinet-du-docteur-caligari.html",
      "until": 1798936159
     }
    ],
@@ -431,7 +462,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9148090-chinatown.html",
+     "url": "https://www.france.tv/films/films-suspense/9148090-chinatown.html",
      "until": 1798603200
     }
    ],
@@ -532,7 +563,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/2928413-la-vie-et-rien-d-autre.html",
+     "url": "https://www.france.tv/films/films-drame/2928413-la-vie-et-rien-d-autre.html",
      "until": 1809123355
     }
    ],
@@ -564,7 +595,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7454873-le-vieux-fusil.html",
+     "url": "https://www.france.tv/films/films-drame/7454873-le-vieux-fusil.html",
      "until": 1803855599
     }
    ],
@@ -660,7 +691,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8975857-blue-velvet.html",
+     "url": "https://www.france.tv/films/films-suspense/8975857-blue-velvet.html",
      "until": 1798757999
     }
    ],
@@ -846,7 +877,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9201055-galaxy-express-999.html",
+     "url": "https://www.france.tv/films/films-d-animation/9201055-galaxy-express-999.html",
      "until": 1811800799
     }
    ],
@@ -880,7 +911,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/288651-le-chat.html",
+     "url": "https://www.france.tv/films/films-drame/288651-le-chat.html",
      "until": 1801436399
     }
    ],
@@ -1009,7 +1040,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/shanghai_blues/369179",
     "scTitle": "Shanghai Blues",
-    "votes": 580,
+    "votes": 581,
     "genres": [
      "Comédie",
      "Drame",
@@ -1072,7 +1103,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8484395-bambi.html",
+     "url": "https://www.france.tv/info/8484395-bambi.html",
      "until": 1827615599
     }
    ],
@@ -1207,7 +1238,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7103663-sept-hivers-a-teheran.html",
+     "url": "https://www.france.tv/films/films-drame/7103663-sept-hivers-a-teheran.html",
      "until": 1803423540
     }
    ],
@@ -1266,7 +1297,8 @@
      "Policier"
     ],
     "dirs": [
-     "Jeong Joo-Ri (July Jung)"
+     "Jeong Joo-Ri",
+     "July Jung"
     ]
    }
   },
@@ -1316,7 +1348,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9076801-au-pan-coupe.html",
+     "url": "https://www.france.tv/films/films-drame/9076801-au-pan-coupe.html",
      "until": 1798504080
     }
    ],
@@ -1488,7 +1520,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9201052-inu-oh.html",
+     "url": "https://www.france.tv/films/films-d-animation/9201052-inu-oh.html",
      "until": 1811800799
     }
    ],
@@ -1560,7 +1592,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9043816-je-suis-toujours-la.html",
+     "url": "https://www.france.tv/films/films-drame/9043816-je-suis-toujours-la.html",
      "until": 1797998400
     }
    ],
@@ -1586,6 +1618,39 @@
    }
   },
   {
+   "title": "Les Belles Cicatrices",
+   "year": 2024,
+   "runtime": 15,
+   "imdb": "tt32205725",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/113539-000-A/les-belles-cicatrices/",
+     "until": null
+    }
+   ],
+   "director": "Jouzeau Raphaël",
+   "age": "TP",
+   "genres": [
+    "Animation",
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": 92357390,
+    "rating": 7.2,
+    "url": "https://www.senscritique.com/film/les_belles_cicatrices/92357390",
+    "scTitle": "Les Belles Cicatrices",
+    "votes": 2177,
+    "genres": [
+     "Animation"
+    ],
+    "dirs": [
+     "Raphaël Jouzeau"
+    ]
+   }
+  },
+  {
    "title": "Viva Varda !",
    "year": 2023,
    "runtime": 67,
@@ -1593,7 +1658,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8937426-viva-varda.html",
+     "url": "https://www.france.tv/documentaires/8937426-viva-varda.html",
      "until": 1801695600
     }
    ],
@@ -1623,7 +1688,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9145735-alexandre-le-bienheureux.html",
+     "url": "https://www.france.tv/films/films-comedie/9145735-alexandre-le-bienheureux.html",
      "until": 1800221793
     }
    ],
@@ -1716,7 +1781,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8723010-grace-a-dieu.html",
+     "url": "https://www.france.tv/films/films-drame/8723010-soiree-continue-eglise-l-onde-de-choc-film-grace-a-dieu-i.html",
      "until": 1798757999
     }
    ],
@@ -1782,7 +1847,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9103542-kirikou-et-la-sorciere.html",
+     "url": "https://www.france.tv/films/films-d-animation/9103542-kirikou-et-la-sorciere.html",
      "until": 1799092548
     }
    ],
@@ -1971,7 +2036,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8430141-le-plein-de-super.html",
+     "url": "https://www.france.tv/films/films-drame/8430141-le-plein-de-super.html",
      "until": 1808431200
     }
    ],
@@ -2003,7 +2068,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8058588-mister-nobody-contre-poutine.html",
+     "url": "https://www.france.tv/info/decryptage-et-investigation/8058588-mister-nobody-contre-poutine.html",
      "until": 1903730400
     }
    ],
@@ -2036,7 +2101,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8998270-reporters.html",
+     "url": "https://www.france.tv/films/films-drame/8998270-reporters.html",
      "until": 1806534449
     }
    ],
@@ -2486,7 +2551,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8948499-ring.html",
+     "url": "https://www.france.tv/films/films-suspense/8948499-ring.html",
      "until": 1803182400
     }
    ],
@@ -2528,7 +2593,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9084794-slumdog-millionaire.html",
+     "url": "https://www.france.tv/films/films-drame/9084794-slumdog-millionaire.html",
      "until": 1798776000
     }
    ],
@@ -2564,7 +2629,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8898846-the-host.html",
+     "url": "https://www.france.tv/films/films-suspense/8898846-the-host.html",
      "until": 1811800799
     }
    ],
@@ -2663,7 +2728,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8855280-camille.html",
+     "url": "https://www.france.tv/films/films-drame/8855280-camille.html",
      "until": 1798757999
     }
    ],
@@ -2685,6 +2750,36 @@
     ],
     "dirs": [
      "Boris Lojkine"
+    ]
+   }
+  },
+  {
+   "title": "House of Existence",
+   "year": 2022,
+   "runtime": 8,
+   "imdb": "tt17162628",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/109408-000-A/house-of-existence/",
+     "until": null
+    }
+   ],
+   "director": "Joung Yu-mi",
+   "age": "TP",
+   "genres": [
+    "Animation",
+    "Drame"
+   ],
+   "sc": {
+    "id": 55054713,
+    "rating": 6.9,
+    "url": "https://www.senscritique.com/film/house_of_existence/55054713",
+    "scTitle": "HOUSE OF EXISTENCE",
+    "votes": 45,
+    "genres": [],
+    "dirs": [
+     "Joung Yumi"
     ]
    }
   },
@@ -2736,7 +2831,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9068137-la-grande-menace.html",
+     "url": "https://www.france.tv/films/films-drame/9068137-la-grande-menace.html",
      "until": 1802732399
     }
    ],
@@ -2891,7 +2986,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8358222-les-geants.html",
+     "url": "https://www.france.tv/films/films-drame/8358222-les-geants.html",
      "until": 1819749600
     }
    ],
@@ -2923,7 +3018,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/1130059-les-ogres.html",
+     "url": "https://www.france.tv/films/films-comedie/1130059-les-ogres.html",
      "until": 1798757999
     }
    ],
@@ -3366,7 +3461,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9198412-les-enfants-du-temps.html",
+     "url": "https://www.france.tv/films/films-d-animation/9198412-les-enfants-du-temps.html",
      "until": 1811800799
     }
    ],
@@ -3470,7 +3565,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9085217-oscar.html",
+     "url": "https://www.france.tv/films/films-comedie/9085217-oscar.html",
      "until": 1806444000
     }
    ],
@@ -3577,7 +3672,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8955966-dark-water.html",
+     "url": "https://www.france.tv/films/films-suspense/8955966-dark-water.html",
      "until": 1803182400
     }
    ],
@@ -3687,7 +3782,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8953992-la-grande-attaque-du-train-d-or.html",
+     "url": "https://www.france.tv/films/films-suspense/8953992-la-grande-attaque-du-train-d-or.html",
      "until": 1806530399
     }
    ],
@@ -3712,6 +3807,39 @@
    }
   },
   {
+   "title": "Le Daim",
+   "year": 2019,
+   "runtime": 74,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/5930811-le-daim.html",
+     "until": 1806530399
+    }
+   ],
+   "director": "Quentin Dupieux",
+   "age": "-12",
+   "genres": [
+    "Comédie"
+   ],
+   "sc": {
+    "id": 28804693,
+    "rating": 6.7,
+    "url": "https://www.senscritique.com/film/le_daim/28804693",
+    "scTitle": "Le Daim",
+    "votes": 25543,
+    "genres": [
+     "Comédie",
+     "Thriller"
+    ],
+    "dirs": [
+     "Quentin Dupieux",
+     "Mr. Oizo"
+    ]
+   }
+  },
+  {
    "title": "Le Roman de Jim",
    "year": 2024,
    "runtime": 101,
@@ -3724,7 +3852,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9055585-le-roman-de-jim.html",
+     "url": "https://www.france.tv/films/films-drame/9055585-le-roman-de-jim.html",
      "until": 1798171200
     }
    ],
@@ -4037,7 +4165,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8752131-voyages-en-italie.html",
+     "url": "https://www.france.tv/films/films-comedie/8752131-voyages-en-italie.html",
      "until": 1801436399
     }
    ],
@@ -4068,7 +4196,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9190909-5-centimetres-par-seconde.html",
+     "url": "https://www.france.tv/films/films-d-animation/9190909-5-centimetres-par-seconde.html",
      "until": 1811800799
     }
    ],
@@ -4224,7 +4352,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8468319-how-to-have-sex.html",
+     "url": "https://www.france.tv/films/films-drame/8468319-how-to-have-sex.html",
      "until": 1802645999
     }
    ],
@@ -4428,7 +4556,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8022273-la-menace.html",
+     "url": "https://www.france.tv/films/films-suspense/8022273-la-menace.html",
      "until": 1825023599
     }
    ],
@@ -4849,7 +4977,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9042346-diamond-island.html",
+     "url": "https://www.france.tv/films/films-drame/9042346-diamond-island.html",
      "until": 1840658400
     }
    ],
@@ -4909,7 +5037,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9129466-l-enfant-d-en-haut.html",
+     "url": "https://www.france.tv/films/films-drame/9129466-l-enfant-d-en-haut.html",
      "until": 1806530399
     }
    ],
@@ -4940,7 +5068,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9168592-l-etoile-du-nord.html",
+     "url": "https://www.france.tv/films/films-suspense/9168592-l-etoile-du-nord.html",
      "until": 1803855599
     }
    ],
@@ -5005,7 +5133,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8599598-la-fete-est-finie.html",
+     "url": "https://www.france.tv/films/films-drame/8599598-la-fete-est-finie.html",
      "until": 1798757999
     }
    ],
@@ -5036,7 +5164,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9049690-les-choses-qu-on-dit-les-choses-qu-on-fait.html",
+     "url": "https://www.france.tv/films/films-drame/9049690-les-choses-qu-on-dit-les-choses-qu-on-fait.html",
      "until": 1798149446
     }
    ],
@@ -5068,7 +5196,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8867358-nell.html",
+     "url": "https://www.france.tv/films/films-drame/8867358-nell.html",
      "until": 1798757999
     }
    ],
@@ -5261,7 +5389,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7454786-fifi.html",
+     "url": "https://www.france.tv/films/films-drame/7454786-fifi.html",
      "until": 1798757999
     }
    ],
@@ -5427,7 +5555,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8689908-le-hussard-sur-le-toit.html",
+     "url": "https://www.france.tv/films/films-drame/8689908-le-hussard-sur-le-toit.html",
      "until": 1811800799
     }
    ],
@@ -5731,7 +5859,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9230737-une-affaire-d-honneur.html",
+     "url": "https://www.france.tv/films/films-drame/9230737-une-affaire-d-honneur.html",
      "until": 1798235280
     }
    ],
@@ -5865,7 +5993,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9149611-anna-karenine.html",
+     "url": "https://www.france.tv/films/films-drame/9149611-anna-karenine.html",
      "until": null
     }
    ],
@@ -5960,7 +6088,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9028135-coup-de-chaud.html",
+     "url": "https://www.france.tv/films/films-suspense/9028135-coup-de-chaud.html",
      "until": 1803855599
     }
    ],
@@ -6274,7 +6402,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9042868-la-priere.html",
+     "url": "https://www.france.tv/films/films-drame/9042868-la-priere.html",
      "until": 1798757999
     }
    ],
@@ -6338,7 +6466,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8867340-le-petit-homme.html",
+     "url": "https://www.france.tv/films/films-drame/8867340-le-petit-homme.html",
      "until": 1798757999
     }
    ],
@@ -6369,7 +6497,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9201532-le-roi-cerf.html",
+     "url": "https://www.france.tv/films/films-d-animation/9201532-le-roi-cerf.html",
      "until": 1811800799
     }
    ],
@@ -6404,7 +6532,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9068128-le-bal-des-folles.html",
+     "url": "https://www.france.tv/films/films-drame/9068128-le-bal-des-folles.html",
      "until": 1806530399
     }
    ],
@@ -6535,7 +6663,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8847927-rien-a-foutre.html",
+     "url": "https://www.france.tv/films/films-drame/8847927-rien-a-foutre.html",
      "until": 1803855599
     }
    ],
@@ -6786,7 +6914,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8826312-bon-voyage.html",
+     "url": "https://www.france.tv/films/films-comedie/8826312-bon-voyage.html",
      "until": 1803984300
     }
    ],
@@ -6858,7 +6986,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9135622-freres.html",
+     "url": "https://www.france.tv/slash/freres/9135622-emission-du-dimanche-13-decembre-2026.html",
      "until": 1799790748
     }
    ],
@@ -6889,7 +7017,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7307969-gardez-le-sourire.html",
+     "url": "https://www.france.tv/films/films-drame/7307969-gardez-le-sourire.html",
      "until": 1806530400
     }
    ],
@@ -7171,7 +7299,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9028141-la-nuit-venue.html",
+     "url": "https://www.france.tv/films/films-suspense/9028141-la-nuit-venue.html",
      "until": 1803855599
     }
    ],
@@ -7298,7 +7426,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7782246-les-amants-de-brasmort.html",
+     "url": "https://www.france.tv/films/films-drame/7782246-les-amants-de-brasmort.html",
      "until": 1811800799
     }
    ],
@@ -7497,7 +7625,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8702871-retour-a-seoul.html",
+     "url": "https://www.france.tv/films/films-drame/8702871-retour-a-seoul.html",
      "until": 1798757999
     }
    ],
@@ -7641,7 +7769,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8884380-cette-femme-la.html",
+     "url": "https://www.france.tv/films/films-suspense/8884380-cette-femme-la.html",
      "until": 1800676800
     }
    ],
@@ -7819,7 +7947,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/557887-kirikou-et-les-betes-sauvages.html",
+     "url": "https://www.france.tv/films/films-d-animation/557887-kirikou-et-les-betes-sauvages.html",
      "until": 1799697406
     }
    ],
@@ -7866,7 +7994,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8284386-kirikou-et-les-hommes-et-les-femmes.html",
+     "url": "https://www.france.tv/films/films-d-animation/8284386-kirikou-et-les-hommes-et-les-femmes.html",
      "until": 1800302094
     }
    ],
@@ -8010,7 +8138,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8955732-primary-colors.html",
+     "url": "https://www.france.tv/films/films-comedie/8955732-primary-colors.html",
      "until": 1798755498
     }
    ],
@@ -8080,7 +8208,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/2141205-santa-et-cie.html",
+     "url": "https://www.france.tv/enfants/2141205-santa-cie.html",
      "until": 1799967599
     }
    ],
@@ -8289,7 +8417,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8809059-en-avoir-ou-pas.html",
+     "url": "https://www.france.tv/films/films-drame/8809059-en-avoir-ou-pas.html",
      "until": 1819749599
     }
    ],
@@ -8391,7 +8519,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8738976-l-ordre-des-medecins.html",
+     "url": "https://www.france.tv/films/films-drame/8738976-l-ordre-des-medecins.html",
      "until": 1798757999
     }
    ],
@@ -8465,7 +8593,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9141604-la-femme-du-fossoyeur.html",
+     "url": "https://www.france.tv/films/films-drame/9141604-la-femme-du-fossoyeur.html",
      "until": 1798084800
     }
    ],
@@ -8539,7 +8667,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9137128-les-amours-d-anais.html",
+     "url": "https://www.france.tv/films/films-drame/9137128-les-amours-d-anais.html",
      "until": 1798603200
     }
    ],
@@ -9097,7 +9225,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8926035-echappement-libre.html",
+     "url": "https://www.france.tv/films/films-comedie/8926035-echappement-libre.html",
      "until": 1806530399
     }
    ],
@@ -9128,7 +9256,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8805111-bisons.html",
+     "url": "https://www.france.tv/films/films-drame/8805111-bisons.html",
      "until": 1851372000
     }
    ],
@@ -9430,7 +9558,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8982208-la-belle-affaire.html",
+     "url": "https://www.france.tv/films/films-comedie/8982208-la-belle-affaire.html",
      "until": 1799121600
     }
    ],
@@ -9592,7 +9720,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8425569-le-tout-nouveau-testament.html",
+     "url": "https://www.france.tv/films/films-comedie/8425569-le-tout-nouveau-testament.html",
      "until": 1825023599
     }
    ],
@@ -9944,7 +10072,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9129454-dans-la-brume.html",
+     "url": "https://www.france.tv/films/films-suspense/9129454-dans-la-brume.html",
      "until": 1806530399
     }
    ],
@@ -10710,7 +10838,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9068131-un-week-end-sur-deux.html",
+     "url": "https://www.france.tv/films/films-comedie/9068131-un-week-end-sur-deux.html",
      "until": 1800226799
     }
    ],
@@ -10746,7 +10874,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7866312-une-affaire-privee.html",
+     "url": "https://www.france.tv/films/films-suspense/7866312-une-affaire-privee.html",
      "until": 1800676800
     }
    ],
@@ -11076,7 +11204,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8507912-meres-et-filles.html",
+     "url": "https://www.france.tv/films/films-drame/8507912-meres-et-filles.html",
      "until": 1798494012
     }
    ],
@@ -11176,7 +11304,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9123940-radioactive.html",
+     "url": "https://www.france.tv/films/films-drame/9123940-radioactive.html",
      "until": 1799553600
     }
    ],
@@ -11209,7 +11337,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9146065-sous-le-vent-des-marquises.html",
+     "url": "https://www.france.tv/films/films-drame/9146065-sous-le-vent-des-marquises.html",
      "until": 1798244217
     }
    ],
@@ -11952,7 +12080,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9130087-non-ma-fille-tu-n-iras-pas-danser.html",
+     "url": "https://www.france.tv/films/films-drame/9130087-non-ma-fille-tu-n-iras-pas-danser.html",
      "until": 1799963012
     }
    ],
@@ -12166,7 +12294,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7315076-timgad.html",
+     "url": "https://www.france.tv/films/films-comedie/7315076-timgad.html",
      "until": 1801436400
     }
    ],
@@ -12296,7 +12424,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8809707-a-vendre.html",
+     "url": "https://www.france.tv/films/films-drame/8809707-a-vendre.html",
      "until": 1819749599
     }
    ],
@@ -12368,7 +12496,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7454864-cleo-melvil-et-moi.html",
+     "url": "https://www.france.tv/films/films-drame/7454864-cleo-melvil-et-moi.html",
      "until": 1803855599
     }
    ],
@@ -12542,7 +12670,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8689842-la-bonne-epouse.html",
+     "url": "https://www.france.tv/films/films-comedie/8689842-la-bonne-epouse.html",
      "until": 1798757999
     }
    ],
@@ -13078,6 +13206,37 @@
    }
   },
   {
+   "title": "Un duplex pour trois",
+   "year": 2003,
+   "runtime": 86,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/8936598-un-duplex-pour-trois.html",
+     "until": 1806548400
+    }
+   ],
+   "director": "Danny De Vito",
+   "age": "TP",
+   "genres": [
+    "Comédie"
+   ],
+   "sc": {
+    "id": 484142,
+    "rating": 5.5,
+    "url": "https://www.senscritique.com/film/un_duplex_pour_3/484142",
+    "scTitle": "Un duplex pour 3",
+    "votes": 2657,
+    "genres": [
+     "Comédie"
+    ],
+    "dirs": [
+     "Danny DeVito"
+    ]
+   }
+  },
+  {
    "title": "Wild Bill",
    "year": 1995,
    "runtime": 100,
@@ -13152,7 +13311,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7454858-amore-mio.html",
+     "url": "https://www.france.tv/films/films-drame/7454858-amore-mio.html",
      "until": 1803855599
     }
    ],
@@ -13766,7 +13925,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9163516-niko-le-petit-renne-mission-pere-noel.html",
+     "url": "https://www.france.tv/films/films-d-animation/9163516-niko-le-petit-renne-mission-pere-noel.html",
      "until": 1800280320
     }
    ],
@@ -14303,7 +14462,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9103539-romaine-par-moins-30.html",
+     "url": "https://www.france.tv/films/films-comedie/9103539-romaine-par-moins-30.html",
      "until": null
     }
    ],
@@ -14334,7 +14493,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8822073-souvenir.html",
+     "url": "https://www.france.tv/films/films-drame/8822073-souvenir.html",
      "until": 1798757999
     }
    ],
@@ -14684,7 +14843,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8848545-la-clef.html",
+     "url": "https://www.france.tv/films/films-suspense/8848545-la-clef.html",
      "until": 1800676800
     }
    ],
@@ -14749,7 +14908,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7315103-la-bride-sur-le-cou.html",
+     "url": "https://www.france.tv/films/films-comedie/7315103-la-bride-sur-le-cou.html",
      "until": 1798758000
     }
    ],
@@ -14780,7 +14939,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7454870-les-ennemis.html",
+     "url": "https://www.france.tv/films/films-suspense/7454870-les-ennemis.html",
      "until": 1819749599
     }
    ],
@@ -14900,6 +15059,38 @@
     ],
     "dirs": [
      "Michael Grossman"
+    ]
+   }
+  },
+  {
+   "title": "Noël tous les jours",
+   "year": 2018,
+   "runtime": 110,
+   "imdb": "tt9212666",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/noel-tous-les-jours",
+     "until": null
+    }
+   ],
+   "director": "Christie Will",
+   "age": "TP",
+   "genres": [
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": 40611715,
+    "rating": 5.2,
+    "url": "https://www.senscritique.com/film/noel_tous_les_jours/40611715",
+    "scTitle": "Noël tous les jours",
+    "votes": 41,
+    "genres": [
+     "Romance"
+    ],
+    "dirs": [
+     "Christie Will Wolf"
     ]
    }
   },
@@ -15303,6 +15494,39 @@
     ],
     "dirs": [
      "Karen Maine"
+    ]
+   }
+  },
+  {
+   "title": "A Love You",
+   "year": 2015,
+   "runtime": 90,
+   "imdb": "tt4384186",
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/a-love-you-p_28472",
+     "until": null
+    }
+   ],
+   "director": "Paul Lefèvre",
+   "age": null,
+   "genres": [
+    "Comédie",
+    "Romance"
+   ],
+   "sc": {
+    "id": 13240588,
+    "rating": 5.1,
+    "url": "https://www.senscritique.com/film/a_love_you/13240588",
+    "scTitle": "A Love You",
+    "votes": 591,
+    "genres": [
+     "Comédie"
+    ],
+    "dirs": [
+     "Paul Lefèvre",
+     "II"
     ]
    }
   },
@@ -15806,7 +16030,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7422065-tout-le-monde-m-appelle-mike.html",
+     "url": "https://www.france.tv/films/films-suspense/7422065-tout-le-monde-m-appelle-mike.html",
      "until": 1798757999
     }
    ],
@@ -16466,7 +16690,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9042385-un-barrage-contre-le-pacifique.html",
+     "url": "https://www.france.tv/films/films-drame/9042385-un-barrage-contre-le-pacifique.html",
      "until": 1840658400
     }
    ],
@@ -16999,7 +17223,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8195091-les-paradis-de-diane.html",
+     "url": "https://www.france.tv/films/films-drame/8195091-les-paradis-de-diane.html",
      "until": 1835477999
     }
    ],
@@ -17452,7 +17676,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7454879-caroline-cherie.html",
+     "url": "https://www.france.tv/films/films-drame/7454879-caroline-cherie.html",
      "until": 1803855600
     }
    ],
@@ -18394,7 +18618,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/18101-la-prunelle-de-mes-yeux.html",
+     "url": "https://www.france.tv/films/films-drame/18101-la-prunelle-de-mes-yeux.html",
      "until": 1803846542
     }
    ],
@@ -18756,7 +18980,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9028144-the-sentinel.html",
+     "url": "https://www.france.tv/films/films-suspense/9028144-the-sentinel.html",
      "until": 1801522799
     }
    ],
@@ -19297,7 +19521,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9106061-les-cadeaux.html",
+     "url": "https://www.france.tv/films/films-comedie/9106061-les-cadeaux.html",
      "until": 1799357417
     }
    ],
@@ -20198,7 +20422,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/6475538-permis-de-construire.html",
+     "url": "https://www.france.tv/films/films-comedie/6475538-permis-de-construire.html",
      "until": 1800394754
     }
    ],
@@ -20351,7 +20575,7 @@
     },
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9195247-silex-and-the-city-le-film.html",
+     "url": "https://www.france.tv/films/films-d-animation/9195247-silex-and-the-city-le-film.html",
      "until": 1801108800
     }
    ],
@@ -20375,7 +20599,8 @@
     ],
     "dirs": [
      "Jean-Paul Guigue",
-     "Julien Berjeaut (Jul)"
+     "Julien Berjeaut",
+     "Jul"
     ]
    }
   },
@@ -22341,6 +22566,40 @@
    }
   },
   {
+   "title": "Un petit souhait pour Noël",
+   "year": 2016,
+   "runtime": 84,
+   "imdb": "tt5676118",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/un-petit-souhait-pour-noel",
+     "until": null
+    }
+   ],
+   "director": "Christie Will",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Fantastique",
+    "Romance"
+   ],
+   "sc": {
+    "id": 24064351,
+    "rating": 4.1,
+    "url": "https://www.senscritique.com/film/un_petit_souhait_pour_noel/24064351",
+    "scTitle": "Un petit souhait pour Noël",
+    "votes": 184,
+    "genres": [
+     "Fantastique",
+     "Romance"
+    ],
+    "dirs": [
+     "Christie Will Wolf"
+    ]
+   }
+  },
+  {
    "title": "Une mariée folle à lier",
    "year": 2017,
    "runtime": 84,
@@ -22984,7 +23243,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9128398-les-gouts-et-les-couleurs.html",
+     "url": "https://www.france.tv/films/films-comedie/9128398-les-gouts-et-les-couleurs.html",
      "until": 1802645999
     }
    ],
@@ -28881,7 +29140,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -29087,30 +29347,6 @@
     "dirs": [
      "Kevin Fair"
     ]
-   }
-  },
-  {
-   "title": "A Love You",
-   "year": 2015,
-   "runtime": 90,
-   "imdb": "tt4384186",
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/a-love-you-p_28472",
-     "until": null
-    }
-   ],
-   "director": "Paul Lefèvre",
-   "age": null,
-   "genres": [
-    "Comédie",
-    "Romance"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null
    }
   },
   {
@@ -29336,7 +29572,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -29461,7 +29698,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -29522,7 +29760,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -29718,7 +29957,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -29742,7 +29982,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -29857,7 +30098,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -29913,7 +30155,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30004,7 +30247,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30070,7 +30314,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30128,7 +30373,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30185,7 +30431,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30369,7 +30616,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30398,7 +30646,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30648,7 +30897,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30706,7 +30956,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30731,7 +30982,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30789,7 +31041,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -30951,7 +31204,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31005,7 +31259,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31095,7 +31350,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31254,7 +31510,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31277,7 +31534,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31395,7 +31653,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31470,7 +31729,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/1146357-chez-nous.html",
+     "url": "https://www.france.tv/films/films-drame/1146357-chez-nous.html",
      "until": 1798491162
     }
    ],
@@ -31482,7 +31741,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31537,7 +31797,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31561,7 +31822,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31744,7 +32006,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31803,7 +32066,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -31951,7 +32215,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -32373,7 +32638,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -32559,7 +32825,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33231,7 +33498,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33254,7 +33522,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33308,7 +33577,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33363,7 +33633,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33386,7 +33657,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33410,7 +33682,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33528,7 +33801,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33553,7 +33827,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33642,7 +33917,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33735,7 +34011,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33760,7 +34037,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33784,7 +34062,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33902,7 +34181,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33925,7 +34205,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33948,7 +34229,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -33973,7 +34255,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34066,7 +34349,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34121,7 +34405,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34212,7 +34497,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34235,7 +34521,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34357,7 +34644,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34381,7 +34669,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34534,7 +34823,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34653,7 +34943,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34708,7 +34999,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34765,7 +35057,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34789,7 +35082,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34813,7 +35107,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34904,7 +35199,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34928,7 +35224,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -34984,7 +35281,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35069,7 +35367,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35124,7 +35423,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35179,7 +35479,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35304,7 +35605,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35328,7 +35630,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35417,7 +35720,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35471,7 +35775,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35494,7 +35799,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35522,7 +35828,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35577,7 +35884,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35616,30 +35924,6 @@
      "Juliette A. Lossky",
      "Clara Milo"
     ]
-   }
-  },
-  {
-   "title": "House of Existence",
-   "year": 2022,
-   "runtime": 8,
-   "imdb": "tt17162628",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/109408-000-A/house-of-existence/",
-     "until": null
-    }
-   ],
-   "director": "Joung Yu-mi",
-   "age": "TP",
-   "genres": [
-    "Animation",
-    "Drame"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null
    }
   },
   {
@@ -35819,7 +36103,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35843,7 +36128,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35866,7 +36152,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35951,7 +36238,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -35976,7 +36264,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36000,7 +36289,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36054,7 +36344,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36079,7 +36370,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36103,7 +36395,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36248,7 +36541,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36304,7 +36598,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36334,7 +36629,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36357,7 +36653,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36579,7 +36876,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36637,7 +36935,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36660,7 +36959,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36683,7 +36983,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36706,7 +37007,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36730,7 +37032,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -36752,9 +37055,17 @@
     "Romance"
    ],
    "sc": {
-    "id": null,
+    "id": 38052950,
     "rating": null,
-    "url": null
+    "url": "https://www.senscritique.com/film/l_amour_dans_le_pre/38052950",
+    "scTitle": "L'Amour dans le pré",
+    "votes": 16,
+    "genres": [
+     "Romance"
+    ],
+    "dirs": [
+     "Christie Will Wolf"
+    ]
    }
   },
   {
@@ -36777,7 +37088,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37028,7 +37340,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37087,7 +37400,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37143,7 +37457,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37229,7 +37544,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37252,7 +37568,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37306,7 +37623,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37362,7 +37680,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37420,7 +37739,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37445,7 +37765,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37501,7 +37822,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37555,7 +37877,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37611,7 +37934,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37665,7 +37989,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37721,7 +38046,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37744,7 +38070,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -37805,7 +38132,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38288,7 +38616,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38410,7 +38739,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38500,7 +38830,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38604,29 +38935,6 @@
    }
   },
   {
-   "title": "La Vie moderne",
-   "year": null,
-   "runtime": 83,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/9042850-la-vie-moderne.html",
-     "until": 1806530399
-    }
-   ],
-   "director": "Raymond Depardon et Claudine Nougaret",
-   "age": "TP",
-   "genres": [
-    "Documentaire"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null
-   }
-  },
-  {
    "title": "La chance de nos vies",
    "year": 2021,
    "runtime": 84,
@@ -38680,7 +38988,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38705,7 +39014,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38758,9 +39068,17 @@
     "Romance"
    ],
    "sc": {
-    "id": null,
+    "id": 140844557,
     "rating": null,
-    "url": null
+    "url": "https://www.senscritique.com/film/la_coupe_de_noel/140844557",
+    "scTitle": "La coupe de Noël",
+    "votes": 1,
+    "genres": [
+     "Romance"
+    ],
+    "dirs": [
+     "Robin Dunne"
+    ]
    }
   },
   {
@@ -38783,7 +39101,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38902,7 +39221,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38951,7 +39271,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38974,7 +39295,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -38997,7 +39319,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39020,7 +39343,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39043,7 +39367,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39097,7 +39422,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39120,7 +39446,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39242,7 +39569,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39297,7 +39625,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39349,9 +39678,20 @@
     "Action & Aventure"
    ],
    "sc": {
-    "id": null,
+    "id": 58839498,
     "rating": null,
-    "url": null
+    "url": "https://www.senscritique.com/film/la_marque_du_dragon/58839498",
+    "scTitle": "La Marque du dragon",
+    "votes": 11,
+    "genres": [
+     "Arts martiaux",
+     "Action",
+     "Fantastique",
+     "Historique"
+    ],
+    "dirs": [
+     "Yīn Qīng-Zé"
+    ]
    }
   },
   {
@@ -39374,7 +39714,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39562,7 +39903,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39616,7 +39958,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -39770,7 +40113,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -40401,29 +40745,6 @@
    }
   },
   {
-   "title": "Le Daim",
-   "year": 2019,
-   "runtime": 74,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/5930811-le-daim.html",
-     "until": 1806530399
-    }
-   ],
-   "director": "Quentin Dupieux",
-   "age": "-12",
-   "genres": [
-    "Comédie"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null
-   }
-  },
-  {
    "title": "Le Droit au Silence",
    "year": 2026,
    "runtime": 24,
@@ -40687,7 +41008,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -40947,9 +41269,17 @@
     "Romance"
    ],
    "sc": {
-    "id": null,
+    "id": 102297655,
     "rating": null,
-    "url": null
+    "url": "https://www.senscritique.com/film/le_cadeau_secret_de_noel/102297655",
+    "scTitle": "Le Cadeau secret de Noël",
+    "votes": 7,
+    "genres": [
+     "Romance"
+    ],
+    "dirs": [
+     "Christie Will Wolf"
+    ]
    }
   },
   {
@@ -41369,7 +41699,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/4451209-le-film.html",
+     "url": "https://www.france.tv/france-4/organisation-super-insolite/saison-2/4451209-le-film.html",
      "until": 1919195999
     }
    ],
@@ -42546,31 +42876,6 @@
    }
   },
   {
-   "title": "Les Belles Cicatrices",
-   "year": 2024,
-   "runtime": 15,
-   "imdb": "tt32205725",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/113539-000-A/les-belles-cicatrices/",
-     "until": null
-    }
-   ],
-   "director": "Jouzeau Raphaël",
-   "age": "TP",
-   "genres": [
-    "Animation",
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null
-   }
-  },
-  {
    "title": "Les Braises d'une romance",
    "year": 2018,
    "runtime": 90,
@@ -42829,7 +43134,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7454885-les-belles-annees.html",
+     "url": "https://www.france.tv/tv5-monde/les-belles-annees/7454885-les-belles-annees.html",
      "until": 1803855599
     }
    ],
@@ -42930,7 +43235,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -43078,7 +43384,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -43089,7 +43396,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8809833-les-histoires-d-amour-de-liv-s.html",
+     "url": "https://www.france.tv/films/films-drame/8809833-les-histoires-d-amour-de-liv-s.html",
      "until": 1851372000
     }
    ],
@@ -43526,7 +43833,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -43750,7 +44058,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8926041-lettre-a-anna.html",
+     "url": "https://www.france.tv/documentaires/documentaires-geopolitique/8926041-lettre-a-anna.html",
      "until": 1801436399
     }
    ],
@@ -43951,7 +44259,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -44639,7 +44948,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9051508-macbeth-version-courte.html",
+     "url": "https://www.france.tv/films/films-drame/9051508-macbeth.html",
      "until": 1797894660
     }
    ],
@@ -44711,7 +45020,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -46538,13 +46848,13 @@
   {
    "title": "New York, New York",
    "year": 1977,
-   "runtime": 157,
+   "runtime": 155,
    "imdb": null,
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/9133876-new-york-new-york.html",
-     "until": 1798681597
+     "url": "https://www.france.tv/films/films-drame/9133876-new-york-new-york.html",
+     "until": null
     }
    ],
    "director": "Martin Scorsese",
@@ -46556,7 +46866,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -46958,9 +47269,17 @@
     "Romance"
    ],
    "sc": {
-    "id": null,
+    "id": 38434924,
     "rating": null,
-    "url": null
+    "url": "https://www.senscritique.com/film/noel_avec_ma_fille/38434924",
+    "scTitle": "Noël avec ma fille",
+    "votes": 17,
+    "genres": [
+     "Romance"
+    ],
+    "dirs": [
+     "Christie Will Wolf"
+    ]
    }
   },
   {
@@ -47366,30 +47685,6 @@
     "dirs": [
      "Amy Force"
     ]
-   }
-  },
-  {
-   "title": "Noël tous les jours",
-   "year": 2018,
-   "runtime": 110,
-   "imdb": "tt9212666",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/noel-tous-les-jours",
-     "until": null
-    }
-   ],
-   "director": "Christie Will",
-   "age": "TP",
-   "genres": [
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null
    }
   },
   {
@@ -48815,7 +49110,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -49455,7 +49751,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -49466,7 +49763,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7902261-riviere-rouge.html",
+     "url": "https://www.france.tv/films/films-drame/7902261-riviere-rouge.html",
      "until": 1798689600
     }
    ],
@@ -49479,7 +49776,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -49532,7 +49830,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -50189,7 +50488,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -50752,7 +51052,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8146005-the-dark-emu-story.html",
+     "url": "https://www.france.tv/documentaires/8146005-the-dark-emu-story.html",
      "until": 1822341599
     }
    ],
@@ -50787,9 +51087,17 @@
     "Drame"
    ],
    "sc": {
-    "id": null,
+    "id": 38876992,
     "rating": null,
-    "url": null
+    "url": "https://www.senscritique.com/film/special_female_force_2_the_fatal_raid/38876992",
+    "scTitle": "The Fatal Raid",
+    "votes": 17,
+    "genres": [
+     "Action"
+    ],
+    "dirs": [
+     "Jacky Lee Chi-Lun"
+    ]
    }
   },
   {
@@ -51105,7 +51413,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -51608,7 +51917,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -53732,29 +54042,6 @@
    }
   },
   {
-   "title": "Un duplex pour trois",
-   "year": 2003,
-   "runtime": 86,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/8936598-un-duplex-pour-trois.html",
-     "until": 1806548400
-    }
-   ],
-   "director": "Danny De Vito",
-   "age": "TP",
-   "genres": [
-    "Comédie"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null
-   }
-  },
-  {
    "title": "Un enfant à protéger…",
    "year": 2023,
    "runtime": 85,
@@ -53774,7 +54061,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -54249,31 +54537,6 @@
    "genres": [
     "Comédie",
     "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null
-   }
-  },
-  {
-   "title": "Un petit souhait pour Noël",
-   "year": 2016,
-   "runtime": 84,
-   "imdb": "tt5676118",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/un-petit-souhait-pour-noel",
-     "until": null
-    }
-   ],
-   "director": "Christie Will",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Fantastique",
     "Romance"
    ],
    "sc": {
@@ -55102,7 +55365,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/8053533-une-enfance-au-lesotho.html",
+     "url": "https://www.france.tv/films/films-drame/8053533-une-enfance-au-lesotho.html",
      "until": 1802836800
     }
    ],
@@ -55332,7 +55595,7 @@
    "offers": [
     {
      "p": "ftv",
-     "url": "https://www.france.tv/films/7532051-une-histoire-provisoire.html",
+     "url": "https://www.france.tv/films/films-drame/7532051-une-histoire-provisoire.html",
      "until": 1822341599
     }
    ],
@@ -55747,7 +56010,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -56322,7 +56586,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -56504,7 +56769,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
@@ -56832,7 +57098,8 @@
    "sc": {
     "id": null,
     "rating": null,
-    "url": null
+    "url": null,
+    "checked": "2026-12-20"
    }
   },
   {
