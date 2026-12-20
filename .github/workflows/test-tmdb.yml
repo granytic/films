@@ -2,6 +2,8 @@ name: Test TMDb
 
 on:
   workflow_dispatch: {}
+  push:
+    paths: [".github/workflows/test-tmdb.yml"]
 
 jobs:
   test:
