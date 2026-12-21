@@ -2,12 +2,8 @@ name: Mise à jour quotidienne
 
 on:
   schedule:
-    # GitHub ne connaît que l'heure UTC et lance souvent avec du retard :
-    # plusieurs déclenchements, seul le premier à partir de 7h (Paris) collecte.
-    - cron: "0 5 * * *"
+    # 6h UTC = 7h à Paris en hiver (8h en été). Chaque passage collecte, même lancé en retard.
     - cron: "0 6 * * *"
-    - cron: "0 7 * * *"
-    - cron: "0 9 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -31,36 +27,14 @@ jobs:
         with:
           ref: main   # toujours la dernière version, même en relançant un ancien passage
 
-      - name: Heure de Paris
-        id: when
-        run: |
-          h=$(TZ=Europe/Paris date +%H)
-          seven="$(TZ=Europe/Paris date +%Y-%m-%d) 07:00"
-          last=$(python3 -c "import json;print(json.load(open('films.json'))['generated'])" 2>/dev/null || echo "")
-          echo "Heure à Paris : $h — dernière collecte : $last"
-          if [ "${{ github.event_name }}" != "schedule" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"      # lancement manuel : toujours
-          elif [ "$h" -lt 7 ]; then
-            echo "Trop tôt, on attend le prochain déclenchement."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          elif [[ "$last" > "$seven" || "$last" == "$seven" ]]; then
-            echo "Déjà collecté depuis 7h ce matin."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          fi
-
       - uses: actions/setup-python@v6
-        if: steps.when.outputs.run == 'true'
         with:
           python-version: "3.12"
 
       - name: Dépendances
-        if: steps.when.outputs.run == 'true'
         run: pip install -r requirements.txt
 
       - name: Films gratuits en VOD
-        if: steps.when.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 75
         env:
@@ -70,7 +44,6 @@ jobs:
         run: python collect.py
 
       - name: Séances à Paris
-        if: steps.when.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 60
         env:
@@ -79,13 +52,11 @@ jobs:
         run: python collect_cinema.py
 
       - name: Pages
-        if: steps.when.outputs.run == 'true'
         env:
           PYTHONIOENCODING: utf-8
         run: python build.py
 
       - name: Enregistrer données et caches
-        if: steps.when.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -97,23 +68,20 @@ jobs:
           git push origin HEAD:main
 
       - uses: actions/configure-pages@v5
-        if: steps.when.outputs.run == 'true'
 
       - uses: actions/upload-pages-artifact@v3
-        if: steps.when.outputs.run == 'true'
         with:
           path: publication
 
       - id: deploy1
-        if: steps.when.outputs.run == 'true'
         continue-on-error: true
         uses: actions/deploy-pages@v4
 
       # GitHub Pages renvoie parfois « Deployment failed, try again later » : on réessaie.
       - name: Pause avant nouvel essai
-        if: steps.when.outputs.run == 'true' && steps.deploy1.outcome == 'failure'
+        if: steps.deploy1.outcome == 'failure'
         run: sleep 90
 
       - id: deploy2
-        if: steps.when.outputs.run == 'true' && steps.deploy1.outcome == 'failure'
+        if: steps.deploy1.outcome == 'failure'
         uses: actions/deploy-pages@v4
