@@ -2,10 +2,12 @@ name: Mise à jour quotidienne
 
 on:
   schedule:
-    # GitHub ne connaît que l'heure UTC : on se déclenche à 5h et 6h UTC
-    # et on ne garde que le passage qui tombe à 7h heure de Paris (hiver comme été).
+    # GitHub ne connaît que l'heure UTC et lance souvent avec du retard :
+    # plusieurs déclenchements, seul le premier à partir de 7h (Paris) collecte.
     - cron: "0 5 * * *"
     - cron: "0 6 * * *"
+    - cron: "0 7 * * *"
+    - cron: "0 9 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -25,21 +27,28 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main   # toujours la dernière version, même en relançant un ancien passage
+
       - name: Heure de Paris
         id: when
         run: |
           h=$(TZ=Europe/Paris date +%H)
-          echo "Heure à Paris : $h"
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$h" != "07" ]; then
+          seven="$(TZ=Europe/Paris date +%Y-%m-%d) 07:00"
+          last=$(python3 -c "import json;print(json.load(open('films.json'))['generated'])" 2>/dev/null || echo "")
+          echo "Heure à Paris : $h — dernière collecte : $last"
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"      # lancement manuel : toujours
+          elif [ "$h" -lt 7 ]; then
+            echo "Trop tôt, on attend le prochain déclenchement."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif [[ "$last" > "$seven" || "$last" == "$seven" ]]; then
+            echo "Déjà collecté depuis 7h ce matin."
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
-
-      - uses: actions/checkout@v5
-        if: steps.when.outputs.run == 'true'
-        with:
-          ref: main   # toujours la dernière version, même en relançant un ancien passage
 
       - uses: actions/setup-python@v6
         if: steps.when.outputs.run == 'true'
