@@ -190,7 +190,7 @@ function filtered(){
   const r=f.sc&&f.sc.rating;
   if(r==null){if(!u)return false}else if(r<min||(f.sc.votes||0)<vmin)return false;
   if(g&&!(f.genres||[]).includes(g))return false;
-  if(af[0]==="b"){const a=KIDS?ages(f):f.benshi?[f.benshi.age]:[];if(!a.length||Math.max(...a)>+af.slice(1))return false}
+  if(af[0]==="b"){const a=KIDS?ages(f):f.benshi?[f.benshi.age]:[];if(!a.length||Math.max(...a)>(af==="b12"?99:+af.slice(1)))return false}
   else if(af[0]==="c"){const a=f.age==="TP"?0:f.age?+f.age.slice(1):null;if(a==null||a>+af.slice(1))return false}
   if(q&&!norm(f.title+" "+(f.director||"")+" "+(f.sc&&f.sc.scTitle||"")).includes(q))return false;
   return true;

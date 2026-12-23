@@ -39,7 +39,7 @@ PLATFORMS = {
 }
 OTHERS = ["ffr", "ctx", "ytf", "ytg"]
 KIDS_ONLY = ["fpc"]
-KIDS_MAX_AGE = 12  # au-delà, un film n'entre pas dans la rubrique « Enfants »
+KIDS_MAX_AGE = 13  # au-delà, un film n'entre pas dans la rubrique « Enfants »
 YOUTUBE = {"ytf": "CINE_FEEL_FILMS", "ytg": "CINEGOLD_1"}
 
 # ---------------------------------------------------------------- utilitaires
@@ -54,7 +54,11 @@ def paris_now():
 
 
 def norm(s):
-    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    # apostrophe courbe et ligatures : « L’Enfant » = « L'Enfant », « sœurs » = « soeurs »
+    s = re.sub(r"[’‘ʼ`´]", " ", s or "")
+    for a, b in (("œ", "oe"), ("Œ", "OE"), ("æ", "ae"), ("Æ", "AE")):
+        s = s.replace(a, b)
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"&", " et ", s)
     s = re.sub(r"[^a-z0-9]+", " ", s)
     return re.sub(r"\s+", " ", s).strip()
@@ -770,7 +774,21 @@ def fpe_match(idx, title, year=None, original=None, director=None):
                 ok = bool(same)
             if ok:
                 return {"age": x[3], "url": x[4]}
+    # titre écrit autrement (« Les 12 travaux » / « Les Douze Travaux », « Flow » / « Flow : le chat… ») :
+    # même réalisateur, et mêmes mots à un an près, ou titre contenu dans l'autre la même année
+    wt = _title_words(base)
+    if year and wt:
+        for x in {x[4]: x for v in idx.values() for x in v}.values():
+            if not x[1] or abs(x[1] - year) > 1:
+                continue
+            wx = _title_words(x[0])
+            if (wx == wt or (x[1] == year and wx and (wx <= wt or wt <= wx))) and same_director(director, x[2]):
+                return {"age": x[3], "url": x[4]}
     return None
+
+
+def _title_words(t):
+    return {NUM_FR.get(w, w) for w in norm(re.sub(r"\(.*?\)", " ", t)).split() if w not in STOP}
 
 
 def fetch_courts(cache):
