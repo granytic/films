@@ -39,7 +39,6 @@ PLATFORMS = {
 }
 OTHERS = ["ffr", "ctx", "ytf", "ytg"]
 KIDS_ONLY = ["fpc"]
-KIDS_MAX_AGE = 13  # au-delà, un film n'entre pas dans la rubrique « Enfants »
 YOUTUBE = {"ytf": "CINE_FEEL_FILMS", "ytg": "CINEGOLD_1"}
 
 # ---------------------------------------------------------------- utilitaires
@@ -995,8 +994,9 @@ def main():
                 f["benshi"] = b
 
     for f in films:
-        g = fpe_match(guide, f["title"], f["year"], f.get("original"), f.get("director"))
-        if g and g["age"] <= KIDS_MAX_AGE:
+        g = fpe_match(guide, f["title"], f["year"], f.get("original"),
+                      f.get("director") or (f.get("sc") or {}).get("dirs"))  # réalisateur SensCritique à défaut
+        if g:  # quel que soit l'âge conseillé
             f["fpe"] = g
         f.pop("original", None)
         if f.get("siteAge") is None:

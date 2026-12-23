@@ -152,6 +152,7 @@ if(KIDS){
  $("unrated").checked=true;
  document.querySelector("#age optgroup:last-of-type").remove();
  document.querySelector("#age optgroup").label="Âge conseillé";
+ document.querySelector("#age option[value=b12]").outerHTML=[12,14,16].map(a=>`<option value="b${a}">Enfant de ${a} ans</option>`).join("");
 }
 const st=(()=>{try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return{}}})();
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({p:[...active],min:$("min").value,u:$("unrated").checked,g:$("genre").value,a:$("age").value,v:$("votes").value}))}catch(e){}};
@@ -190,7 +191,7 @@ function filtered(){
   const r=f.sc&&f.sc.rating;
   if(r==null){if(!u)return false}else if(r<min||(f.sc.votes||0)<vmin)return false;
   if(g&&!(f.genres||[]).includes(g))return false;
-  if(af[0]==="b"){const a=KIDS?ages(f):f.benshi?[f.benshi.age]:[];if(!a.length||Math.max(...a)>(af==="b12"?99:+af.slice(1)))return false}
+  if(af[0]==="b"){const a=KIDS?ages(f):f.benshi?[f.benshi.age]:[];if(!a.length||Math.max(...a)>+af.slice(1))return false}
   else if(af[0]==="c"){const a=f.age==="TP"?0:f.age?+f.age.slice(1):null;if(a==null||a>+af.slice(1))return false}
   if(q&&!norm(f.title+" "+(f.director||"")+" "+(f.sc&&f.sc.scTitle||"")).includes(q))return false;
   return true;
