@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 21:06",
+ "generated": "2026-12-23 21:29",
  "platforms": {
   "art": "ARTE",
   "tf1": "TF1+",
@@ -21,6 +21,9 @@
  ],
  "kidsOnly": [
   "fpc"
+ ],
+ "notKids": [
+  "bsm"
  ],
  "films": [
   {
@@ -1058,7 +1061,7 @@
     "rating": 7.6,
     "url": "https://www.senscritique.com/film/music_for_one_apartment_and_six_drummers/472581",
     "scTitle": "Music for One Apartment and Six Drummers",
-    "votes": 481,
+    "votes": 482,
     "genres": [],
     "dirs": [
      "Johannes Stjarne Nilsson",
@@ -1507,7 +1510,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/josey_wales_hors_la_loi/463542",
     "scTitle": "Josey Wales hors-la-loi",
-    "votes": 4708,
+    "votes": 4710,
     "genres": [
      "Western"
     ],
@@ -4332,48 +4335,6 @@
      "Leida Laius",
      "Arvo Iho"
     ]
-   }
-  },
-  {
-   "title": "La Belle et la Bête",
-   "year": 1991,
-   "runtime": 84,
-   "imdb": "tt0101414",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/beauty-and-the-beast-1992?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Gary Trousdale, Kirk Wise",
-   "age": "TP",
-   "genres": [
-    "Animation",
-    "Fantastique",
-    "Jeunesse",
-    "Romance"
-   ],
-   "sc": {
-    "id": 378925,
-    "rating": 7,
-    "url": "https://www.senscritique.com/film/la_belle_et_la_bete/378925",
-    "scTitle": "La Belle et la Bête",
-    "votes": 38134,
-    "genres": [
-     "Animation",
-     "Fantastique",
-     "Comédie musicale",
-     "Romance"
-    ],
-    "dirs": [
-     "Gary Trousdale",
-     "Kirk Wise"
-    ]
-   },
-   "fpe": {
-    "age": 8,
-    "url": "https://www.filmspourenfants.net/la-belle-et-la-bete-1991/"
    }
   },
   {
@@ -8397,7 +8358,7 @@
     "rating": 6.6,
     "url": "https://www.senscritique.com/film/pauline_asservie/32119871",
     "scTitle": "Pauline asservie",
-    "votes": 349,
+    "votes": 350,
     "genres": [],
     "dirs": [
      "Charline Bourgeois-Tacquet"
@@ -11609,7 +11570,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/le_roi_cerf/43536875",
     "scTitle": "Le Roi cerf",
-    "votes": 746,
+    "votes": 747,
     "genres": [
      "Animation",
      "Drame",
@@ -17102,42 +17063,6 @@
    }
   },
   {
-   "title": "Ch@troom",
-   "year": 2010,
-   "runtime": 97,
-   "imdb": "tt1319704",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/chat-room-2016?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Hideo Nakata",
-   "age": "-12",
-   "genres": [
-    "Animation",
-    "Comédie",
-    "Drame",
-    "Horreur",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 480756,
-    "rating": 5.8,
-    "url": "https://www.senscritique.com/film/chatroom/480756",
-    "scTitle": "Chatroom",
-    "votes": 1762,
-    "genres": [
-     "Drame",
-     "Thriller"
-    ],
-    "dirs": [
-     "Hideo Nakata"
-    ]
-   }
-  },
-  {
    "title": "Choc",
    "year": 1946,
    "runtime": 70,
@@ -18827,37 +18752,6 @@
     ],
     "dirs": [
      "Kieran Darcy-Smith"
-    ]
-   }
-  },
-  {
-   "title": "Le Messager",
-   "year": 2016,
-   "runtime": 86,
-   "imdb": "tt4083052",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/the-vessel-2025?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Julio Quintana",
-   "age": null,
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 22020992,
-    "rating": 5.7,
-    "url": "https://www.senscritique.com/film/the_vessel/22020992",
-    "scTitle": "Le Messager",
-    "votes": 51,
-    "genres": [
-     "Drame"
-    ],
-    "dirs": [
-     "Julio Quintana"
     ]
    }
   },
@@ -22707,41 +22601,6 @@
     ],
     "dirs": [
      "Terry Ingram"
-    ]
-   }
-  },
-  {
-   "title": "Bloodline",
-   "year": 2019,
-   "runtime": 97,
-   "imdb": "tt8883524",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/bloodline-2022?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Henry Jacobson",
-   "age": "-12",
-   "genres": [
-    "Animation",
-    "Policier",
-    "Horreur",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 39775478,
-    "rating": 5.3,
-    "url": "https://www.senscritique.com/film/bloodline/39775478",
-    "scTitle": "Bloodline",
-    "votes": 236,
-    "genres": [
-     "Épouvante-Horreur",
-     "Thriller"
-    ],
-    "dirs": [
-     "Henry Jacobson"
     ]
    }
   },
@@ -31729,39 +31588,6 @@
    }
   },
   {
-   "title": "Mara",
-   "year": 2018,
-   "runtime": 100,
-   "imdb": "tt1773753",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/mara-2009?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": null,
-   "age": "-12",
-   "genres": [
-    "Policier",
-    "Horreur",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 456550,
-    "rating": 4.4,
-    "url": "https://www.senscritique.com/film/mara/456550",
-    "scTitle": "Mara",
-    "votes": 298,
-    "genres": [
-     "Épouvante-Horreur"
-    ],
-    "dirs": [
-     "Clive Tonge"
-    ]
-   }
-  },
-  {
    "title": "Noël au palais royal",
    "year": 2020,
    "runtime": 85,
@@ -37405,43 +37231,6 @@
    }
   },
   {
-   "title": "L'Étranger",
-   "year": 2015,
-   "runtime": 94,
-   "imdb": "tt2198241",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/the-outsider-2024?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Brian A. Miller",
-   "age": "-10",
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 11092421,
-    "rating": 3.3,
-    "url": "https://www.senscritique.com/film/l_etranger/11092421",
-    "scTitle": "L'Étranger",
-    "votes": 60,
-    "genres": [
-     "Action",
-     "Policier",
-     "Drame",
-     "Thriller"
-    ],
-    "dirs": [
-     "Brian A. Miller"
-    ]
-   }
-  },
-  {
    "title": "Le Monde pétrifié",
    "year": 1959,
    "runtime": 70,
@@ -41880,31 +41669,6 @@
     "dirs": [
      "Marieke Niestadt"
     ]
-   }
-  },
-  {
-   "title": "1982: Greatest Geek Year Ever!",
-   "year": 2022,
-   "runtime": 165,
-   "imdb": "tt15035478",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/1982-greatest-geek-year-ever-2013?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Roger Lay, Jr.",
-   "age": null,
-   "genres": [
-    "Documentaire",
-    "Histoire"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null,
-    "checked": "2026-12-21"
    }
   },
   {
@@ -48749,7 +48513,7 @@
     "rating": null,
     "url": "https://www.senscritique.com/film/coup_de_foudre_pour_monsieur_noel/140518617",
     "scTitle": "Coup de foudre pour Monsieur Noël",
-    "votes": 2,
+    "votes": 3,
     "genres": [
      "Romance"
     ],
@@ -49636,30 +49400,6 @@
     "rating": null,
     "url": null,
     "checked": "2026-12-20"
-   }
-  },
-  {
-   "title": "Daemonium",
-   "year": 2026,
-   "runtime": 82,
-   "imdb": "tt40794408",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/daemonium-2023?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Jennifer Loomis",
-   "age": null,
-   "genres": [
-    "Horreur"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null,
-    "checked": "2026-12-21"
    }
   },
   {
@@ -50563,7 +50303,7 @@
     "rating": null,
     "url": "https://www.senscritique.com/film/des_revelations_pour_noel/38137701",
     "scTitle": "Des révélations pour Noël",
-    "votes": 19,
+    "votes": 20,
     "genres": [
      "Comédie dramatique",
      "Romance"
@@ -54155,40 +53895,6 @@
    }
   },
   {
-   "title": "Guardian Angel",
-   "year": 2014,
-   "runtime": 105,
-   "imdb": "tt2992538",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/guardian-angel-2025?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Vahik Pirhamzei",
-   "age": null,
-   "genres": [
-    "Action & Aventure",
-    "Policier",
-    "Drame"
-   ],
-   "sc": {
-    "id": 12549163,
-    "rating": null,
-    "url": "https://www.senscritique.com/film/guardian_angel/12549163",
-    "scTitle": "Guardian Angel",
-    "votes": 1,
-    "genres": [
-     "Drame",
-     "Action"
-    ],
-    "dirs": [
-     "Vahik Pirhamzei"
-    ]
-   }
-  },
-  {
    "title": "Guerre froide sous les tropiques",
    "year": 2015,
    "runtime": 87,
@@ -54908,35 +54614,6 @@
    }
   },
   {
-   "title": "Icebox",
-   "year": 2018,
-   "runtime": 86,
-   "imdb": "tt6341668",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/icebox-2024?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Daniel Sawka",
-   "age": null,
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 38288767,
-    "rating": null,
-    "url": "https://www.senscritique.com/film/icebox/38288767",
-    "scTitle": "Icebox",
-    "votes": 3,
-    "genres": [],
-    "dirs": [
-     "Daniel Sawka"
-    ]
-   }
-  },
-  {
    "title": "Il faut sauver le marché de Noël",
    "year": 2026,
    "runtime": 120,
@@ -55133,32 +54810,6 @@
     "dirs": [
      "Jennifer Alleyn"
     ]
-   }
-  },
-  {
-   "title": "InAlienable",
-   "year": 2008,
-   "runtime": 106,
-   "imdb": "tt1027874",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/i-am-an-alien-2025?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Robert Dyke",
-   "age": null,
-   "genres": [
-    "Documentaire",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null,
-    "checked": "2026-12-21"
    }
   },
   {
@@ -70178,45 +69829,6 @@
    }
   },
   {
-   "title": "Mosquito-Man",
-   "year": 2013,
-   "runtime": 77,
-   "imdb": "tt1678052",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/sucker-2022?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Michael Manasseri",
-   "age": null,
-   "genres": [
-    "Action & Aventure",
-    "Comédie",
-    "Horreur",
-    "Mystère & Thriller",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 475538,
-    "rating": null,
-    "url": "https://www.senscritique.com/film/sucker/475538",
-    "scTitle": "Sucker",
-    "votes": 2,
-    "genres": [
-     "Action",
-     "Science-fiction",
-     "Aventure",
-     "Fantastique",
-     "Épouvante-Horreur"
-    ],
-    "dirs": [
-     "Michael Manasseri"
-    ]
-   }
-  },
-  {
    "title": "Mrs. Chang's Perfect Teeth",
    "year": 2025,
    "runtime": 16,
@@ -70946,37 +70558,6 @@
     ],
     "dirs": [
      "Damon Packard"
-    ]
-   }
-  },
-  {
-   "title": "Night Terror",
-   "year": 2026,
-   "runtime": 84,
-   "imdb": "tt35966153",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/night-terror-2023?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Joshua Brucker, Hunter Nino",
-   "age": null,
-   "genres": [
-    "Horreur"
-   ],
-   "sc": {
-    "id": 136952190,
-    "rating": null,
-    "url": "https://www.senscritique.com/film/night_terror/136952190",
-    "scTitle": "Night Terror",
-    "votes": 0,
-    "genres": [
-     "Épouvante-Horreur"
-    ],
-    "dirs": [
-     "Joshua Brucker"
     ]
    }
   },
@@ -77209,37 +76790,6 @@
    }
   },
   {
-   "title": "Shhhh",
-   "year": 2014,
-   "runtime": 80,
-   "imdb": "tt3038808",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/shhhh-2017?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Jason Rutherford",
-   "age": null,
-   "genres": [
-    "Horreur"
-   ],
-   "sc": {
-    "id": 10310413,
-    "rating": null,
-    "url": "https://www.senscritique.com/film/shhhh/10310413",
-    "scTitle": "Shhhh",
-    "votes": 3,
-    "genres": [
-     "Épouvante-Horreur"
-    ],
-    "dirs": [
-     "Jason Rutherford"
-    ]
-   }
-  },
-  {
    "title": "Shipwrecked",
    "year": 2005,
    "runtime": 5,
@@ -79531,31 +79081,6 @@
    }
   },
   {
-   "title": "The Foundling",
-   "year": 1939,
-   "runtime": 68,
-   "imdb": "tt0184823",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/the-foundling-1994?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Tatyana Lukashevich",
-   "age": null,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null,
-    "checked": "2026-12-21"
-   }
-  },
-  {
    "title": "The Four Gates of Death",
    "year": 2026,
    "runtime": 78,
@@ -81087,32 +80612,6 @@
     "id": null,
     "rating": null,
     "url": null
-   }
-  },
-  {
-   "title": "Tooth : La Petite Fée de la dent de lait et le Mystère de Noël",
-   "year": 2004,
-   "runtime": 91,
-   "imdb": "tt0365852",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/tooth-2023?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Edouard Nammour",
-   "age": "TP",
-   "genres": [
-    "Comédie",
-    "Fantastique",
-    "Jeunesse"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null,
-    "checked": "2026-12-21"
    }
   },
   {
@@ -88361,31 +87860,6 @@
     "id": null,
     "rating": null,
     "url": null
-   }
-  },
-  {
-   "title": "that´s not me!",
-   "year": 2017,
-   "runtime": 85,
-   "imdb": "tt4738802",
-   "offers": [
-    {
-     "p": "bsm",
-     "url": "https://bloodstreamtv.com/show-details/thats-not-me-2025?ref=3e6431d943b4fe3d79663d12167bcf4a&af_id=89",
-     "until": null
-    }
-   ],
-   "director": "Gregory Erdstein",
-   "age": null,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "sc": {
-    "id": null,
-    "rating": null,
-    "url": null,
-    "checked": "2026-12-21"
    }
   },
   {
