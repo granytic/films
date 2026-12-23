@@ -1,6 +1,6 @@
 """Régénère les pages à partir des données déjà collectées (aucune requête réseau).
 
-- index.html et cinema.html : pages autonomes (données intégrées), à ouvrir en local.
+- index.html, enfants.html et cinema.html : pages autonomes (données intégrées), à ouvrir en local.
 - publication/ : les mêmes pages, qui chargent films.json / cinema.json posés à côté.
   C'est ce dossier qui est publié sur claude.ai.
 """
@@ -13,13 +13,16 @@ from collect import clean_genres
 HERE = Path(__file__).parent
 OUT = HERE / "publication"
 
-PAGES = [("template.html", "films.json", "index.html"), ("template_cinema.html", "cinema.json", "cinema.html")]
+PAGES = [("template.html", "films.json", "index.html"), ("template.html", "films.json", "enfants.html"),
+         ("template_cinema.html", "cinema.json", "cinema.html")]
 
 
 def main():
     OUT.mkdir(exist_ok=True)
     for tpl_name, data_name, page in PAGES:
         tpl = (HERE / tpl_name).read_text(encoding="utf-8")
+        if page == "enfants.html":
+            tpl = tpl.replace("const KIDS=false;", "const KIDS=true;")
         src = HERE / data_name
         if not src.exists():
             print(f"{data_name} absent : {page} non générée")

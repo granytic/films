@@ -66,6 +66,7 @@ li.f{display:grid;grid-template-columns:3.2em 5.6em minmax(0,1fr) auto;gap:4px 1
 .tag{font-size:13px;padding:2px 9px;border-radius:999px;background:var(--red2);color:var(--ink);white-space:nowrap}
 .age{font-size:13px;font-weight:600;padding:1px 7px;border-radius:5px;border:1.5px solid currentColor;white-space:nowrap}
 .bs{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;background:#ffd84d;color:#3a2a00;text-decoration:none;white-space:nowrap}
+.bs.fpe{background:#bfe3ff;color:#06304d}
 .bs:hover{filter:brightness(1.05)}
 .age.a0{color:var(--hi)}.age.a10,.age.a12{color:#c27a00}.age.a16,.age.a18{color:var(--red)}
 .go{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
@@ -95,8 +96,8 @@ footer p{margin:4px 0;max-width:80ch}
 <body>
 <header class="band">
  <div class="wrap">
-  <nav class="tabs" aria-label="Rubriques"><a href="index.html" aria-current="page">VOD gratuite</a><a href="cinema.html">Au cinéma à Paris</a></nav>
-  <h1>Les films gratuits du moment, classés par note</h1>
+  <nav class="tabs" aria-label="Rubriques"><a href="index.html" data-nav="vod">VOD gratuite</a><a href="enfants.html" data-nav="kids">Enfants</a><a href="cinema.html">Au cinéma à Paris</a></nav>
+  <h1 id="h1">Les films gratuits du moment, classés par note</h1>
   <p class="sub" id="sub">ARTE, TF1+, M6+ et france.tv, croisés avec les notes SensCritique.</p>
   <div class="chips" id="plats" role="group" aria-label="Plateformes"></div>
  </div>
@@ -129,30 +130,44 @@ footer p{margin:4px 0;max-width:80ch}
 <main class="band"><div class="wrap"><ol id="list"></ol><button class="more" id="more" hidden>Afficher plus</button></div></main>
 <footer class="band"><div class="wrap">
  <p id="gen"></p>
- <p>Âge conseillé : guide Benshi (films pour enfants uniquement). Sinon, classification officielle CSA (TP, -10, -12, -16, -18) indiquée par les plateformes, absente pour certains films. Genres : JustWatch ou france.tv, à défaut SensCritique.</p>
- <p>Catalogues : JustWatch (ARTE, TF1+, M6+, offres gratuites ou avec pub) et l'API france.tv (rayon cinéma). « Autres », désactivé par défaut : catalogues gratuits sans publicité connus de JustWatch (JustWatch TV, filmfriend avec une carte de bibliothèque, Bloodstream, Cultpix) et les films complets des chaînes YouTube CINE FEEL et CINEGOLD. Notes : moyenne des membres SensCritique ; la correspondance se fait par titre et année, quelques erreurs restent possibles.</p>
+ <p>Âge conseillé : guides Benshi et filmspourenfants.net (films pour enfants uniquement) ; dans « Enfants », le filtre par âge retient le plus prudent. Sinon, classification officielle CSA (TP, -10, -12, -16, -18) indiquée par les plateformes, absente pour certains films. Genres : JustWatch ou france.tv, à défaut SensCritique.</p>
+ <p>Catalogues : JustWatch (ARTE, TF1+, M6+, offres gratuites ou avec pub) et l'API france.tv (rayon cinéma). « Autres », désactivé par défaut : catalogues gratuits sans publicité connus de JustWatch (filmfriend avec une carte de bibliothèque, Bloodstream, Cultpix) et les films complets des chaînes YouTube CINE FEEL et CINEGOLD. « Enfants » y ajoute, éteints par défaut, les courts métrages de films-pour-enfants.com, avec l'âge conseillé par ce site. Notes : moyenne des membres SensCritique ; la correspondance se fait par titre et année, quelques erreurs restent possibles.</p>
 </div></footer>
 <script>
 {
-const COL={art:"#e8501a",tf1:"#1d4ed8",sxp:"#7e22ce",ftv:"#0f766e",jwt:"#4b5563",ffr:"#4b5563",bsm:"#4b5563",ctx:"#4b5563",ytf:"#b91c1c",ytg:"#b91c1c",other:"#4b5563"};
+const COL={art:"#e8501a",tf1:"#1d4ed8",sxp:"#7e22ce",ftv:"#0f766e",ffr:"#4b5563",bsm:"#4b5563",ctx:"#4b5563",ytf:"#b91c1c",ytg:"#b91c1c",fpc:"#b45309",other:"#4b5563"};
+// Même gabarit pour « VOD gratuite » et la rubrique « Enfants » (build.py passe KIDS à true)
+const KIDS=false;
 const D=/*__DATA__*/null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 let data,films=[],active=new Set(),shown=150,OTH=new Set();
-const PAGE=150;
-const st=(()=>{try{return JSON.parse(localStorage.getItem("fgn")||"{}")}catch(e){return{}}})();
-const save=()=>{try{localStorage.setItem("fgn",JSON.stringify({p:[...active],min:$("min").value,u:$("unrated").checked,g:$("genre").value,a:$("age").value,v:$("votes").value}))}catch(e){}};
+const PAGE=150,KEY=KIDS?"fgn-enfants":"fgn";
+const ages=f=>[f.benshi&&f.benshi.age,f.fpe&&f.fpe.age,f.siteAge].filter(a=>a!=null);
+document.querySelector(`[data-nav=${KIDS?"kids":"vod"}]`).setAttribute("aria-current","page");
+if(KIDS){
+ document.title="Films gratuits pour enfants";
+ $("h1").textContent="Les films gratuits pour les enfants";
+ $("unrated").checked=true;
+ document.querySelector("#age optgroup:last-of-type").remove();
+ document.querySelector("#age optgroup").label="Âge conseillé";
+}
+const st=(()=>{try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return{}}})();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({p:[...active],min:$("min").value,u:$("unrated").checked,g:$("genre").value,a:$("age").value,v:$("votes").value}))}catch(e){}};
 
 function start(d){
- data=d;films=d.films;
- const keys=Object.keys(d.platforms);
- OTH=new Set(d.others||[]);
+ data=d;
+ // courts métrages : seulement dans « Enfants » ; « Enfants » : les films notés par un des deux guides, plus ces courts (éteints par défaut)
+ const only=new Set(d.kidsOnly||[]);
+ films=KIDS?d.films.filter(f=>ages(f).length||f.offers.some(o=>only.has(o.p))):d.films.filter(f=>f.offers.some(o=>!only.has(o.p)));
+ const keys=Object.keys(d.platforms).filter(k=>KIDS?films.some(f=>f.offers.some(o=>o.p===k)):!only.has(k));
+ OTH=new Set((d.others||[]).filter(k=>keys.includes(k)));
  const main=keys.filter(k=>!OTH.has(k));
  // « Autres » (YouTube, catalogues sans pub…) : désactivé tant qu'on ne l'a pas choisi
- active=new Set((st.p&&st.p.length?st.p:main).filter(k=>keys.includes(k)));
+ active=new Set((st.p&&st.p.length?st.p:KIDS?keys.filter(k=>!only.has(k)):main).filter(k=>keys.includes(k)));
  if(st.min)$("min").value=st.min;
- $("unrated").checked=!!st.u;
+ if("u" in st)$("unrated").checked=!!st.u;
  const n={};for(const f of films)for(const o of f.offers)n[o.p]=(n[o.p]||0)+1;
  const gc={};for(const f of films)for(const x of f.genres||[])gc[x]=(gc[x]||0)+1;
  $("genre").insertAdjacentHTML("beforeend",Object.keys(gc).sort((a,b)=>a.localeCompare(b,"fr")).map(x=>`<option value="${esc(x)}">${esc(x)} (${gc[x]})</option>`).join(""));
@@ -162,7 +177,7 @@ function start(d){
  $("plats").innerHTML=main.map(k=>`<button class="chip plat" data-p="${esc(k)}" aria-pressed="${active.has(k)}"><span class="dot" style="background:${COL[k]||"#888"}"></span>${esc(d.platforms[k])} <b>${n[k]||0}</b></button>`).join("")
   +(OTH.size?`<button class="chip plat" data-p="other" title="${esc(othNames)}" aria-pressed="${[...OTH].some(k=>active.has(k))}"><span class="dot" style="background:${COL.other}"></span>Autres <b>${nOth}</b></button>`:"");
  const rated=films.filter(f=>f.sc&&f.sc.rating!=null).length;
- $("sub").textContent=`${films.length} films gratuits sur ARTE, TF1+, M6+, france.tv${OTH.size?" et d'autres catalogues":""}, dont ${rated} notés sur SensCritique.`;
+ $("sub").textContent=KIDS?`${films.filter(f=>f.benshi||f.fpe).length} films gratuits, toutes chaînes confondues, avec un âge conseillé par Benshi ou filmspourenfants.net, dont ${rated} notés sur SensCritique.${n.fpc?` En plus, ${n.fpc} courts métrages à activer ci-dessous.`:""}`:`${films.length} films gratuits sur ARTE, TF1+, M6+, france.tv${OTH.size?" et d'autres catalogues":""}, dont ${rated} notés sur SensCritique.`;
  const g=d.generated.split(/[- :]/);
  $("gen").textContent=`Données collectées le ${g[2]}/${g[1]}/${g[0]} à ${g[3]}h${g[4]}.`;
  render();
@@ -175,7 +190,7 @@ function filtered(){
   const r=f.sc&&f.sc.rating;
   if(r==null){if(!u)return false}else if(r<min||(f.sc.votes||0)<vmin)return false;
   if(g&&!(f.genres||[]).includes(g))return false;
-  if(af[0]==="b"){if(!f.benshi||f.benshi.age>+af.slice(1))return false}
+  if(af[0]==="b"){const a=KIDS?ages(f):f.benshi?[f.benshi.age]:[];if(!a.length||Math.max(...a)>+af.slice(1))return false}
   else if(af[0]==="c"){const a=f.age==="TP"?0:f.age?+f.age.slice(1):null;if(a==null||a>+af.slice(1))return false}
   if(q&&!norm(f.title+" "+(f.director||"")+" "+(f.sc&&f.sc.scTitle||"")).includes(q))return false;
   return true;
@@ -188,12 +203,14 @@ function row(f,i){
  const note=r==null?"–":r.toFixed(1).replace(".",",");
  const v=f.sc&&f.sc.votes;
  const vtxt=v==null?"SensCritique":`${v.toLocaleString("fr-FR")} vote${v>1?"s":""}`;
- const noteEl=f.sc&&f.sc.url?`<a class="note ${cls}" href="${esc(f.sc.url)}" target="_blank" rel="noopener" title="Fiche SensCritique">${note}<small>${esc(vtxt)}</small></a>`:`<span class="note">${note}<small>non trouvé</small></span>`;
+ const noteEl=f.sc&&f.sc.url?`<a class="note ${cls}" href="${esc(f.sc.url)}" target="_blank" rel="noopener" title="Fiche SensCritique">${note}<small>${esc(vtxt)}</small></a>`:`<span class="note">${note}<small>${f.siteAge!=null?"court métrage":"non trouvé"}</small></span>`;
  const dur=f.runtime?(f.runtime>=60?`${Math.floor(f.runtime/60)} h ${String(f.runtime%60).padStart(2,"0")}`:`${f.runtime} min`):"";
  const meta=[f.year,f.director?`de ${f.director}`:"",dur].filter(Boolean).map(esc).join(" · ");
  const age=f.age?`<span class="age a${f.age==="TP"?0:esc(f.age.slice(1))}" title="Classification CSA">${f.age==="TP"?"Tous publics":esc(f.age)+" ans"}</span>`:"";
  const bs=f.benshi?`<a class="bs" href="${esc(f.benshi.url)}" target="_blank" rel="noopener" title="Âge conseillé par Benshi">Benshi : dès ${esc(f.benshi.age)} ans</a>`:"";
- const tags=bs+(f.genres||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`).join("")+age;
+ const fp=f.fpe?`<a class="bs fpe" href="${esc(f.fpe.url)}" target="_blank" rel="noopener" title="Âge conseillé par filmspourenfants.net">filmspourenfants.net : dès ${esc(f.fpe.age)} ans</a>`:"";
+ const sa=f.siteAge!=null?`<span class="bs fpe" title="Âge conseillé par films-pour-enfants.com">films-pour-enfants.com : dès ${esc(f.siteAge)} ans</span>`:"";
+ const tags=bs+fp+sa+(f.genres||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`).join("")+age;
  const go=f.offers.filter(o=>active.has(o.p)).map(o=>`<a href="${esc(o.url)}" target="_blank" rel="noopener" style="background:${COL[o.p]||"#555"}">▶ ${esc(data.platforms[o.p])}</a>`).join("");
  return `<li class="f"><span class="rk">${i+1}</span>${noteEl}<div class="info"><p class="t">${esc(f.title)}</p><div class="meta">${meta}</div>${tags?`<div class="tags">${tags}</div>`:""}</div><div class="go">${go}</div></li>`;
 }
@@ -221,7 +238,7 @@ $("q").addEventListener("input",()=>{shown=PAGE;render()});
 $("min").addEventListener("input",()=>{shown=PAGE;save();render()});
 for(const id of ["unrated","genre","age","votes"])$(id).addEventListener("change",()=>{shown=PAGE;save();render()});
 $("fbtn").addEventListener("click",()=>{const o=$("filters").classList.toggle("open");$("fbtn").setAttribute("aria-expanded",o)});
-const activeFilters=()=>{let n=0;if(+$("min").value)n++;for(const k of ["genre","age"])if($(k).value)n++;if(+$("votes").value)n++;if($("unrated").checked)n++;$("fn").textContent=n||""};
+const activeFilters=()=>{let n=0;if(+$("min").value)n++;for(const k of ["genre","age"])if($(k).value)n++;if(+$("votes").value)n++;if($("unrated").checked!==KIDS)n++;$("fn").textContent=n||""};
 $("more").addEventListener("click",()=>{shown+=PAGE;render()});
 
 if(D)start(D);

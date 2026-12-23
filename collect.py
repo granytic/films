@@ -1,4 +1,4 @@
-"""Collecte les films gratuits (ARTE, TF1+, M6+, france.tv) et leur note SensCritique.
+"""Collecte les films gratuits (ARTE, TF1+, M6+, france.tv…) et leur note SensCritique.
 
 Usage : python collect.py
 Produit films.json et index.html (page autonome, triée par note décroissante).
@@ -30,14 +30,17 @@ PLATFORMS = {
     "sxp": "M6+",
     "ftv": "france.tv",
     # « Autres » (désactivées par défaut sur la page) : catalogues gratuits sans publicité
-    "jwt": "JustWatch TV",
     "ffr": "filmfriend",
     "bsm": "Bloodstream",
     "ctx": "Cultpix",
     "ytf": "YouTube · CINE FEEL",
     "ytg": "YouTube · CINEGOLD",
+    # courts métrages, uniquement dans la rubrique « Enfants »
+    "fpc": "films-pour-enfants.com",
 }
-OTHERS = ["jwt", "ffr", "bsm", "ctx", "ytf", "ytg"]
+OTHERS = ["ffr", "bsm", "ctx", "ytf", "ytg"]
+KIDS_ONLY = ["fpc"]
+KIDS_MAX_AGE = 12  # au-delà, un film n'entre pas dans la rubrique « Enfants »
 YOUTUBE = {"ytf": "CINE_FEEL_FILMS", "ytg": "CINEGOLD_1"}
 
 # ---------------------------------------------------------------- utilitaires
@@ -697,6 +700,127 @@ def benshi_candidate(f):
     """Benshi ne référence que des films pour enfants : inutile de chercher les -12/-16/-18."""
     return f.get("age") not in ("-12", "-16", "-18") and "Horreur" not in (f.get("genres") or [])
 
+# ---------------------------------------------------------------- rubrique « Enfants »
+# - films-pour-enfants.com : courts métrages gratuits et sans publicité (source de films)
+# - filmspourenfants.net : guide qui donne un âge conseillé (« à partir de 7 ans ») à environ 3 000 titres
+# Tout est gardé dans enfants_cache.json, qui sert de secours si un site ne répond pas.
+
+FPE_API = "https://www.filmspourenfants.net/wp-json/wp/v2/"
+FPC = "https://films-pour-enfants.com"
+
+
+def _fpe_pages(path, fields):
+    out, page, total = [], 1, 1
+    while page <= total:
+        r = S.get(FPE_API + path, params={"per_page": 100, "page": page, "_fields": fields}, timeout=60)
+        r.raise_for_status()
+        total = int(r.headers.get("X-WP-TotalPages") or 1)
+        out += r.json()
+        page += 1
+    return out
+
+
+def fpe_index(cache, days=7):
+    """Guide filmspourenfants.net : [titre, année, créateurs, âge conseillé, adresse], relu une fois par semaine."""
+    old = cache.get("guide") or {}
+    today = datetime.fromisoformat(paris_now()[:10]).date()
+    if old.get("films") and (today - datetime.fromisoformat(old["date"]).date()).days < days:
+        return old["films"]
+    try:
+        terms = {t: {x["id"]: htmlmod.unescape(x["name"]) for x in _fpe_pages(t, "id,name")}
+                 for t in ("annee", "createurs", "format", "gp_hubs")}
+        films = []
+        for p in _fpe_pages("pages", "link,title,annee,createurs,format,gp_hubs"):
+            v = {t: [terms[t][i] for i in p.get(t) or [] if i in terms[t]] for t in terms}
+            age = re.search(r"\d+", " ".join(v["gp_hubs"]))  # « À partir de 7 ans »
+            if not age or "Série" in v["format"]:
+                continue
+            year = next((int(y) for y in v["annee"] if re.fullmatch(r"\d{4}", y)), None)
+            films.append([htmlmod.unescape(p["title"]["rendered"]).strip(), year, ", ".join(v["createurs"]),
+                          int(age.group()), p["link"]])
+        if not films:
+            raise RuntimeError("guide vide")
+        cache["guide"] = {"date": paris_now()[:10], "films": films}
+    except Exception as e:  # noqa: BLE001
+        print(f"  filmspourenfants.net : lecture impossible ({e}), ancienne copie utilisée", file=sys.stderr)
+    films = (cache.get("guide") or {}).get("films") or []
+    print(f"  filmspourenfants.net : {len(films)} films avec un âge conseillé", flush=True)
+    return films
+
+
+def fpe_by_title(films):
+    idx = {}
+    for x in films:
+        for t in {norm(x[0]), norm(re.sub(r"\(.*?\)", " ", x[0]))}:
+            if t:
+                idx.setdefault(t, []).append(x)
+    return idx
+
+
+def fpe_match(idx, title, year=None, original=None, director=None):
+    """Même titre, et année à un an près sans réalisateur contradictoire ; sans année, il faut le même réalisateur."""
+    base = re.sub(r"\s*\(.*?\)\s*", " ", title).strip()
+    for t in dict.fromkeys(norm(x) for x in (title, base, original) if x):
+        for x in idx.get(t, []):
+            same = same_director(director, x[2])
+            if same is False:
+                continue
+            if year and x[1]:
+                ok = abs(year - x[1]) <= (3 if same else 1)
+            else:
+                ok = bool(same)
+            if ok:
+                return {"age": x[3], "url": x[4]}
+    return None
+
+
+def fetch_courts(cache):
+    """Courts métrages de films-pour-enfants.com. La liste donne titre, durée et âge ; année et
+    réalisateur viennent de la fiche de chaque film, lue une seule fois."""
+    known = cache.setdefault("courts", {})
+    try:
+        h = S.get(f"{FPC}/tous-les-films-pour-enfants", timeout=60).text
+        flux = "".join(json.loads(f'"{x}"') for x in re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)</script>', h, re.S))
+        items = {}
+        for m in re.finditer(r'\{"id":\d+,"slug":"', flux):
+            o = json.JSONDecoder().raw_decode(flux, m.start())[0]
+            if o.get("title") and "age_min" in o:
+                items[o["slug"]] = o
+        if not items:
+            raise RuntimeError("liste vide")
+    except Exception as e:  # noqa: BLE001
+        print(f"  {PLATFORMS['fpc']} : lecture impossible ({e})", file=sys.stderr)
+        return []
+    out, failed = [], 0
+    for slug, o in items.items():
+        url = f"{FPC}/fiches-pedagogiques/{slug}"
+        if slug not in known:
+            try:
+                r = S.get(url, timeout=30)
+                r.raise_for_status()
+                info = {}
+                for block in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', r.text, re.S):
+                    for g in json.loads(block).get("@graph", []):
+                        if g.get("@type") == "Movie":
+                            y = re.match(r"\d{4}", str(g.get("dateCreated") or ""))
+                            info = {"year": int(y.group()) if y else None, "director": ", ".join(dir_names_ld(g.get("director")))}
+                known[slug] = info
+                time.sleep(0.2)
+            except Exception:  # noqa: BLE001
+                failed += 1  # relu au prochain passage
+        info = known.get(slug) or {}
+        out.append({"title": o["title"].strip(), "original": None, "year": info.get("year"),
+                    "runtime": max(1, round((o.get("duration") or 0) / 60)) if o.get("duration") else None,
+                    "poster": None, "imdb": None, "platform": "fpc", "url": url, "director": info.get("director") or None,
+                    "genres": ["Court métrage"], "age": None, "siteAge": o.get("age_min")})
+    print(f"  {PLATFORMS['fpc']} : {len(out)} courts métrages"
+          + (f", {failed} fiches illisibles" if failed else ""), flush=True)
+    return out
+
+
+def dir_names_ld(d):
+    return [x["name"] for x in (d if isinstance(d, list) else [d]) if isinstance(x, dict) and x.get("name")]
+
 # ---------------------------------------------------------------- assemblage
 
 
@@ -706,7 +830,7 @@ def main():
     for pk in ("art", "tf1", "sxp"):
         raw += fetch_justwatch(pk)
     raw += fetch_francetv()
-    for pk in ("jwt", "ffr", "bsm", "ctx"):  # sans publicité uniquement
+    for pk in ("ffr", "bsm", "ctx"):  # sans publicité uniquement
         try:
             raw += fetch_justwatch(pk, types=("FREE",))
         except Exception as e:  # noqa: BLE001
@@ -716,6 +840,12 @@ def main():
     for pk in YOUTUBE:
         raw += fetch_youtube(pk, ycache)
     ypath.write_text(json.dumps(ycache, ensure_ascii=False), encoding="utf-8")
+
+    kpath = HERE / "enfants_cache.json"
+    kcache = json.loads(kpath.read_text(encoding="utf-8")) if kpath.exists() else {}
+    guide = fpe_by_title(fpe_index(kcache))
+    raw += fetch_courts(kcache)
+    kpath.write_text(json.dumps(kcache, ensure_ascii=False), encoding="utf-8")
 
     # fusion : un film peut être sur plusieurs plateformes
     merged = {}
@@ -737,7 +867,7 @@ def main():
         m["poster"] = m["poster"] or f["poster"]
         m["imdb"] = m["imdb"] or f["imdb"]
         m["original"] = m.get("original") or f.get("original")
-        for k in ("director", "age", "runtime"):
+        for k in ("director", "age", "runtime", "siteAge"):
             m[k] = m.get(k) or f.get(k)
         m["genres"] = m.get("genres") or f.get("genres") or []
         if f["platform"] not in [o["p"] for o in m["offers"]]:
@@ -749,7 +879,7 @@ def main():
     ot_path = HERE / "titres_originaux.json"
     otc = json.loads(ot_path.read_text(encoding="utf-8")) if ot_path.exists() else {}
     new_orig, use_jw = set(), True
-    missing = [f for f in films if not f.get("original")]
+    missing = [f for f in films if not f.get("original") and any(o["p"] not in KIDS_ONLY for o in f["offers"])]
     print(f"Titres originaux… {sum(1 for f in missing if norm(f['title']) + '|' + str(f['year']) not in otc)} à chercher", flush=True)
     for f in missing:
         k = f"{norm(f['title'])}|{f['year']}"
@@ -810,7 +940,9 @@ def main():
     n = retry_misses(cache, [f"{norm(f['title'])}|{f['year']}" for f in films])
     if n:
         print(f"  {n} films sans fiche SensCritique recherchés de nouveau", flush=True)
-    todo = [f for f in films if f"{norm(f['title'])}|{f['year']}" not in cache]
+    # les courts métrages de films-pour-enfants.com ne sont pas cherchés sur SensCritique (presque jamais notés)
+    todo = [f for f in films if f"{norm(f['title'])}|{f['year']}" not in cache
+            and any(o["p"] not in KIDS_ONLY for o in f["offers"])]
     print(f"Notes SensCritique… {len(films) - len(todo)} en cache, {len(todo)} à chercher"
           f" (~{round(len(todo) * SC_INTERVAL * 1.3 / 60)} min)", flush=True)
     for i, f in enumerate(todo, 1):
@@ -846,10 +978,16 @@ def main():
                 f["benshi"] = b
 
     for f in films:
+        g = fpe_match(guide, f["title"], f["year"], f.get("original"), f.get("director"))
+        if g and g["age"] <= KIDS_MAX_AGE:
+            f["fpe"] = g
         f.pop("original", None)
+        if f.get("siteAge") is None:
+            f.pop("siteAge", None)
+    print(f"Rubrique Enfants : {sum(1 for f in films if f.get('benshi') or f.get('fpe'))} films notés par un guide", flush=True)
 
     films.sort(key=lambda f: (f["sc"]["rating"] is None, -(f["sc"]["rating"] or 0), f["title"]))
-    data = {"generated": paris_now(), "platforms": PLATFORMS, "others": OTHERS, "films": films}
+    data = {"generated": paris_now(), "platforms": PLATFORMS, "others": OTHERS, "kidsOnly": KIDS_ONLY, "films": films}
     (HERE / "films.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
