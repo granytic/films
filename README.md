@@ -4,7 +4,7 @@ Trois pages classées par note SensCritique :
 
 - `index.html` : films gratuits sur ARTE, TF1+, M6+ et france.tv ;
 - `enfants.html` : les mêmes, limités aux films notés par Benshi ou filmspourenfants.net,
-  plus (éteints par défaut) les courts métrages de films-pour-enfants.com ;
+  plus les courts métrages de films-pour-enfants.com ;
 - `cinema.html` : films à l'affiche dans les salles parisiennes (aujourd'hui et demain).
 
 Chaque film affiche réalisateur, année, durée, genre, nombre de votants, classification
