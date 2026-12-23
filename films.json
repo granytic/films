@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 21:41",
+ "generated": "2026-12-23 22:17",
  "platforms": {
   "art": "ARTE",
   "tf1": "TF1+",
@@ -51,6 +51,10 @@
     "dirs": [
      "Sergio Leone"
     ]
+   },
+   "fpe": {
+    "age": 14,
+    "url": "https://www.filmspourenfants.net/le-bon-la-brute-et-le-truand/"
    }
   },
   {
@@ -1259,7 +1263,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/la_sociologue_et_l_ourson/18986899",
     "scTitle": "La Sociologue et l'Ourson",
-    "votes": 836,
+    "votes": 837,
     "genres": [],
     "dirs": [
      "Étienne Chaillou",
@@ -1386,6 +1390,10 @@
     "url": "https://guide.benshi.fr/films/les-douze-travaux-d-asterix/499",
     "title": "Les Douze Travaux d'Astérix",
     "year": 1976
+   },
+   "fpe": {
+    "age": 8,
+    "url": "https://www.filmspourenfants.net/les-douze-travaux-dasterix/"
    }
   },
   {
@@ -1629,6 +1637,10 @@
     "dirs": [
      "Gints Zilbalodis"
     ]
+   },
+   "fpe": {
+    "age": 9,
+    "url": "https://www.filmspourenfants.net/flow-le-chat-qui-navait-plus-peur-de-leau/"
    }
   },
   {
@@ -1670,6 +1682,10 @@
     "url": "https://guide.benshi.fr/films/flow-le-chat-qui-n-avait-plus-peur-de-l-eau/2313",
     "title": "Flow, le chat qui n'avait plus peur de l'eau",
     "year": 2024
+   },
+   "fpe": {
+    "age": 9,
+    "url": "https://www.filmspourenfants.net/flow-le-chat-qui-navait-plus-peur-de-leau/"
    }
   },
   {
@@ -1740,6 +1756,10 @@
     "url": "https://guide.benshi.fr/films/l-enfant-au-grelot/677",
     "title": "L'Enfant au grelot",
     "year": 1998
+   },
+   "fpe": {
+    "age": 4,
+    "url": "https://www.filmspourenfants.net/l-enfant-au-grelot/"
    }
   },
   {
@@ -1831,6 +1851,10 @@
     "dirs": [
      "Olesya Shchukina"
     ]
+   },
+   "fpe": {
+    "age": 4,
+    "url": "https://www.filmspourenfants.net/le-velo-de-l-elephant/"
    }
   },
   {
@@ -2225,6 +2249,10 @@
      "Anne-Sophie Gousset",
      "Clément Céard"
     ]
+   },
+   "fpe": {
+    "age": 3,
+    "url": "https://www.filmspourenfants.net/entre-deux-soeurs/"
    }
   },
   {
@@ -2325,6 +2353,10 @@
     "dirs": [
      "Masaaki Yuasa"
     ]
+   },
+   "fpe": {
+    "age": 13,
+    "url": "https://www.filmspourenfants.net/inu-oh/"
    }
   },
   {
@@ -3623,7 +3655,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/la_nuit_est_mon_royaume/395219",
     "scTitle": "La Nuit est mon royaume",
-    "votes": 402,
+    "votes": 403,
     "genres": [
      "Drame",
      "Romance"
@@ -5085,7 +5117,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/avengers_endgame_extended/140290766",
     "scTitle": "Avengers : Endgame Extended",
-    "votes": 112,
+    "votes": 115,
     "genres": [
      "Action"
     ],
@@ -5545,6 +5577,10 @@
     "dirs": [
      "Sam Raimi"
     ]
+   },
+   "fpe": {
+    "age": 13,
+    "url": "https://www.filmspourenfants.net/spider-man/"
    }
   },
   {
@@ -6751,7 +6787,7 @@
     "rating": 6.6,
     "url": "https://www.senscritique.com/film/la_femme_de_paille/390096",
     "scTitle": "La Femme de paille",
-    "votes": 113,
+    "votes": 114,
     "genres": [
      "Policier",
      "Drame",
@@ -10551,7 +10587,7 @@
     "rating": 6.2,
     "url": "https://www.senscritique.com/film/l_importance_d_etre_constant/451975",
     "scTitle": "L'Importance d'être constant",
-    "votes": 647,
+    "votes": 648,
     "genres": [
      "Comédie dramatique",
      "Romance"
@@ -11451,6 +11487,10 @@
     "dirs": [
      "Luc Vinciguerra"
     ]
+   },
+   "fpe": {
+    "age": 6,
+    "url": "https://www.filmspourenfants.net/lapprenti-pere-noel-film/"
    }
   },
   {
@@ -13499,6 +13539,10 @@
     "dirs": [
      "Luc Vinciguerra"
     ]
+   },
+   "fpe": {
+    "age": 6,
+    "url": "https://www.filmspourenfants.net/lapprenti-pere-noel-et-le-flocon-magique/"
    }
   },
   {
@@ -13569,7 +13613,7 @@
     "rating": 5.9,
     "url": "https://www.senscritique.com/film/la_belle_affaire/92893980",
     "scTitle": "La Belle Affaire",
-    "votes": 304,
+    "votes": 305,
     "genres": [
      "Comédie"
     ],
@@ -13674,6 +13718,10 @@
     "dirs": [
      "Claude Berri"
     ]
+   },
+   "fpe": {
+    "age": 7,
+    "url": "https://www.filmspourenfants.net/le-maitre-decole/"
    }
   },
   {
@@ -18860,7 +18908,7 @@
     "rating": 5.3,
     "url": "https://www.senscritique.com/film/les_aventures_de_flynn_carson_le_secret_de_la_coupe_maudite/444500",
     "scTitle": "Les Aventures de Flynn Carson : Le Secret de la coupe maudite",
-    "votes": 289,
+    "votes": 290,
     "genres": [
      "Aventure"
     ],
@@ -18896,7 +18944,7 @@
     "rating": 5.3,
     "url": "https://www.senscritique.com/film/les_aventures_de_flynn_carson_le_tresor_du_roi_salomon/484953",
     "scTitle": "Les Aventures de Flynn Carson : Le Trésor du roi Salomon",
-    "votes": 307,
+    "votes": 308,
     "genres": [
      "Aventure"
     ],
@@ -22337,7 +22385,7 @@
     "rating": 4.9,
     "url": "https://www.senscritique.com/film/pris_de_court/23110338",
     "scTitle": "Pris de court",
-    "votes": 789,
+    "votes": 790,
     "genres": [
      "Drame"
     ],
@@ -22444,6 +22492,10 @@
     "dirs": [
      "Iginio Straffi"
     ]
+   },
+   "fpe": {
+    "age": 8,
+    "url": "https://www.filmspourenfants.net/winx-club-laventure-magique-3d/"
    }
   },
   {
@@ -26072,6 +26124,10 @@
     "dirs": [
      "Zack Snyder"
     ]
+   },
+   "fpe": {
+    "age": 14,
+    "url": "https://www.filmspourenfants.net/justice-league/"
    }
   },
   {
@@ -28831,7 +28887,7 @@
     "rating": 3.8,
     "url": "https://www.senscritique.com/film/les_charlots_en_delire/8462340",
     "scTitle": "Les Charlots en délire",
-    "votes": 173,
+    "votes": 174,
     "genres": [
      "Comédie"
     ],
@@ -29417,6 +29473,10 @@
     "dirs": [
      "Andy Serkis"
     ]
+   },
+   "fpe": {
+    "age": 14,
+    "url": "https://www.filmspourenfants.net/venom-let-there-be-carnage/"
    }
   },
   {
@@ -46706,6 +46766,10 @@
      "Pierre-Luc Granjon",
      "Pascal Le Notre"
     ]
+   },
+   "fpe": {
+    "age": 6,
+    "url": "https://www.filmspourenfants.net/lhiver-de-leon/"
    }
   },
   {
@@ -47609,6 +47673,10 @@
     "rating": null,
     "url": null,
     "checked": "2026-12-21"
+   },
+   "fpe": {
+    "age": 6,
+    "url": "https://www.filmspourenfants.net/lautomne-de-pougne/"
    }
   },
   {
@@ -48156,6 +48224,10 @@
     "rating": null,
     "url": null,
     "checked": "2026-12-21"
+   },
+   "fpe": {
+    "age": 6,
+    "url": "https://www.filmspourenfants.net/lete-de-boniface/"
    }
   },
   {
@@ -54275,7 +54347,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-23"
    }
   },
   {
@@ -55446,7 +55518,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-23"
    }
   },
   {
@@ -56256,7 +56328,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-23"
    }
   },
   {
@@ -56282,7 +56354,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-23"
    }
   },
   {
@@ -62092,7 +62164,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-23"
    }
   },
   {
@@ -65622,7 +65694,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-23"
    }
   },
   {
@@ -69383,7 +69455,8 @@
     "votes": 0,
     "genres": [
      "Comédie romantique"
-    ]
+    ],
+    "dirs": []
    }
   },
   {
@@ -70656,7 +70729,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
    }
   },
   {
@@ -73245,7 +73318,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
    }
   },
   {
@@ -74729,7 +74802,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-23"
    }
   },
   {
