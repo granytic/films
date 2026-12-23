@@ -160,7 +160,10 @@ function start(d){
  data=d;
  // courts métrages : seulement dans « Enfants » ; « Enfants » : les films notés par un des deux guides, plus ces courts
  const only=new Set(d.kidsOnly||[]);
- films=KIDS?d.films.filter(f=>ages(f).length||f.offers.some(o=>only.has(o.p))):d.films.filter(f=>f.offers.some(o=>!only.has(o.p)));
+ // « Enfants » : sans les plateformes réservées aux adultes (horreur)
+ const notK=new Set(d.notKids||[]);
+ const src=KIDS?d.films.map(f=>({...f,offers:f.offers.filter(o=>!notK.has(o.p))})).filter(f=>f.offers.length):d.films;
+ films=KIDS?src.filter(f=>ages(f).length||f.offers.some(o=>only.has(o.p))):d.films.filter(f=>f.offers.some(o=>!only.has(o.p)));
  const keys=Object.keys(d.platforms).filter(k=>KIDS?films.some(f=>f.offers.some(o=>o.p===k)):!only.has(k));
  OTH=new Set((d.others||[]).filter(k=>keys.includes(k)));
  const main=keys.filter(k=>!OTH.has(k));
