@@ -31,16 +31,14 @@ PLATFORMS = {
     "ftv": "france.tv",
     # « Autres » (désactivées par défaut sur la page) : catalogues gratuits sans publicité
     "ffr": "filmfriend",
-    "bsm": "Bloodstream",
     "ctx": "Cultpix",
     "ytf": "YouTube · CINE FEEL",
     "ytg": "YouTube · CINEGOLD",
     # courts métrages, uniquement dans la rubrique « Enfants »
     "fpc": "films-pour-enfants.com",
 }
-OTHERS = ["ffr", "bsm", "ctx", "ytf", "ytg"]
+OTHERS = ["ffr", "ctx", "ytf", "ytg"]
 KIDS_ONLY = ["fpc"]
-NOT_KIDS = ["bsm"]  # Bloodstream : plateforme d'horreur, jamais dans « Enfants »
 KIDS_MAX_AGE = 12  # au-delà, un film n'entre pas dans la rubrique « Enfants »
 YOUTUBE = {"ytf": "CINE_FEEL_FILMS", "ytg": "CINEGOLD_1"}
 
@@ -220,19 +218,6 @@ def tmdb_original(title, year):
     return ""
 
 
-# Liens que JustWatch attribue au mauvais film (morceau d'adresse)
-WRONG_LINKS = ("bloodstreamtv.com/show-details/beauty-and-the-beast-1992",)  # court en Super 8, pas le Disney
-
-
-def wrong_link(url, year):
-    """Bloodstream met souvent l'année dans l'adresse (« tooth-2023 ») : à deux ans ou plus de celle
-    du film annoncé par JustWatch, le lien mène à un homonyme."""
-    if any(w in url for w in WRONG_LINKS):
-        return True
-    m = re.search(r"bloodstreamtv\.com/show-details/[^?]*-((?:19|20)\d\d)(?:\?|$)", url)
-    return bool(m and year and abs(int(m.group(1)) - year) >= 2)
-
-
 def fetch_justwatch(pk, types=("FREE", "ADS")):
     out, after = [], None
     while True:
@@ -242,8 +227,7 @@ def fetch_justwatch(pk, types=("FREE", "ADS")):
             n = e["node"]
             c = n["content"]
             offers = [o for o in n["offers"] if o["package"]["shortName"] == pk and o["monetizationType"] in types
-                      and o.get("standardWebURL")
-                      and not wrong_link(o["standardWebURL"], c.get("originalReleaseYear"))]
+                      and o.get("standardWebURL")]
             if not offers:
                 continue
             poster = c.get("posterUrl")
@@ -845,7 +829,7 @@ def main():
     for pk in ("art", "tf1", "sxp"):
         raw += fetch_justwatch(pk)
     raw += fetch_francetv()
-    for pk in ("ffr", "bsm", "ctx"):  # sans publicité uniquement
+    for pk in ("ffr", "ctx"):  # sans publicité uniquement
         try:
             raw += fetch_justwatch(pk, types=("FREE",))
         except Exception as e:  # noqa: BLE001
@@ -1002,7 +986,7 @@ def main():
     print(f"Rubrique Enfants : {sum(1 for f in films if f.get('benshi') or f.get('fpe'))} films notés par un guide", flush=True)
 
     films.sort(key=lambda f: (f["sc"]["rating"] is None, -(f["sc"]["rating"] or 0), f["title"]))
-    data = {"generated": paris_now(), "platforms": PLATFORMS, "others": OTHERS, "kidsOnly": KIDS_ONLY, "notKids": NOT_KIDS, "films": films}
+    data = {"generated": paris_now(), "platforms": PLATFORMS, "others": OTHERS, "kidsOnly": KIDS_ONLY, "films": films}
     (HERE / "films.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
