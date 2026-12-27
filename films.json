@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 12:11",
+ "generated": "2026-12-27 13:17",
  "platforms": {
   "art": "ARTE",
   "tf1": "TF1+",
@@ -160,6 +160,10 @@
     "url": "https://guide.benshi.fr/films/chantons-sous-la-pluie/302",
     "title": "Chantons sous la pluie",
     "year": 1952
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5120.html"
    }
   },
   {
@@ -417,6 +421,10 @@
    "fpe": {
     "age": 11,
     "url": "https://www.filmspourenfants.net/les-enfants-loups-ame-yuki/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=206736.html"
    }
   },
   {
@@ -1392,6 +1400,10 @@
    "fpe": {
     "age": 11,
     "url": "https://www.filmspourenfants.net/le-chat-potte-2-la-derniere-quete/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=228395.html"
    }
   },
   {
@@ -1472,6 +1484,10 @@
    "fpe": {
     "age": 8,
     "url": "https://www.filmspourenfants.net/les-douze-travaux-dasterix/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4365.html"
    }
   },
   {
@@ -1764,6 +1780,10 @@
    "fpe": {
     "age": 9,
     "url": "https://www.filmspourenfants.net/flow-le-chat-qui-navait-plus-peur-de-leau/"
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=302474.html"
    }
   },
   {
@@ -2150,6 +2170,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/asterix-et-cleopatre-1968/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=106.html"
    }
   },
   {
@@ -3038,6 +3062,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/kirikou-et-la-sorciere/"
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=18446.html"
    }
   },
   {
@@ -3143,7 +3171,7 @@
     "rating": 7.1,
     "url": "https://www.senscritique.com/film/le_cardinal/470346",
     "scTitle": "Le Cardinal",
-    "votes": 269,
+    "votes": 270,
     "genres": [
      "Drame",
      "Historique",
@@ -3832,6 +3860,10 @@
    "fpe": {
     "age": 12,
     "url": "https://www.filmspourenfants.net/les-triplettes-de-belleville/"
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=44206.html"
    }
   },
   {
@@ -4635,6 +4667,10 @@
    "fpe": {
     "age": 4,
     "url": "https://www.filmspourenfants.net/le-grand-noel-des-animaux/"
+   },
+   "ack": {
+    "age": 3,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=298018.html"
    }
   },
   {
@@ -5188,6 +5224,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/asterix-le-domaine-des-dieux/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=187191.html"
    }
   },
   {
@@ -5229,6 +5269,10 @@
    "fpe": {
     "age": 6,
     "url": "https://www.filmspourenfants.net/asterix-chez-les-bretons/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2373.html"
    }
   },
   {
@@ -5271,6 +5315,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/asterix-le-secret-de-la-potion-magique/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=244560.html"
    }
   },
   {
@@ -5479,6 +5527,10 @@
    "fpe": {
     "age": 6,
     "url": "https://www.filmspourenfants.net/la-fleche-bleue/"
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=91394.html"
    }
   },
   {
@@ -5613,6 +5665,10 @@
     "dirs": [
      "Makoto Shinkai"
     ]
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=270440.html"
    }
   },
   {
@@ -5687,6 +5743,10 @@
    "fpe": {
     "age": 8,
     "url": "https://www.filmspourenfants.net/mune-le-gardien-de-la-lune/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=227216.html"
    }
   },
   {
@@ -5718,6 +5778,10 @@
     "dirs": [
      "Édouard Molinaro"
     ]
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=11708.html"
    }
   },
   {
@@ -6324,6 +6388,10 @@
    "fpe": {
     "age": 8,
     "url": "https://www.filmspourenfants.net/minuscule-la-vallee-des-fourmis-perdues/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=197310.html"
    }
   },
   {
@@ -7615,6 +7683,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/asterix-et-la-surprise-de-cesar/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1079.html"
    }
   },
   {
@@ -8468,6 +8540,10 @@
    "fpe": {
     "age": 8,
     "url": "https://www.filmspourenfants.net/asterix-et-le-coup-du-menhir/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5014.html"
    }
   },
   {
@@ -9228,7 +9304,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/anna_karenine/419376",
     "scTitle": "Anna Karénine",
-    "votes": 7187,
+    "votes": 7189,
     "genres": [
      "Drame",
      "Romance"
@@ -9813,6 +9889,10 @@
      "Masashi Andō",
      "Masayuki Miyaji"
     ]
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=292928.html"
    }
   },
   {
@@ -10349,6 +10429,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/asterix-le-gaulois/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2246.html"
    }
   },
   {
@@ -10976,6 +11060,10 @@
    "fpe": {
     "age": 9,
     "url": "https://www.filmspourenfants.net/les-croods-2-une-nouvelle-ere/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=220796.html"
    }
   },
   {
@@ -11677,6 +11765,10 @@
    "fpe": {
     "age": 5,
     "url": "https://www.filmspourenfants.net/kirikou-et-les-betes-sauvages/"
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=57948.html"
    }
   },
   {
@@ -11725,6 +11817,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/kirikou-et-les-hommes-et-les-femmes/"
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=190848.html"
    }
   },
   {
@@ -12132,6 +12228,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/santa-et-cie/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=253125.html"
    }
   },
   {
@@ -12209,6 +12309,10 @@
      "Stephen Chow",
      "Lee Lik-Chi"
     ]
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=43986.html"
    }
   },
   {
@@ -12444,6 +12548,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/sissi/"
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=47879.html"
    }
   },
   {
@@ -13743,6 +13851,10 @@
    "fpe": {
     "age": 6,
     "url": "https://www.filmspourenfants.net/lapprenti-pere-noel-et-le-flocon-magique/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=211156.html"
    }
   },
   {
@@ -13922,6 +14034,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/le-maitre-decole/"
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5517.html"
    }
   },
   {
@@ -14445,6 +14561,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/asterix-et-les-indiens/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=12011.html"
    }
   },
   {
@@ -14896,7 +15016,7 @@
     "rating": 5.8,
     "url": "https://www.senscritique.com/film/les_malheurs_d_alfred/888820",
     "scTitle": "Les Malheurs d'Alfred",
-    "votes": 839,
+    "votes": 840,
     "genres": [
      "Comédie"
     ],
@@ -15208,6 +15328,10 @@
     "dirs": [
      "Ernst Marischka"
     ]
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=47883.html"
    }
   },
   {
@@ -15642,6 +15766,10 @@
    "fpe": {
     "age": 8,
     "url": "https://www.filmspourenfants.net/la-reine-soleil/"
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=59400.html"
    }
   },
   {
@@ -17616,6 +17744,10 @@
    "fpe": {
     "age": 7,
     "url": "https://www.filmspourenfants.net/moi-moche-et-mechant-3/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=226447.html"
    }
   },
   {
@@ -18163,6 +18295,10 @@
    "fpe": {
     "age": 9,
     "url": "https://www.filmspourenfants.net/asterix-et-les-vikings/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=54220.html"
    }
   },
   {
@@ -18772,6 +18908,10 @@
      "Jørgen Lerdam",
      "Kari Juusonen"
     ]
+   },
+   "ack": {
+    "age": 3,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=296042.html"
    }
   },
   {
@@ -19182,6 +19322,10 @@
    "fpe": {
     "age": 8,
     "url": "https://www.filmspourenfants.net/le-grinch/"
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=26818.html"
    }
   },
   {
@@ -19554,6 +19698,39 @@
     ],
     "dirs": [
      "Claudia Myers"
+    ]
+   }
+  },
+  {
+   "title": "À la recherche de mon père Noël",
+   "year": 2021,
+   "runtime": 85,
+   "imdb": "tt14723400",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/a-la-recherche-de-mon-pere-noel",
+     "until": null
+    }
+   ],
+   "director": "Sharon Lewis",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Jeunesse",
+    "Romance"
+   ],
+   "sc": {
+    "id": 45481628,
+    "rating": 5.3,
+    "url": "https://www.senscritique.com/film/a_la_recherche_de_mon_pere_noel/45481628",
+    "scTitle": "À la recherche de mon père Noël",
+    "votes": 20,
+    "genres": [
+     "Romance"
+    ],
+    "dirs": [
+     "Sharon Lewis"
     ]
    }
   },
@@ -21375,6 +21552,10 @@
    "fpe": {
     "age": 9,
     "url": "https://www.filmspourenfants.net/casse-noisette-et-les-quatre-royaumes/"
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=245656.html"
    }
   },
   {
@@ -21932,38 +22113,6 @@
    }
   },
   {
-   "title": "Une pierre dans la bouche",
-   "year": 1983,
-   "runtime": 104,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/films-drame/9134713-une-pierre-dans-la-bouche.html",
-     "until": null
-    }
-   ],
-   "director": "Jean-Louis Leconte",
-   "age": "TP",
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 372608,
-    "rating": 5,
-    "url": "https://www.senscritique.com/film/une_pierre_dans_la_bouche/372608",
-    "scTitle": "Une pierre dans la bouche",
-    "votes": 57,
-    "genres": [
-     "Comédie",
-     "Drame"
-    ],
-    "dirs": [
-     "Jean-Louis Leconte"
-    ]
-   }
-  },
-  {
    "title": "Une romance de Noël en sucre d'orge",
    "year": 2019,
    "runtime": 84,
@@ -22489,6 +22638,10 @@
      "Didier Bourdon",
      "Bernard Campan"
     ]
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=35120.html"
    }
   },
   {
@@ -22907,6 +23060,10 @@
    "fpe": {
     "age": 8,
     "url": "https://www.filmspourenfants.net/winx-club-laventure-magique-3d/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=187214.html"
    }
   },
   {
@@ -23071,6 +23228,10 @@
     "dirs": [
      "Éric Civanyan"
     ]
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=114695.html"
    }
   },
   {
@@ -23860,6 +24021,10 @@
      "Jose Zelada",
      "Richard Claus"
     ]
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=270638.html"
    }
   },
   {
@@ -24552,6 +24717,10 @@
     "dirs": [
      "Christophe Malavoy"
     ]
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=59628.html"
    }
   },
   {
@@ -25467,6 +25636,10 @@
     "dirs": [
      "Jacques Monnet"
     ]
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=9246.html"
    }
   },
   {
@@ -26488,6 +26661,10 @@
     "dirs": [
      "Julio Soto Gurpide"
     ]
+   },
+   "ack": {
+    "age": 8,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=292772.html"
    }
   },
   {
@@ -30621,6 +30798,10 @@
     "dirs": [
      "Rachid Dhibou"
     ]
+   },
+   "ack": {
+    "age": 10,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=182247.html"
    }
   },
   {
@@ -32009,6 +32190,10 @@
    "fpe": {
     "age": 9,
     "url": "https://www.filmspourenfants.net/ducobu-3/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=270878.html"
    }
   },
   {
@@ -32154,6 +32339,10 @@
    "fpe": {
     "age": 9,
     "url": "https://www.filmspourenfants.net/les-vacances-de-ducobu/"
+   },
+   "ack": {
+    "age": 6,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=195874.html"
    }
   },
   {
@@ -34973,7 +35162,7 @@
     "rating": null,
     "url": "https://www.senscritique.com/film/douze_defis_pour_noel/70835165",
     "scTitle": "Douze défis pour Noël",
-    "votes": 8,
+    "votes": 9,
     "genres": [
      "Comédie romantique"
     ],
@@ -39266,7 +39455,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/chasse-a-lamour",
+     "url": "https://www.tf1.fr/tf1/chasse-a-lamour-016",
      "until": null
     }
    ],
@@ -41463,7 +41652,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/celebre-sur-les-reseaux",
+     "url": "https://www.tf1.fr/tf1/celebre-sur-les-reseaux-229",
      "until": null
     }
    ],
@@ -44592,7 +44781,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/gerta-et-le-monde-dechire-1-2",
+     "url": "https://www.tf1.fr/tf1/gerta-et-le-monde-dechire-2-2",
      "until": null
     }
    ],
@@ -50911,7 +51100,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/la-robe-de-fiancailles",
+     "url": "https://www.tf1.fr/tf1/la-robe-de-fiancailles-547",
      "until": null
     }
    ],
@@ -59802,6 +59991,10 @@
    "fpe": {
     "age": 5,
     "url": "https://www.filmspourenfants.net/neige/"
+   },
+   "ack": {
+    "age": 3,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=238631.html"
    }
   },
   {
@@ -61455,6 +61648,10 @@
      "Larivière",
      "Marc Robinet"
     ]
+   },
+   "ack": {
+    "age": 3,
+    "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=303454.html"
    }
   },
   {
@@ -64409,7 +64606,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -64905,7 +65102,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -65015,7 +65212,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -65244,7 +65441,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -65269,7 +65466,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -65432,7 +65629,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -65457,7 +65654,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -65541,7 +65738,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -65924,7 +66121,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -66029,7 +66226,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -66261,7 +66458,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -66678,7 +66875,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -68229,7 +68426,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -68932,7 +69129,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -70083,7 +70280,7 @@
     "rating": null,
     "url": "https://www.senscritique.com/film/un_noel_a_couper_le_souffle/130820734",
     "scTitle": "Un Noël à couper le souffle",
-    "votes": 14,
+    "votes": 15,
     "genres": [
      "Romance"
     ]
@@ -71262,7 +71459,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -73418,7 +73615,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
@@ -74066,10 +74263,19 @@
     "Romance"
    ],
    "sc": {
-    "id": null,
+    "id": 40482409,
     "rating": null,
-    "url": null,
-    "checked": "2026-12-20"
+    "url": "https://www.senscritique.com/film/valentine/40482409",
+    "scTitle": "Valentine",
+    "votes": 13,
+    "genres": [
+     "Comédie",
+     "Drame",
+     "Romance"
+    ],
+    "dirs": [
+     "Eric Summer"
+    ]
    }
   },
   {
@@ -74414,7 +74620,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   },
   {
