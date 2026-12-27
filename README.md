@@ -1,11 +1,13 @@
 # Films notés : VOD gratuite et séances à Paris
 
-Trois pages classées par note SensCritique :
+Deux pages classées par note SensCritique :
 
 - `index.html` : films gratuits sur ARTE, TF1+, M6+ et france.tv ;
-- `enfants.html` : les mêmes, limités aux films notés par Benshi ou filmspourenfants.net,
-  plus les courts métrages de films-pour-enfants.com ;
-- `cinema.html` : films à l'affiche dans les salles parisiennes (aujourd'hui et demain).
+- `cinema.html` : films à l'affiche dans les salles parisiennes (AlloCiné pour le jour même,
+  offi.fr pour les jours suivants, jusqu'au mardi).
+
+Sur les deux pages, la case « Enfants » ne garde que les films avec un âge conseillé par Benshi
+ou filmspourenfants.net ; côté VOD, il ajoute les courts métrages de films-pour-enfants.com.
 
 Chaque film affiche réalisateur, année, durée, genre, nombre de votants, classification
 et âge conseillé par Benshi quand il existe.
@@ -24,5 +26,5 @@ python collect_cinema.py   # séances
 python build.py            # pages (index.html, cinema.html et dossier publication/)
 ```
 
-Les caches (`sc_cache.json`, `benshi_cache.json`, `allocine_cache.json`) évitent de
+Les caches (`sc_cache.json`, `benshi_cache.json`, `allocine_cache.json`, `offi_cache.json`) évitent de
 refaire les recherches déjà faites.

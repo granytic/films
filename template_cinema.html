@@ -19,6 +19,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
+[hidden]{display:none!important}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
 .band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
@@ -68,6 +69,7 @@ li.f{display:grid;grid-template-columns:3.2em 5.6em minmax(0,1fr);gap:4px 18px;a
 .age{font-size:13px;font-weight:600;padding:1px 7px;border-radius:5px;border:1.5px solid currentColor;white-space:nowrap}
 .age.a0{color:var(--hi)}.age.a10,.age.a12{color:#c27a00}.age.a16,.age.a18{color:var(--red)}
 .bs{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--tk);color:#3a2a00;text-decoration:none;white-space:nowrap}
+.bs.fpe{background:#bfe3ff;color:#06304d}
 .cins{margin-top:10px;display:grid;gap:6px}
 .cin{display:grid;grid-template-columns:minmax(10em,17em) minmax(0,1fr);gap:4px 12px;align-items:baseline}
 .cn{font-size:14px;font-weight:600}
@@ -103,7 +105,7 @@ footer p{margin:4px 0;max-width:80ch}
 <body>
 <header class="band">
  <div class="wrap">
-  <nav class="tabs" aria-label="Rubriques"><a href="index.html">VOD gratuite</a><a href="enfants.html">Enfants</a><a href="cinema.html" aria-current="page">Au cinéma à Paris</a></nav>
+  <nav class="tabs" aria-label="Rubriques"><a href="index.html">VOD gratuite</a><a href="cinema.html" aria-current="page">Au cinéma à Paris</a></nav>
   <h1>Au cinéma à Paris, classés par note</h1>
   <p class="sub" id="sub">Les films à l'affiche dans les salles parisiennes, croisés avec les notes SensCritique.</p>
   <div class="chips" id="days" role="group" aria-label="Jour"></div>
@@ -125,10 +127,11 @@ footer p{margin:4px 0;max-width:80ch}
    <option value="">Toute la journée</option><option value="12">Après 12 h</option><option value="14">Après 14 h</option><option value="17">Après 17 h</option><option value="19">Après 19 h</option><option value="21">Après 21 h</option>
   </select>
   <select class="ctl" id="genre" aria-label="Genre"><option value="">Tous les genres</option></select>
+  <label class="chk" title="Seulement les films avec un âge conseillé par un guide"><input id="kid" type="checkbox"> Enfants</label>
   <select class="ctl" id="age" aria-label="Âge">
    <option value="">Tous les âges</option>
-   <optgroup label="Âge conseillé Benshi">
-    <option value="b3">Enfant de 3 ans</option><option value="b4">Enfant de 4 ans</option><option value="b5">Enfant de 5 ans</option><option value="b6">Enfant de 6 ans</option><option value="b7">Enfant de 7 ans</option><option value="b8">Enfant de 8 ans</option><option value="b10">Enfant de 10 ans</option><option value="b12">Enfant de 12 ans et +</option>
+   <optgroup label="Âge conseillé">
+    <option value="b3">Enfant de 3 ans</option><option value="b4">Enfant de 4 ans</option><option value="b5">Enfant de 5 ans</option><option value="b6">Enfant de 6 ans</option><option value="b7">Enfant de 7 ans</option><option value="b8">Enfant de 8 ans</option><option value="b10">Enfant de 10 ans</option><option value="b12">Enfant de 12 ans</option><option value="b14">Enfant de 14 ans</option><option value="b16">Enfant de 16 ans</option>
    </optgroup>
    <optgroup label="Classification">
     <option value="c0">Tous publics</option><option value="c10">Jusqu'à -10</option><option value="c12">Jusqu'à -12</option><option value="c16">Jusqu'à -16</option>
@@ -137,7 +140,7 @@ footer p{margin:4px 0;max-width:80ch}
   <select class="ctl" id="votes" aria-label="Nombre de votants minimum">
    <option value="0">Votants : tous</option><option value="100">100 votants et +</option><option value="1000">1 000 votants et +</option><option value="10000">10 000 votants et +</option>
   </select>
-  <label class="chk"><input id="unrated" type="checkbox"> Films sans note</label>
+  <label class="chk" id="unratedl"><input id="unrated" type="checkbox"> Films sans note</label>
   <label class="chk"><input id="past" type="checkbox" checked> Masquer les séances passées</label>
   </div>
  </div>
@@ -145,8 +148,8 @@ footer p{margin:4px 0;max-width:80ch}
 <main class="band"><div class="wrap"><ol id="list"></ol><button class="more" id="more" hidden>Afficher plus</button></div></main>
 <footer class="band"><div class="wrap">
  <p id="gen"></p>
- <p>Séances : pages publiques des salles parisiennes sur AlloCiné, relevées chaque jour ; elles couvrent le jour même et parfois le lendemain. Les horaires renvoient vers la réservation de la salle quand elle existe.</p>
- <p>Notes : moyenne des membres SensCritique, rapprochée par titre et année de production. Âge conseillé : guide Benshi (films pour enfants uniquement), sinon classification affichée par AlloCiné.</p>
+ <p>Séances du jour : pages publiques des salles parisiennes sur AlloCiné, avec un lien vers la réservation quand il existe. Jours suivants : programme de L'Officiel des spectacles (offi.fr), sans lien de réservation. Le programme va jusqu'au mardi ; celui de la semaine suivante paraît en général le mardi ou le mercredi.</p>
+ <p>Notes : moyenne des membres SensCritique, rapprochée par titre et année de production. Âge conseillé : guides Benshi et filmspourenfants.net ; le filtre « Enfants » ne garde que les films qui en ont un. Sinon, classification affichée par AlloCiné.</p>
 </div></footer>
 <script>
 {
@@ -159,12 +162,16 @@ const now=new Date();
 const today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
 const nowHM=`${pad(now.getHours())}:${pad(now.getMinutes())}`;
 const JOURS=["dim.","lun.","mar.","mer.","jeu.","ven.","sam."];
-let data,films=[],TH={},day="",shown=60;
+let data,films=[],kids=false,TH={},day="",shown=60;
 const PAGE=60,SHOWN_CINS=4;
 const st=(()=>{try{return JSON.parse(localStorage.getItem("fgc")||"{}")}catch(e){return{}}})();
+const ages=f=>[f.benshi&&f.benshi.age,f.fpe&&f.fpe.age].filter(a=>a!=null);
 const ids=["arr","ver","from","genre","age","votes"];
-const save=()=>{try{const o={min:$("min").value,u:$("unrated").checked,p:$("past").checked};for(const k of ids)o[k]=$(k).value;localStorage.setItem("fgc",JSON.stringify(o))}catch(e){}};
+const save=()=>{try{const o={min:$("min").value,u:$("unrated").checked,p:$("past").checked,k:kids};for(const k of ids)o[k]=$(k).value;localStorage.setItem("fgc",JSON.stringify(o))}catch(e){}};
 const dayLabel=d=>{const [y,m,j]=d.split("-").map(Number);const dt=new Date(y,m-1,j);const rel=d===today?"Aujourd'hui":(dt-new Date(now.getFullYear(),now.getMonth(),now.getDate()))===864e5?"Demain":"";return `${rel?rel+" · ":""}${JOURS[dt.getDay()]} ${j}`};
+
+// Filtre « Enfants » : les films avec un âge conseillé (Benshi, filmspourenfants.net), même sans note
+function setKids(on){kids=on;$("kid").checked=on;$("unratedl").hidden=on}
 
 function start(d){
  data=d;films=d.films;TH=d.theaters;
@@ -178,6 +185,8 @@ function start(d){
  $("genre").insertAdjacentHTML("beforeend",Object.keys(gc).sort((a,b)=>a.localeCompare(b,"fr")).map(x=>`<option value="${esc(x)}">${esc(x)} (${gc[x]})</option>`).join(""));
  for(const k of ids)if(st[k]&&[...$(k).options].some(o=>o.value===st[k]))$(k).value=st[k];
  if(st.min)$("min").value=st.min;$("unrated").checked=!!st.u;if(st.p===false)$("past").checked=false;
+ setKids(location.hash==="#enfants"||!!st.k);
+ if(location.hash==="#enfants")history.replaceState(null,"",location.pathname);
  const rated=films.filter(f=>f.sc&&f.sc.rating!=null).length;
  $("sub").textContent=`${films.length} films dans ${Object.keys(TH).length} salles parisiennes, dont ${rated} notés sur SensCritique.`;
  const g=d.generated.split(/[- :]/);
@@ -202,9 +211,10 @@ function filtered(){
  const out=[];
  for(const f of films){
   const r=f.sc&&f.sc.rating;
-  if(r==null){if(!u)continue}else if(r<min||(f.sc.votes||0)<vmin)continue;
+  if(kids&&!ages(f).length)continue;
+  if(r==null){if(!u&&!kids)continue}else if(r<min||(f.sc.votes||0)<vmin)continue;
   if(g&&!(f.genres||[]).includes(g))continue;
-  if(af[0]==="b"){if(!f.benshi||f.benshi.age>+af.slice(1))continue}
+  if(af[0]==="b"){const a=ages(f);if(!a.length||Math.max(...a)>+af.slice(1))continue}
   else if(af[0]==="c"){const a=f.age==="TP"?0:f.age?+f.age.slice(1):null;if(a==null||a>+af.slice(1))continue}
   let cins=cinemasOf(f);
   if(q){
@@ -229,7 +239,8 @@ function row({f,cins},i){
  const meta=[f.year,f.director?`de ${f.director}`:"",dur].filter(Boolean).map(esc).join(" · ");
  const age=f.age?`<span class="age a${f.age==="TP"?0:esc(f.age.slice(1))}" title="Classification">${f.age==="TP"?"Tous publics":esc(f.age)+" ans"}</span>`:"";
  const bs=f.benshi?`<a class="bs" href="${esc(f.benshi.url)}" target="_blank" rel="noopener" title="Âge conseillé par Benshi">Benshi : dès ${esc(f.benshi.age)} ans</a>`:"";
- const tags=bs+(f.genres||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`).join("")+age;
+ const fp=f.fpe?`<a class="bs fpe" href="${esc(f.fpe.url)}" target="_blank" rel="noopener" title="Âge conseillé par filmspourenfants.net">filmspourenfants.net : dès ${esc(f.fpe.age)} ans</a>`:"";
+ const tags=bs+fp+(f.genres||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`).join("")+age;
  const first=cins.slice(0,SHOWN_CINS).map(cinRow).join("");
  const rest=cins.length>SHOWN_CINS?`<details class="more-cin"><summary>+ ${cins.length-SHOWN_CINS} autre${cins.length-SHOWN_CINS>1?"s":""} salle${cins.length-SHOWN_CINS>1?"s":""}</summary><div class="cins">${cins.slice(SHOWN_CINS).map(cinRow).join("")}</div></details>`:"";
  return `<li class="f"><span class="rk">${i+1}</span>${noteEl}<div class="info"><p class="t"><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.title)}</a></p><div class="meta">${meta}</div>${tags?`<div class="tags">${tags}</div>`:""}<div class="cins">${first}</div>${rest}</div></li>`;
@@ -252,11 +263,12 @@ $("days").addEventListener("click",e=>{
  for(const x of document.querySelectorAll(".day"))x.setAttribute("aria-pressed",x.dataset.d===day);
  shown=PAGE;render();
 });
+$("kid").addEventListener("change",()=>{setKids($("kid").checked);shown=PAGE;save();render()});
 $("q").addEventListener("input",()=>{shown=PAGE;render()});
 $("min").addEventListener("input",()=>{shown=PAGE;save();render()});
 for(const id of [...ids,"unrated","past"])$(id).addEventListener("change",()=>{shown=PAGE;save();render()});
 $("fbtn").addEventListener("click",()=>{const o=$("filters").classList.toggle("open");$("fbtn").setAttribute("aria-expanded",o)});
-const activeFilters=()=>{let n=0;if(+$("min").value)n++;for(const k of ["arr","ver","from","genre","age"])if($(k).value)n++;if(+$("votes").value)n++;if($("unrated").checked)n++;if(!$("past").checked)n++;$("fn").textContent=n||""};
+const activeFilters=()=>{let n=0;if(+$("min").value)n++;for(const k of ["arr","ver","from","genre","age"])if($(k).value)n++;if(+$("votes").value)n++;if(kids)n++;if($("unrated").checked&&!kids)n++;if(!$("past").checked)n++;$("fn").textContent=n||""};
 $("more").addEventListener("click",()=>{shown+=PAGE;render()});
 
 if(D)start(D);

@@ -1,6 +1,6 @@
-"""Séances de cinéma à Paris (source : pages publiques AlloCiné), notées par SensCritique.
+"""Séances de cinéma à Paris, notées par SensCritique : AlloCiné pour le jour même, offi.fr pour la suite.
 
-Usage : python collect_cinema.py            (séances du jour, à relancer chaque jour)
+Usage : python collect_cinema.py            (à relancer chaque jour)
         python collect_cinema.py --sans-benshi
 Produit cinema.json et cinema.html (page autonome, triée par note décroissante).
 Réutilise les caches de collect.py : sc_cache.json (SensCritique) et benshi_cache.json (Benshi),
@@ -19,6 +19,7 @@ import time
 from pathlib import Path
 
 import collect
+import offi
 from collect import norm, clean_genres
 
 HERE = Path(__file__).parent
@@ -199,6 +200,14 @@ def main():
         f["url"] = f"{BASE}/film/fichefilm_gen_cfilm={f['acId']}.html"
     save("allocine_cache.json", ac)
 
+    print("Jours suivants…", flush=True)
+    oc = load("offi_cache.json")
+    try:
+        offi.programme(theaters, films, oc)
+    except Exception as e:  # noqa: BLE001
+        print("  offi.fr indisponible, séances du jour seulement :", e, file=sys.stderr)
+    save("offi_cache.json", oc)
+
     # SensCritique (même cache que collect.py)
     cache = load("sc_cache.json")
     for f in films:  # homonyme d'un autre réalisateur : on cherche de nouveau
@@ -240,6 +249,17 @@ def main():
             b = bc.get(f"{norm(f['title'])}|{f['year']}") or {}
             if b.get("age") is not None:
                 f["benshi"] = b
+
+    # filmspourenfants.net (guide partagé avec collect.py)
+    kc = load("enfants_cache.json")
+    guide = collect.fpe_by_title(collect.fpe_index(kc))
+    save("enfants_cache.json", kc)
+    for f in films:
+        g = collect.fpe_match(guide, f["title"], f["year"], f.get("original"),
+                              f.get("director") or ", ".join(f["sc"].get("dirs") or []))
+        if g:
+            f["fpe"] = g
+    print(f"Enfants : {sum(1 for f in films if f.get('benshi') or f.get('fpe'))} films avec un âge conseillé", flush=True)
 
     for f in films:
         f.pop("original", None)

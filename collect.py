@@ -768,7 +768,7 @@ def fpe_match(idx, title, year=None, original=None, director=None):
             if same is False:
                 continue
             if year and x[1]:
-                ok = abs(year - x[1]) <= (3 if same else 1)
+                ok = abs(year - x[1]) <= (5 if same else 1)  # une ressortie peut porter une date récente
             else:
                 ok = bool(same)
             if ok:
