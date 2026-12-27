@@ -4,6 +4,7 @@ Usage : python collect.py
 Produit films.json et index.html (page autonome, triée par note décroissante).
 Les correspondances SensCritique sont mises en cache dans sc_cache.json.
 """
+import base64
 import html as htmlmod
 import json
 import os
@@ -13,6 +14,7 @@ import urllib.parse
 import sys
 import time
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -750,6 +752,83 @@ def fpe_index(cache, days=7):
     return films
 
 
+AC_KIDS = "https://www.allocine.fr/film/enfants/"
+AC_KIDS_AGES = ("age-5260", "age-5261", "age-1000000017", "age-5262")  # dès 3, 6, 8 et 10 ans
+
+
+def _ac_text(s):
+    return re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def parse_ac_kids(t):
+    """Une page de la liste AlloCiné Kids : [titre, année de sortie, réalisateurs, âge « Dès X ans », adresse]."""
+    films = []
+    for card in re.split(r'class="card entity-card entity-card-list', t)[1:]:
+        m = re.search(r'class="meta-title-link" href="(/film/fichefilm_gen_cfilm=\d+\.html)"[^>]*>(.*?)</a>', card, re.S)
+        age = re.search(r'kids-label-text">\s*D[èe]s (\d+) ans', card)
+        if not m or not age:
+            continue
+        date = re.search(r'class="date">[^<]*?((?:19|20)\d\d)\s*<', card)
+        direction = (re.search(r'meta-body-direction[^"]*">(.*?)</div>', card, re.S) or [None, ""])[1]
+        dirs = [_ac_text(d) for d in re.findall(r'dark-grey-link"[^>]*>(.*?)</(?:span|a)>', direction, re.S)]
+        films.append([_ac_text(m.group(2)), int(date.group(1)) if date else None, ", ".join(dirs),
+                      int(age.group(1)), "https://www.allocine.fr" + m.group(1)])
+    return films
+
+
+def _ac_kids_list(slug):
+    """Toutes les pages d'une tranche d'âge. Le lien vers la dernière page est masqué (« ACr…base64… »)."""
+    films, page, total = {}, 1, 1
+    while page <= total:
+        for i in range(3):
+            r = subprocess.run(["curl", "-s", "-L", "-A", UA, "--max-time", "40", "-w", "\n%{http_code}",
+                                f"{AC_KIDS}{slug}/" + (f"?page={page}" if page > 1 else "")], capture_output=True)
+            t, _, code = r.stdout.decode("utf-8", "replace").rpartition("\n")
+            if code == "200":
+                break
+            time.sleep(60 if code == "429" else 5 * (i + 1))
+        else:
+            raise RuntimeError(f"{slug}, page {page} : HTTP {code}")
+        if page == 1:
+            links = t
+            for m in re.findall(r"\bACr([A-Za-z0-9+/=]+)", t):
+                m = m.replace("ACr", "")
+                try:
+                    links += " " + base64.b64decode(m + "=" * (-len(m) % 4)).decode("utf-8")
+                except ValueError:
+                    pass
+            total = max([int(n) for n in re.findall(slug + r"/\?page=(\d+)", links)] or [1])
+        for x in parse_ac_kids(t):
+            films[x[4]] = x
+        page += 1
+        time.sleep(1)
+    return films
+
+
+def ac_kids_index(cache, days=7):
+    """Listes publiques « films pour enfants » d'AlloCiné (étiquette Kids), relues une fois par semaine.
+
+    Leur pagination est instable (des films se répètent, d'autres sautent) : on complète la copie
+    précédente au lieu de la remplacer."""
+    old = cache.get("allocine") or {}
+    today = datetime.fromisoformat(paris_now()[:10]).date()
+    if old.get("films") and (today - datetime.fromisoformat(old["date"]).date()).days < days:
+        return old["films"]
+    try:
+        films = {x[4]: x for x in old.get("films") or []}
+        with ThreadPoolExecutor(len(AC_KIDS_AGES)) as ex:
+            for found in ex.map(_ac_kids_list, AC_KIDS_AGES):
+                if not found:
+                    raise RuntimeError("liste vide")
+                films.update(found)
+        cache["allocine"] = {"date": paris_now()[:10], "films": list(films.values())}
+    except Exception as e:  # noqa: BLE001
+        print(f"  AlloCiné Kids : lecture impossible ({e}), ancienne copie utilisée", file=sys.stderr)
+    films = (cache.get("allocine") or {}).get("films") or []
+    print(f"  AlloCiné Kids : {len(films)} films avec un âge conseillé", flush=True)
+    return films
+
+
 def fpe_by_title(films):
     idx = {}
     for x in films:
@@ -860,6 +939,7 @@ def main():
     kpath = HERE / "enfants_cache.json"
     kcache = json.loads(kpath.read_text(encoding="utf-8")) if kpath.exists() else {}
     guide = fpe_by_title(fpe_index(kcache))
+    ackids = fpe_by_title(ac_kids_index(kcache))
     raw += fetch_courts(kcache)
     kpath.write_text(json.dumps(kcache, ensure_ascii=False), encoding="utf-8")
 
@@ -994,14 +1074,15 @@ def main():
                 f["benshi"] = b
 
     for f in films:
-        g = fpe_match(guide, f["title"], f["year"], f.get("original"),
-                      f.get("director") or (f.get("sc") or {}).get("dirs"))  # réalisateur SensCritique à défaut
-        if g:  # quel que soit l'âge conseillé
-            f["fpe"] = g
+        dirs = f.get("director") or (f.get("sc") or {}).get("dirs")  # réalisateur SensCritique à défaut
+        for k, idx in (("fpe", guide), ("ack", ackids)):
+            g = fpe_match(idx, f["title"], f["year"], f.get("original"), dirs)
+            if g:  # quel que soit l'âge conseillé
+                f[k] = g
         f.pop("original", None)
         if f.get("siteAge") is None:
             f.pop("siteAge", None)
-    print(f"Rubrique Enfants : {sum(1 for f in films if f.get('benshi') or f.get('fpe'))} films notés par un guide", flush=True)
+    print(f"Rubrique Enfants : {sum(1 for f in films if f.get('benshi') or f.get('fpe') or f.get('ack'))} films notés par un guide", flush=True)
 
     films.sort(key=lambda f: (f["sc"]["rating"] is None, -(f["sc"]["rating"] or 0), f["title"]))
     data = {"generated": paris_now(), "platforms": PLATFORMS, "others": OTHERS, "kidsOnly": KIDS_ONLY, "films": films}

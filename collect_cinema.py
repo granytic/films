@@ -250,16 +250,24 @@ def main():
             if b.get("age") is not None:
                 f["benshi"] = b
 
-    # filmspourenfants.net (guide partagé avec collect.py)
+    # filmspourenfants.net et AlloCiné Kids (guides partagés avec collect.py)
     kc = load("enfants_cache.json")
     guide = collect.fpe_by_title(collect.fpe_index(kc))
+    ackids = collect.ac_kids_index(kc)
+    by_url = {x[4]: x for x in ackids}  # même fiche AlloCiné : pas besoin de comparer les titres
+    ackids = collect.fpe_by_title(ackids)
     save("enfants_cache.json", kc)
     for f in films:
-        g = collect.fpe_match(guide, f["title"], f["year"], f.get("original"),
-                              f.get("director") or ", ".join(f["sc"].get("dirs") or []))
+        dirs = f.get("director") or ", ".join(f["sc"].get("dirs") or [])
+        g = collect.fpe_match(guide, f["title"], f["year"], f.get("original"), dirs)
         if g:
             f["fpe"] = g
-    print(f"Enfants : {sum(1 for f in films if f.get('benshi') or f.get('fpe'))} films avec un âge conseillé", flush=True)
+        x = by_url.get(f["url"])
+        g = {"age": x[3], "url": x[4]} if x else (
+            collect.fpe_match(ackids, f["title"], f["year"], f.get("original"), dirs) if f["acId"].startswith("o") else None)
+        if g:
+            f["ack"] = g
+    print(f"Enfants : {sum(1 for f in films if f.get('benshi') or f.get('fpe') or f.get('ack'))} films avec un âge conseillé", flush=True)
 
     for f in films:
         f.pop("original", None)

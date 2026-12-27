@@ -70,6 +70,7 @@ li.f{display:grid;grid-template-columns:3.2em 5.6em minmax(0,1fr);gap:4px 18px;a
 .age.a0{color:var(--hi)}.age.a10,.age.a12{color:#c27a00}.age.a16,.age.a18{color:var(--red)}
 .bs{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--tk);color:#3a2a00;text-decoration:none;white-space:nowrap}
 .bs.fpe{background:#bfe3ff;color:#06304d}
+.bs.ack{background:#ffd0bd;color:#5a1f08}
 .cins{margin-top:10px;display:grid;gap:6px}
 .cin{display:grid;grid-template-columns:minmax(10em,17em) minmax(0,1fr);gap:4px 12px;align-items:baseline}
 .cn{font-size:14px;font-weight:600}
@@ -149,7 +150,7 @@ footer p{margin:4px 0;max-width:80ch}
 <footer class="band"><div class="wrap">
  <p id="gen"></p>
  <p>Séances du jour : pages publiques des salles parisiennes sur AlloCiné, avec un lien vers la réservation quand il existe. Jours suivants : programme de L'Officiel des spectacles (offi.fr), sans lien de réservation. Le programme va jusqu'au mardi ; celui de la semaine suivante paraît en général le mardi ou le mercredi.</p>
- <p>Notes : moyenne des membres SensCritique, rapprochée par titre et année de production. Âge conseillé : guides Benshi et filmspourenfants.net ; le filtre « Enfants » ne garde que les films qui en ont un. Sinon, classification affichée par AlloCiné.</p>
+ <p>Notes : moyenne des membres SensCritique, rapprochée par titre et année de production. Âge conseillé : guides Benshi, filmspourenfants.net et AlloCiné Kids ; le filtre « Enfants » ne garde que les films qui en ont un. Sinon, classification affichée par AlloCiné.</p>
 </div></footer>
 <script>
 {
@@ -165,12 +166,12 @@ const JOURS=["dim.","lun.","mar.","mer.","jeu.","ven.","sam."];
 let data,films=[],kids=false,TH={},day="",shown=60;
 const PAGE=60,SHOWN_CINS=4;
 const st=(()=>{try{return JSON.parse(localStorage.getItem("fgc")||"{}")}catch(e){return{}}})();
-const ages=f=>[f.benshi&&f.benshi.age,f.fpe&&f.fpe.age].filter(a=>a!=null);
+const ages=f=>[f.benshi&&f.benshi.age,f.fpe&&f.fpe.age,f.ack&&f.ack.age].filter(a=>a!=null);
 const ids=["arr","ver","from","genre","age","votes"];
 const save=()=>{try{const o={min:$("min").value,u:$("unrated").checked,p:$("past").checked,k:kids};for(const k of ids)o[k]=$(k).value;localStorage.setItem("fgc",JSON.stringify(o))}catch(e){}};
 const dayLabel=d=>{const [y,m,j]=d.split("-").map(Number);const dt=new Date(y,m-1,j);const rel=d===today?"Aujourd'hui":(dt-new Date(now.getFullYear(),now.getMonth(),now.getDate()))===864e5?"Demain":"";return `${rel?rel+" · ":""}${JOURS[dt.getDay()]} ${j}`};
 
-// Filtre « Enfants » : les films avec un âge conseillé (Benshi, filmspourenfants.net), même sans note
+// Filtre « Enfants » : les films avec un âge conseillé (Benshi, filmspourenfants.net, AlloCiné Kids), même sans note
 function setKids(on){kids=on;$("kid").checked=on;$("unratedl").hidden=on}
 
 function start(d){
@@ -240,7 +241,8 @@ function row({f,cins},i){
  const age=f.age?`<span class="age a${f.age==="TP"?0:esc(f.age.slice(1))}" title="Classification">${f.age==="TP"?"Tous publics":esc(f.age)+" ans"}</span>`:"";
  const bs=f.benshi?`<a class="bs" href="${esc(f.benshi.url)}" target="_blank" rel="noopener" title="Âge conseillé par Benshi">Benshi : dès ${esc(f.benshi.age)} ans</a>`:"";
  const fp=f.fpe?`<a class="bs fpe" href="${esc(f.fpe.url)}" target="_blank" rel="noopener" title="Âge conseillé par filmspourenfants.net">filmspourenfants.net : dès ${esc(f.fpe.age)} ans</a>`:"";
- const tags=bs+fp+(f.genres||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`).join("")+age;
+ const ak=f.ack?`<a class="bs ack" href="${esc(f.ack.url)}" target="_blank" rel="noopener" title="Âge conseillé par AlloCiné Kids">AlloCiné Kids : dès ${esc(f.ack.age)} ans</a>`:"";
+ const tags=bs+fp+ak+(f.genres||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`).join("")+age;
  const first=cins.slice(0,SHOWN_CINS).map(cinRow).join("");
  const rest=cins.length>SHOWN_CINS?`<details class="more-cin"><summary>+ ${cins.length-SHOWN_CINS} autre${cins.length-SHOWN_CINS>1?"s":""} salle${cins.length-SHOWN_CINS>1?"s":""}</summary><div class="cins">${cins.slice(SHOWN_CINS).map(cinRow).join("")}</div></details>`:"";
  return `<li class="f"><span class="rk">${i+1}</span>${noteEl}<div class="info"><p class="t"><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.title)}</a></p><div class="meta">${meta}</div>${tags?`<div class="tags">${tags}</div>`:""}<div class="cins">${first}</div>${rest}</div></li>`;

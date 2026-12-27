@@ -68,6 +68,7 @@ li.f{display:grid;grid-template-columns:3.2em 5.6em minmax(0,1fr) auto;gap:4px 1
 .age{font-size:13px;font-weight:600;padding:1px 7px;border-radius:5px;border:1.5px solid currentColor;white-space:nowrap}
 .bs{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;background:#ffd84d;color:#3a2a00;text-decoration:none;white-space:nowrap}
 .bs.fpe{background:#bfe3ff;color:#06304d}
+.bs.ack{background:#ffd0bd;color:#5a1f08}
 .bs:hover{filter:brightness(1.05)}
 .age.a0{color:var(--hi)}.age.a10,.age.a12{color:#c27a00}.age.a16,.age.a18{color:var(--red)}
 .go{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
@@ -132,7 +133,7 @@ footer p{margin:4px 0;max-width:80ch}
 <main class="band"><div class="wrap"><ol id="list"></ol><button class="more" id="more" hidden>Afficher plus</button></div></main>
 <footer class="band"><div class="wrap">
  <p id="gen"></p>
- <p>Âge conseillé : guides Benshi et filmspourenfants.net ; le filtre « Enfants » ne garde que les films qui en ont un, et le filtre par âge retient le plus prudent. Sinon, classification officielle CSA (TP, -10, -12, -16, -18) indiquée par les plateformes, absente pour certains films. Genres : JustWatch ou france.tv, à défaut SensCritique.</p>
+ <p>Âge conseillé : guides Benshi, filmspourenfants.net et AlloCiné Kids ; le filtre « Enfants » ne garde que les films qui en ont un, et le filtre par âge retient le plus prudent. Sinon, classification officielle CSA (TP, -10, -12, -16, -18) indiquée par les plateformes, absente pour certains films. Genres : JustWatch ou france.tv, à défaut SensCritique.</p>
  <p>Catalogues : JustWatch (ARTE, TF1+, M6+, offres gratuites ou avec pub) et l'API france.tv (rayon cinéma). « Autres », désactivé par défaut : catalogues gratuits sans publicité connus de JustWatch (filmfriend avec une carte de bibliothèque, Cultpix) et les films complets des chaînes YouTube CINE FEEL et CINEGOLD. Le filtre « Enfants » y ajoute les courts métrages de films-pour-enfants.com, avec l'âge conseillé par ce site. Notes : moyenne des membres SensCritique ; la correspondance se fait par titre et année, quelques erreurs restent possibles.</p>
 </div></footer>
 <script>
@@ -144,12 +145,12 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const norm=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 let data,films=[],kids=false,active=new Set(),shown=150,OTH=new Set(),MAIN=[],ONLY=new Set();
 const PAGE=150,KEY="fgn";
-const ages=f=>[f.benshi&&f.benshi.age,f.fpe&&f.fpe.age,f.siteAge].filter(a=>a!=null);
+const ages=f=>[f.benshi&&f.benshi.age,f.fpe&&f.fpe.age,f.ack&&f.ack.age,f.siteAge].filter(a=>a!=null);
 const st=(()=>{try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return{}}})();
 // une sélection de plateformes par mode : « Enfants » les prend toutes par défaut
 const save=()=>{st[kids?"pk":"p"]=[...active];try{localStorage.setItem(KEY,JSON.stringify({p:st.p,pk:st.pk,k:kids,min:$("min").value,u:$("unrated").checked,g:$("genre").value,a:$("age").value,v:$("votes").value}))}catch(e){}};
 
-// Filtre « Enfants » : les films avec un âge conseillé (Benshi, filmspourenfants.net), plus les courts métrages, absents sinon
+// Filtre « Enfants » : les films avec un âge conseillé (Benshi, filmspourenfants.net, AlloCiné Kids), plus les courts métrages, absents sinon
 function setKids(on){
  kids=on;
  const d=data;
@@ -173,7 +174,7 @@ function setKids(on){
  $("plats").innerHTML=MAIN.map(k=>`<button class="chip plat" data-p="${esc(k)}" aria-pressed="${active.has(k)}"><span class="dot" style="background:${COL[k]||"#888"}"></span>${esc(d.platforms[k])} <b>${n[k]||0}</b></button>`).join("")
   +(OTH.size?`<button class="chip plat" data-p="other" title="${esc(othNames)}" aria-pressed="${[...OTH].some(k=>active.has(k))}"><span class="dot" style="background:${COL.other}"></span>Autres <b>${nOth}</b></button>`:"");
  const rated=films.filter(f=>f.sc&&f.sc.rating!=null).length;
- $("sub").textContent=kids?`${films.filter(f=>f.benshi||f.fpe).length} films gratuits, toutes chaînes confondues, avec un âge conseillé par Benshi ou filmspourenfants.net, dont ${rated} notés sur SensCritique.${n.fpc?` En plus, ${n.fpc} courts métrages de films-pour-enfants.com, en fin de liste.`:""}`:`${films.length} films gratuits sur ARTE, TF1+, M6+, france.tv${OTH.size?" et d'autres catalogues":""}, dont ${rated} notés sur SensCritique.`;
+ $("sub").textContent=kids?`${films.filter(f=>f.benshi||f.fpe||f.ack).length} films gratuits, toutes chaînes confondues, avec un âge conseillé par Benshi, filmspourenfants.net ou AlloCiné Kids, dont ${rated} notés sur SensCritique.${n.fpc?` En plus, ${n.fpc} courts métrages de films-pour-enfants.com, en fin de liste.`:""}`:`${films.length} films gratuits sur ARTE, TF1+, M6+, france.tv${OTH.size?" et d'autres catalogues":""}, dont ${rated} notés sur SensCritique.`;
 }
 
 function start(d){
@@ -214,8 +215,9 @@ function row(f,i){
  const age=f.age?`<span class="age a${f.age==="TP"?0:esc(f.age.slice(1))}" title="Classification CSA">${f.age==="TP"?"Tous publics":esc(f.age)+" ans"}</span>`:"";
  const bs=f.benshi?`<a class="bs" href="${esc(f.benshi.url)}" target="_blank" rel="noopener" title="Âge conseillé par Benshi">Benshi : dès ${esc(f.benshi.age)} ans</a>`:"";
  const fp=f.fpe?`<a class="bs fpe" href="${esc(f.fpe.url)}" target="_blank" rel="noopener" title="Âge conseillé par filmspourenfants.net">filmspourenfants.net : dès ${esc(f.fpe.age)} ans</a>`:"";
+ const ak=f.ack?`<a class="bs ack" href="${esc(f.ack.url)}" target="_blank" rel="noopener" title="Âge conseillé par AlloCiné Kids">AlloCiné Kids : dès ${esc(f.ack.age)} ans</a>`:"";
  const sa=f.siteAge!=null?`<span class="bs fpe" title="Âge conseillé par films-pour-enfants.com">films-pour-enfants.com : dès ${esc(f.siteAge)} ans</span>`:"";
- const tags=bs+fp+sa+(f.genres||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`).join("")+age;
+ const tags=bs+fp+ak+sa+(f.genres||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`).join("")+age;
  const go=f.offers.filter(o=>active.has(o.p)).map(o=>`<a href="${esc(o.url)}" target="_blank" rel="noopener" style="background:${COL[o.p]||"#555"}">▶ ${esc(data.platforms[o.p])}</a>`).join("");
  return `<li class="f"><span class="rk">${i+1}</span>${noteEl}<div class="info"><p class="t">${esc(f.title)}</p><div class="meta">${meta}</div>${tags?`<div class="tags">${tags}</div>`:""}</div><div class="go">${go}</div></li>`;
 }

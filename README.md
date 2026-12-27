@@ -6,11 +6,11 @@ Deux pages classées par note SensCritique :
 - `cinema.html` : films à l'affiche dans les salles parisiennes (AlloCiné pour le jour même,
   offi.fr pour les jours suivants, jusqu'au mardi).
 
-Sur les deux pages, la case « Enfants » ne garde que les films avec un âge conseillé par Benshi
-ou filmspourenfants.net ; côté VOD, il ajoute les courts métrages de films-pour-enfants.com.
+Sur les deux pages, la case « Enfants » ne garde que les films avec un âge conseillé par Benshi,
+filmspourenfants.net ou AlloCiné Kids ; côté VOD, il ajoute les courts métrages de films-pour-enfants.com.
 
 Chaque film affiche réalisateur, année, durée, genre, nombre de votants, classification
-et âge conseillé par Benshi quand il existe.
+et âge conseillé par ces guides quand il existe.
 
 ## Mise à jour
 
