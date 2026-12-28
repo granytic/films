@@ -26,5 +26,5 @@ python collect_cinema.py   # séances
 python build.py            # pages (index.html, cinema.html et dossier publication/)
 ```
 
-Les caches (`sc_cache.json`, `benshi_cache.json`, `allocine_cache.json`, `offi_cache.json`) évitent de
+Les caches (`sc_cache.json`, `benshi_cache.json`, `allocine_cache.json`, `offi_cache.json`, `arte_cache.json`) évitent de
 refaire les recherches déjà faites.

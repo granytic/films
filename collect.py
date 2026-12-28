@@ -21,6 +21,8 @@ from pathlib import Path
 
 import requests
 
+import arte
+
 HERE = Path(__file__).parent
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36"
 S = requests.Session()
@@ -924,6 +926,11 @@ def main():
     raw = []
     for pk in ("art", "tf1", "sxp"):
         raw += fetch_justwatch(pk)
+    apath = HERE / "arte_cache.json"
+    acache = json.loads(apath.read_text(encoding="utf-8")) if apath.exists() else {}
+    known = {m.group(1) for f in raw if f["platform"] == "art" and (m := arte.ID.search(f["url"]))}
+    raw += arte.fetch(acache, known, paris_now()[:10],
+                      lambda: apath.write_text(json.dumps(acache, ensure_ascii=False), encoding="utf-8"))
     raw += fetch_francetv()
     for pk in ("ffr", "ctx"):  # sans publicité uniquement
         try:
