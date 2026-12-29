@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 23:03",
+ "generated": "2026-12-29 08:12",
  "platforms": {
   "art": "ARTE",
   "tf1": "TF1+",
@@ -43,7 +43,7 @@
     "rating": 8.5,
     "url": "https://www.senscritique.com/film/le_bon_la_brute_et_le_truand/368376",
     "scTitle": "Le Bon, la Brute et le Truand",
-    "votes": 59897,
+    "votes": 59912,
     "genres": [
      "Western",
      "Aventure"
@@ -144,7 +144,7 @@
     "rating": 8.1,
     "url": "https://www.senscritique.com/film/chantons_sous_la_pluie/484437",
     "scTitle": "Chantons sous la pluie",
-    "votes": 24189,
+    "votes": 24192,
     "genres": [
      "Comédie",
      "Comédie musicale",
@@ -248,7 +248,7 @@
     "rating": 7.9,
     "url": "https://www.senscritique.com/film/jodorowsky_s_dune/8804040",
     "scTitle": "Jodorowsky's Dune",
-    "votes": 11459,
+    "votes": 11463,
     "genres": [
      "Cinéma",
      "Making-of"
@@ -371,7 +371,7 @@
     "rating": 7.8,
     "url": "https://www.senscritique.com/film/incendies/406105",
     "scTitle": "Incendies",
-    "votes": 26963,
+    "votes": 26978,
     "genres": [
      "Drame"
     ],
@@ -515,7 +515,7 @@
     "rating": 7.7,
     "url": "https://www.senscritique.com/film/le_cabinet_du_docteur_caligari/491831",
     "scTitle": "Le Cabinet du docteur Caligari",
-    "votes": 7517,
+    "votes": 7518,
     "genres": [
      "Drame",
      "Thriller",
@@ -620,7 +620,7 @@
     "rating": 7.7,
     "url": "https://www.senscritique.com/film/z/396826",
     "scTitle": "Z",
-    "votes": 5127,
+    "votes": 5128,
     "genres": [
      "Drame",
      "Historique",
@@ -664,46 +664,12 @@
     "rating": 7.6,
     "url": "https://www.senscritique.com/film/chinatown/463073",
     "scTitle": "Chinatown",
-    "votes": 15475,
+    "votes": 15484,
     "genres": [
      "Film noir"
     ],
     "dirs": [
      "Roman Polanski"
-    ]
-   }
-  },
-  {
-   "title": "Dune : Deuxième partie",
-   "year": 2024,
-   "runtime": 167,
-   "imdb": "tt15239678",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/dune-deuxieme-partie-484",
-     "until": null
-    }
-   ],
-   "director": "Denis Villeneuve",
-   "age": "-12",
-   "genres": [
-    "Action & Aventure",
-    "Drame",
-    "Science-Fiction"
-   ],
-   "sc": {
-    "id": 45424060,
-    "rating": 7.6,
-    "url": "https://www.senscritique.com/film/dune_deuxieme_partie/45424060",
-    "scTitle": "Dune - Deuxième partie",
-    "votes": 38797,
-    "genres": [
-     "Science-fiction",
-     "Drame"
-    ],
-    "dirs": [
-     "Denis Villeneuve"
     ]
    }
   },
@@ -769,7 +735,7 @@
     "rating": 7.6,
     "url": "https://www.senscritique.com/film/l_aveu/428019",
     "scTitle": "L'Aveu",
-    "votes": 2944,
+    "votes": 2945,
     "genres": [
      "Drame",
      "Thriller"
@@ -834,7 +800,7 @@
     "rating": 7.6,
     "url": "https://www.senscritique.com/film/le_vieil_homme_et_l_enfant/456891",
     "scTitle": "Le Vieil Homme et l'Enfant",
-    "votes": 2338,
+    "votes": 2340,
     "genres": [
      "Comédie dramatique",
      "Historique"
@@ -872,7 +838,7 @@
     "rating": 7.6,
     "url": "https://www.senscritique.com/film/le_vieux_fusil/486344",
     "scTitle": "Le Vieux Fusil",
-    "votes": 10502,
+    "votes": 10507,
     "genres": [
      "Drame",
      "Guerre"
@@ -936,7 +902,7 @@
     "rating": 7.6,
     "url": "https://www.senscritique.com/film/scarface/466657",
     "scTitle": "Scarface",
-    "votes": 54532,
+    "votes": 54535,
     "genres": [
      "Drame",
      "Gangster"
@@ -949,7 +915,7 @@
   {
    "title": "Sur la route de Madison",
    "year": 1995,
-   "runtime": 129,
+   "runtime": 124,
    "imdb": null,
    "offers": [
     {
@@ -968,51 +934,13 @@
     "rating": 7.6,
     "url": "https://www.senscritique.com/film/sur_la_route_de_madison/404152",
     "scTitle": "Sur la route de Madison",
-    "votes": 22840,
+    "votes": 22970,
     "genres": [
      "Drame",
      "Romance"
     ],
     "dirs": [
      "Clint Eastwood"
-    ]
-   }
-  },
-  {
-   "title": "Tempête à Washington",
-   "year": 1962,
-   "runtime": 139,
-   "imdb": "tt0055728",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/091158-000-A/tempete-a-washington/",
-     "until": null
-    },
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/tempete-a-washington",
-     "until": null
-    }
-   ],
-   "director": "Otto Preminger",
-   "age": "TP",
-   "genres": [
-    "Drame",
-    "Mystère & Thriller"
-   ],
-   "sc": {
-    "id": 452280,
-    "rating": 7.6,
-    "url": "https://www.senscritique.com/film/tempete_a_washington/452280",
-    "scTitle": "Tempête à Washington",
-    "votes": 911,
-    "genres": [
-     "Drame",
-     "Thriller"
-    ],
-    "dirs": [
-     "Otto Preminger"
     ]
    }
   },
@@ -1038,7 +966,7 @@
     "rating": 7.5,
     "url": "https://www.senscritique.com/film/blue_velvet/458605",
     "scTitle": "Blue Velvet",
-    "votes": 24447,
+    "votes": 24454,
     "genres": [
      "Drame",
      "Thriller",
@@ -1072,7 +1000,7 @@
     "rating": 7.5,
     "url": "https://www.senscritique.com/film/clint_eastwood_la_derniere_legende/53041565",
     "scTitle": "Clint Eastwood, la dernière légende",
-    "votes": 421,
+    "votes": 423,
     "genres": [
      "Portrait",
      "Cinéma"
@@ -1106,7 +1034,7 @@
     "rating": 7.5,
     "url": "https://www.senscritique.com/film/histoires_de_fantomes_chinois/433691",
     "scTitle": "Histoires de fantômes chinois",
-    "votes": 1964,
+    "votes": 1965,
     "genres": [
      "Arts martiaux",
      "Comédie",
@@ -1147,7 +1075,7 @@
     "rating": 7.5,
     "url": "https://www.senscritique.com/film/la_belle_et_la_bete/483158",
     "scTitle": "La Belle et la Bête",
-    "votes": 12238,
+    "votes": 12247,
     "genres": [
      "Drame",
      "Fantastique",
@@ -1195,7 +1123,7 @@
     "rating": 7.5,
     "url": "https://www.senscritique.com/film/la_belle_equipe/426147",
     "scTitle": "La Belle Équipe",
-    "votes": 2357,
+    "votes": 2358,
     "genres": [
      "Drame"
     ],
@@ -1236,10 +1164,48 @@
    }
   },
   {
+   "title": "Tempête à Washington",
+   "year": 1962,
+   "runtime": 139,
+   "imdb": "tt0055728",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/091158-000-A/tempete-a-washington/",
+     "until": null
+    },
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/tempete-a-washington",
+     "until": null
+    }
+   ],
+   "director": "Otto Preminger",
+   "age": "TP",
+   "genres": [
+    "Drame",
+    "Mystère & Thriller"
+   ],
+   "sc": {
+    "id": 452280,
+    "rating": 7.5,
+    "url": "https://www.senscritique.com/film/tempete_a_washington/452280",
+    "scTitle": "Tempête à Washington",
+    "votes": 912,
+    "genres": [
+     "Drame",
+     "Thriller"
+    ],
+    "dirs": [
+     "Otto Preminger"
+    ]
+   }
+  },
+  {
    "title": "The Intruder",
    "year": 1962,
    "runtime": 84,
-   "imdb": "tt0055019",
+   "imdb": "tt0056877",
    "offers": [
     {
      "p": "ctx",
@@ -1317,7 +1283,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/galaxy_express_999/365295",
     "scTitle": "Galaxy Express 999",
-    "votes": 580,
+    "votes": 581,
     "genres": [
      "Animation",
      "Science-fiction",
@@ -1423,7 +1389,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/le_chat_potte_2_la_derniere_quete/11528908",
     "scTitle": "Le Chat potté 2 - La dernière quête",
-    "votes": 15202,
+    "votes": 15205,
     "genres": [
      "Animation",
      "Aventure",
@@ -1467,7 +1433,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/le_chat/487919",
     "scTitle": "Le Chat",
-    "votes": 3609,
+    "votes": 3611,
     "genres": [
      "Drame"
     ],
@@ -1552,7 +1518,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/mon_nom_est_personne/429565",
     "scTitle": "Mon nom est Personne",
-    "votes": 16155,
+    "votes": 16156,
     "genres": [
      "Western",
      "Comédie"
@@ -1623,7 +1589,7 @@
     "rating": 7.4,
     "url": "https://www.senscritique.com/film/shanghai_blues/369179",
     "scTitle": "Shanghai Blues",
-    "votes": 605,
+    "votes": 608,
     "genres": [
      "Comédie",
      "Drame",
@@ -1761,7 +1727,7 @@
     "rating": 7.3,
     "url": "https://www.senscritique.com/film/flow_le_chat_qui_navait_plus_peur_de_leau/53154703",
     "scTitle": "Flow - Le chat qui n’avait plus peur de l’eau",
-    "votes": 17673,
+    "votes": 17697,
     "genres": [
      "Animation",
      "Aventure",
@@ -1800,7 +1766,7 @@
     "rating": 7.3,
     "url": "https://www.senscritique.com/film/flow_le_chat_qui_navait_plus_peur_de_leau/53154703",
     "scTitle": "Flow - Le chat qui n’avait plus peur de l’eau",
-    "votes": 17673,
+    "votes": 17697,
     "genres": [
      "Animation",
      "Aventure",
@@ -2156,7 +2122,7 @@
     "rating": 7.2,
     "url": "https://www.senscritique.com/film/about_kim_sohee/47459352",
     "scTitle": "About Kim Sohee",
-    "votes": 3248,
+    "votes": 3250,
     "genres": [
      "Drame",
      "Thriller",
@@ -2194,7 +2160,7 @@
     "rating": 7.2,
     "url": "https://www.senscritique.com/film/asterix_et_cleopatre/460599",
     "scTitle": "Astérix et Cléopâtre",
-    "votes": 20067,
+    "votes": 20069,
     "genres": [
      "Animation",
      "Aventure",
@@ -2213,38 +2179,6 @@
    "ack": {
     "age": 6,
     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=106.html"
-   }
-  },
-  {
-   "title": "Au pan coupé",
-   "year": 1967,
-   "runtime": 68,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/films-drame/9076801-au-pan-coupe.html",
-     "until": 1798504080
-    }
-   ],
-   "director": "Guy Gilles",
-   "age": "TP",
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 478975,
-    "rating": 7.2,
-    "url": "https://www.senscritique.com/film/au_pan_coupe/478975",
-    "scTitle": "Au pan coupé",
-    "votes": 404,
-    "genres": [
-     "Drame",
-     "Romance"
-    ],
-    "dirs": [
-     "Guy Gilles"
-    ]
    }
   },
   {
@@ -2276,7 +2210,7 @@
     "rating": 7.2,
     "url": "https://www.senscritique.com/film/compartiment_tueurs/369284",
     "scTitle": "Compartiment tueurs",
-    "votes": 2048,
+    "votes": 2049,
     "genres": [
      "Policier",
      "Drame",
@@ -2380,7 +2314,7 @@
     "rating": 7.2,
     "url": "https://www.senscritique.com/film/e_t_l_extra_terrestre/384655",
     "scTitle": "E.T. l'extra-terrestre",
-    "votes": 69272,
+    "votes": 69292,
     "genres": [
      "Fantastique",
      "Aventure",
@@ -2531,7 +2465,7 @@
     "rating": 7.2,
     "url": "https://www.senscritique.com/film/inu_oh/39710045",
     "scTitle": "Inu-Oh",
-    "votes": 1821,
+    "votes": 1822,
     "genres": [
      "Animation",
      "Biopic",
@@ -2999,7 +2933,7 @@
     "rating": 7.1,
     "url": "https://www.senscritique.com/film/green_border/57308007",
     "scTitle": "Green Border",
-    "votes": 581,
+    "votes": 582,
     "genres": [
      "Drame"
     ],
@@ -3030,7 +2964,7 @@
     "rating": 7.1,
     "url": "https://www.senscritique.com/film/grace_a_dieu/37713154",
     "scTitle": "Grâce à Dieu",
-    "votes": 12090,
+    "votes": 12093,
     "genres": [
      "Drame"
     ],
@@ -3135,7 +3069,7 @@
     "rating": 7.1,
     "url": "https://www.senscritique.com/film/kirikou_et_la_sorciere/397901",
     "scTitle": "Kirikou et la Sorcière",
-    "votes": 47296,
+    "votes": 47300,
     "genres": [
      "Animation",
      "Aventure"
@@ -3262,7 +3196,7 @@
     "rating": 7.1,
     "url": "https://www.senscritique.com/film/le_cardinal/470346",
     "scTitle": "Le Cardinal",
-    "votes": 270,
+    "votes": 271,
     "genres": [
      "Drame",
      "Historique",
@@ -3297,7 +3231,7 @@
     "rating": 7.1,
     "url": "https://www.senscritique.com/film/le_fantome_de_l_opera/470026",
     "scTitle": "Le Fantôme de l'opéra",
-    "votes": 1438,
+    "votes": 1440,
     "genres": [
      "Fantastique",
      "Muet"
@@ -3545,7 +3479,7 @@
     "rating": 7.1,
     "url": "https://www.senscritique.com/film/etat_de_siege/475434",
     "scTitle": "État de siège",
-    "votes": 1036,
+    "votes": 1037,
     "genres": [
      "Policier",
      "Drame",
@@ -3851,7 +3785,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/la_nuit_est_mon_royaume/395219",
     "scTitle": "La Nuit est mon royaume",
-    "votes": 404,
+    "votes": 405,
     "genres": [
      "Drame",
      "Romance"
@@ -3895,7 +3829,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/le_gout_des_autres/466829",
     "scTitle": "Le Goût des autres",
-    "votes": 15071,
+    "votes": 15081,
     "genres": [
      "Comédie dramatique",
      "Romance"
@@ -3927,7 +3861,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/le_fils_du_desert/1307691",
     "scTitle": "Le Fils du désert",
-    "votes": 941,
+    "votes": 943,
     "genres": [
      "Western",
      "Drame"
@@ -3963,7 +3897,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/les_triplettes_de_belleville/404336",
     "scTitle": "Les Triplettes de Belleville",
-    "votes": 24035,
+    "votes": 24037,
     "genres": [
      "Animation",
      "Comédie"
@@ -4074,7 +4008,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/mesrine_1ere_partie_l_instinct_de_mort/465294",
     "scTitle": "Mesrine - 1ère Partie : L'Instinct de mort",
-    "votes": 27413,
+    "votes": 27414,
     "genres": [
      "Action",
      "Biopic",
@@ -4144,7 +4078,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/oppenheimer/45419890",
     "scTitle": "Oppenheimer",
-    "votes": 42662,
+    "votes": 42667,
     "genres": [
      "Biopic",
      "Drame",
@@ -4179,7 +4113,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/petit_paysan/25217741",
     "scTitle": "Petit Paysan",
-    "votes": 7685,
+    "votes": 7689,
     "genres": [
      "Drame"
     ],
@@ -4221,7 +4155,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/ring/407140",
     "scTitle": "Ring",
-    "votes": 16913,
+    "votes": 16914,
     "genres": [
      "Épouvante-Horreur"
     ],
@@ -4297,7 +4231,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/slumdog_millionaire/457254",
     "scTitle": "Slumdog Millionaire",
-    "votes": 67326,
+    "votes": 67338,
     "genres": [
      "Drame",
      "Romance",
@@ -4362,7 +4296,7 @@
     "rating": 7,
     "url": "https://www.senscritique.com/film/the_host/423357",
     "scTitle": "The Host",
-    "votes": 24053,
+    "votes": 24055,
     "genres": [
      "Action",
      "Épouvante-Horreur",
@@ -4534,7 +4468,7 @@
     "rating": 6.9,
     "url": "https://www.senscritique.com/film/kairo/368400",
     "scTitle": "Kaïro",
-    "votes": 3993,
+    "votes": 3999,
     "genres": [
      "Épouvante-Horreur",
      "Science-fiction",
@@ -4717,7 +4651,7 @@
     "rating": 6.9,
     "url": "https://www.senscritique.com/film/le_couperet/415316",
     "scTitle": "Le Couperet",
-    "votes": 5107,
+    "votes": 5111,
     "genres": [
      "Comédie dramatique",
      "Thriller",
@@ -4886,7 +4820,7 @@
     "rating": 6.9,
     "url": "https://www.senscritique.com/film/le_sang_d_un_poete/494834",
     "scTitle": "Le Sang d'un poète",
-    "votes": 1207,
+    "votes": 1208,
     "genres": [
      "Muet",
      "Expérimental",
@@ -5022,7 +4956,7 @@
     "rating": 6.9,
     "url": "https://www.senscritique.com/film/new_york_new_york/420341",
     "scTitle": "New York, New York",
-    "votes": 4220,
+    "votes": 4222,
     "genres": [
      "Comédie dramatique",
      "Musique"
@@ -5297,7 +5231,7 @@
     "rating": 6.9,
     "url": "https://www.senscritique.com/film/a_bicyclette/98710593",
     "scTitle": "À bicyclette !",
-    "votes": 3192,
+    "votes": 3197,
     "genres": [
      "Comédie dramatique"
     ],
@@ -5329,7 +5263,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/antigone/40485619",
     "scTitle": "Antigone",
-    "votes": 775,
+    "votes": 776,
     "genres": [
      "Policier",
      "Drame"
@@ -5364,7 +5298,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/asterix_le_domaine_des_dieux/405968",
     "scTitle": "Astérix - Le Domaine des Dieux",
-    "votes": 28141,
+    "votes": 28147,
     "genres": [
      "Animation",
      "Aventure",
@@ -5455,7 +5389,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/asterix_le_secret_de_la_potion_magique/19161636",
     "scTitle": "Astérix - Le Secret de la potion magique",
-    "votes": 18454,
+    "votes": 18462,
     "genres": [
      "Animation",
      "Aventure",
@@ -5498,7 +5432,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/avengers_endgame_extended/140290766",
     "scTitle": "Avengers : Endgame Extended",
-    "votes": 131,
+    "votes": 132,
     "genres": [
      "Action"
     ],
@@ -5744,7 +5678,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/le_12eme_homme/32124436",
     "scTitle": "Le 12ème Homme",
-    "votes": 610,
+    "votes": 611,
     "genres": [
      "Guerre",
      "Drame"
@@ -5777,7 +5711,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/le_mepris/476344",
     "scTitle": "Le Mépris",
-    "votes": 17865,
+    "votes": 17866,
     "genres": [
      "Drame",
      "Romance"
@@ -5809,7 +5743,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/les_enfants_du_temps/38682303",
     "scTitle": "Les Enfants du temps",
-    "votes": 9800,
+    "votes": 9804,
     "genres": [
      "Animation",
      "Drame",
@@ -5925,7 +5859,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/oscar/480078",
     "scTitle": "Oscar",
-    "votes": 11253,
+    "votes": 11254,
     "genres": [
      "Comédie"
     ],
@@ -6036,7 +5970,7 @@
     "rating": 6.8,
     "url": "https://www.senscritique.com/film/spider_man/387292",
     "scTitle": "Spider-Man",
-    "votes": 71972,
+    "votes": 71976,
     "genres": [
      "Action",
      "Aventure",
@@ -6171,7 +6105,7 @@
     "rating": 6.7,
     "url": "https://www.senscritique.com/film/chronique_dune_liaison_passagere/43949933",
     "scTitle": "Chronique d’une liaison passagère",
-    "votes": 5462,
+    "votes": 5461,
     "genres": [
      "Comédie dramatique",
      "Romance"
@@ -6215,7 +6149,7 @@
     "rating": 6.7,
     "url": "https://www.senscritique.com/film/dark_water/394159",
     "scTitle": "Dark Water",
-    "votes": 8552,
+    "votes": 8557,
     "genres": [
      "Fantastique",
      "Épouvante-Horreur"
@@ -6226,10 +6160,39 @@
    }
   },
   {
+   "title": "Esther Williams : La Sirène d'Hollywood",
+   "year": 2024,
+   "runtime": 53,
+   "imdb": "tt33055608",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/esther-williams-la-sirene-dhollywood",
+     "until": null
+    }
+   ],
+   "director": "Charles-Antoine de Rouvre",
+   "age": null,
+   "genres": [
+    "Documentaire"
+   ],
+   "sc": {
+    "id": 96888548,
+    "rating": 6.7,
+    "url": "https://www.senscritique.com/film/esther_williams_la_sirene_d_hollywood/96888548",
+    "scTitle": "Esther Williams - La sirène d'Hollywood",
+    "votes": 22,
+    "genres": [],
+    "dirs": [
+     "Charles-Antoine de Rouvre"
+    ]
+   }
+  },
+  {
    "title": "Glory",
    "year": 2017,
    "runtime": 101,
-   "imdb": "tt5937296",
+   "imdb": "tt9819508",
    "offers": [
     {
      "p": "ffr",
@@ -6324,7 +6287,7 @@
     "rating": 6.7,
     "url": "https://www.senscritique.com/film/la_chute_de_l_empire_romain/472571",
     "scTitle": "La Chute de l'Empire romain",
-    "votes": 1323,
+    "votes": 1331,
     "genres": [
      "Péplum"
     ],
@@ -6357,7 +6320,7 @@
     "rating": 6.7,
     "url": "https://www.senscritique.com/film/la_mule/29879514",
     "scTitle": "La Mule",
-    "votes": 21587,
+    "votes": 21603,
     "genres": [
      "Drame",
      "Gangster",
@@ -6423,7 +6386,7 @@
     "rating": 6.7,
     "url": "https://www.senscritique.com/film/le_daim/28804693",
     "scTitle": "Le Daim",
-    "votes": 25575,
+    "votes": 25577,
     "genres": [
      "Comédie",
      "Thriller"
@@ -6431,6 +6394,43 @@
     "dirs": [
      "Quentin Dupieux",
      "Mr. Oizo"
+    ]
+   }
+  },
+  {
+   "title": "Le vent de la liberté",
+   "year": 1973,
+   "runtime": 77,
+   "imdb": "tt0070606",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/132076-000-A/le-vent-de-la-liberte/",
+     "until": null
+    },
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/le-vent-de-la-liberte",
+     "until": null
+    }
+   ],
+   "director": "Márta Mészáros",
+   "age": null,
+   "genres": [
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": 61619764,
+    "rating": 6.7,
+    "url": "https://www.senscritique.com/film/le_vent_de_la_liberte/61619764",
+    "scTitle": "Le Vent de la liberté",
+    "votes": 64,
+    "genres": [
+     "Drame"
+    ],
+    "dirs": [
+     "Márta Mészáros"
     ]
    }
   },
@@ -6837,7 +6837,7 @@
     "rating": 6.6,
     "url": "https://www.senscritique.com/film/5_centimetres_par_seconde/440336",
     "scTitle": "5 centimètres par seconde",
-    "votes": 5847,
+    "votes": 5850,
     "genres": [
      "Romance",
      "Animation"
@@ -6909,35 +6909,6 @@
     ],
     "dirs": [
      "France Swimberge"
-    ]
-   }
-  },
-  {
-   "title": "Esther Williams : La Sirène d'Hollywood",
-   "year": 2024,
-   "runtime": 53,
-   "imdb": "tt33055608",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/esther-williams-la-sirene-dhollywood",
-     "until": null
-    }
-   ],
-   "director": "Charles-Antoine de Rouvre",
-   "age": null,
-   "genres": [
-    "Documentaire"
-   ],
-   "sc": {
-    "id": 96888548,
-    "rating": 6.6,
-    "url": "https://www.senscritique.com/film/esther_williams_la_sirene_d_hollywood/96888548",
-    "scTitle": "Esther Williams - La sirène d'Hollywood",
-    "votes": 21,
-    "genres": [],
-    "dirs": [
-     "Charles-Antoine de Rouvre"
     ]
    }
   },
@@ -7094,7 +7065,7 @@
     "rating": 6.6,
     "url": "https://www.senscritique.com/film/l_inconnu_du_lac/8462753",
     "scTitle": "L'Inconnu du lac",
-    "votes": 8446,
+    "votes": 8449,
     "genres": [
      "Drame",
      "Thriller",
@@ -7338,50 +7309,13 @@
     "rating": 6.6,
     "url": "https://www.senscritique.com/film/le_roi_de_l_evasion/458345",
     "scTitle": "Le Roi de l'évasion",
-    "votes": 1036,
+    "votes": 1037,
     "genres": [
      "Comédie",
      "Aventure"
     ],
     "dirs": [
      "Alain Guiraudie"
-    ]
-   }
-  },
-  {
-   "title": "Le vent de la liberté",
-   "year": 1973,
-   "runtime": 77,
-   "imdb": "tt0070606",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/132076-000-A/le-vent-de-la-liberte/",
-     "until": null
-    },
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/le-vent-de-la-liberte",
-     "until": null
-    }
-   ],
-   "director": "Márta Mészáros",
-   "age": null,
-   "genres": [
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 61619764,
-    "rating": 6.6,
-    "url": "https://www.senscritique.com/film/le_vent_de_la_liberte/61619764",
-    "scTitle": "Le Vent de la liberté",
-    "votes": 63,
-    "genres": [
-     "Drame"
-    ],
-    "dirs": [
-     "Márta Mészáros"
     ]
    }
   },
@@ -7682,6 +7616,38 @@
     "dirs": [
      "Martin Butler",
      "Bentley Dean"
+    ]
+   }
+  },
+  {
+   "title": "The Boatman",
+   "year": 2026,
+   "runtime": 106,
+   "imdb": "tt32857521",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/134134-000-A/the-boatman/",
+     "until": null
+    }
+   ],
+   "director": "Simão Cayatte",
+   "age": null,
+   "genres": [
+    "Policier",
+    "Drame"
+   ],
+   "sc": {
+    "id": 140562389,
+    "rating": 6.6,
+    "url": "https://www.senscritique.com/film/the_boatman/140562389",
+    "scTitle": "The Boatman",
+    "votes": 21,
+    "genres": [
+     "Drame"
+    ],
+    "dirs": [
+     "Simão Cayatte"
     ]
    }
   },
@@ -8019,7 +7985,7 @@
     "rating": 6.5,
     "url": "https://www.senscritique.com/film/l_enfant_d_en_haut/440567",
     "scTitle": "L'Enfant d'en haut",
-    "votes": 1120,
+    "votes": 1122,
     "genres": [
      "Drame"
     ],
@@ -8373,7 +8339,7 @@
     "rating": 6.5,
     "url": "https://www.senscritique.com/film/spider_man_2/434094",
     "scTitle": "Spider-Man 2",
-    "votes": 59432,
+    "votes": 59431,
     "genres": [
      "Action",
      "Fantastique",
@@ -8410,7 +8376,7 @@
     "rating": 6.5,
     "url": "https://www.senscritique.com/film/tunnel_to_summer/47554439",
     "scTitle": "Tunnel to Summer",
-    "votes": 1169,
+    "votes": 1177,
     "genres": [
      "Animation",
      "Drame",
@@ -8455,7 +8421,7 @@
     "rating": 6.5,
     "url": "https://www.senscritique.com/film/un_amour_impossible/25418646",
     "scTitle": "Un amour impossible",
-    "votes": 3444,
+    "votes": 3448,
     "genres": [
      "Drame",
      "Romance"
@@ -8635,7 +8601,7 @@
     "rating": 6.4,
     "url": "https://www.senscritique.com/film/asterix_et_le_coup_du_menhir/475857",
     "scTitle": "Astérix et le Coup du menhir",
-    "votes": 8054,
+    "votes": 8055,
     "genres": [
      "Animation",
      "Aventure",
@@ -8652,6 +8618,41 @@
    "ack": {
     "age": 6,
     "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=5014.html"
+   }
+  },
+  {
+   "title": "Challengers",
+   "year": 2024,
+   "runtime": 131,
+   "imdb": "tt16426418",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/challengers",
+     "until": null
+    }
+   ],
+   "director": "Luca Guadagnino",
+   "age": "TP",
+   "genres": [
+    "Comédie",
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": 46541533,
+    "rating": 6.4,
+    "url": "https://www.senscritique.com/film/challengers/46541533",
+    "scTitle": "Challengers",
+    "votes": 12155,
+    "genres": [
+     "Drame",
+     "Romance",
+     "Sport"
+    ],
+    "dirs": [
+     "Luca Guadagnino"
+    ]
    }
   },
   {
@@ -9273,7 +9274,7 @@
     "rating": 6.4,
     "url": "https://www.senscritique.com/film/viens_je_temmene/41155458",
     "scTitle": "Viens je t’emmène",
-    "votes": 1903,
+    "votes": 1904,
     "genres": [
      "Comédie"
     ],
@@ -9346,7 +9347,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/deux_ou_trois_choses_que_je_sais_d_elle/438890",
     "scTitle": "Deux ou trois choses que je sais d'elle",
-    "votes": 1504,
+    "votes": 1505,
     "genres": [
      "Comédie",
      "Drame"
@@ -9412,7 +9413,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/anna_karenine/419376",
     "scTitle": "Anna Karénine",
-    "votes": 7199,
+    "votes": 7201,
     "genres": [
      "Drame",
      "Romance"
@@ -9538,7 +9539,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/deux_ou_trois_choses_que_je_sais_d_elle/438890",
     "scTitle": "Deux ou trois choses que je sais d'elle",
-    "votes": 1504,
+    "votes": 1505,
     "genres": [
      "Comédie",
      "Drame"
@@ -9646,7 +9647,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/gas_oil/369270",
     "scTitle": "Gas-oil",
-    "votes": 791,
+    "votes": 792,
     "genres": [
      "Policier"
     ],
@@ -9682,7 +9683,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/i_m_glad_you_re_dead_now/112174719",
     "scTitle": "I'm Glad You're Dead Now",
-    "votes": 110,
+    "votes": 111,
     "genres": [
      "Drame"
     ],
@@ -9745,7 +9746,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/l_as_des_as/472395",
     "scTitle": "L'As des as",
-    "votes": 5881,
+    "votes": 5883,
     "genres": [
      "Comédie",
      "Aventure"
@@ -9955,7 +9956,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/le_mystere_de_la_chambre_jaune/405597",
     "scTitle": "Le Mystère de la chambre jaune",
-    "votes": 5299,
+    "votes": 5330,
     "genres": [
      "Comédie",
      "Policier"
@@ -10018,7 +10019,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/le_roi_cerf/43536875",
     "scTitle": "Le Roi cerf",
-    "votes": 751,
+    "votes": 752,
     "genres": [
      "Animation",
      "Drame",
@@ -10122,7 +10123,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/les_tribulations_d_un_chinois_en_chine/378846",
     "scTitle": "Les Tribulations d'un Chinois en Chine",
-    "votes": 2425,
+    "votes": 2426,
     "genres": [
      "Aventure",
      "Comédie"
@@ -10156,7 +10157,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/love_actually/370362",
     "scTitle": "Love Actually",
-    "votes": 43769,
+    "votes": 43776,
     "genres": [
      "Comédie romantique"
     ],
@@ -10282,7 +10283,7 @@
     "rating": 6.3,
     "url": "https://www.senscritique.com/film/rien_a_foutre/44862828",
     "scTitle": "Rien à foutre",
-    "votes": 8611,
+    "votes": 8614,
     "genres": [
      "Comédie dramatique"
     ],
@@ -10852,6 +10853,36 @@
    }
   },
   {
+   "title": "Harry Potter, aux origines de la magie",
+   "year": 2017,
+   "runtime": 59,
+   "imdb": "tt7783322",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tfx/les-documentaires-cinema/videos/harry-potter-aux-origines-de-la-magie_rp-20261203-2730.html",
+     "until": null
+    }
+   ],
+   "director": "Jude Ho, Alex Harding",
+   "age": null,
+   "genres": [
+    "Documentaire"
+   ],
+   "sc": {
+    "id": 32119736,
+    "rating": 6.2,
+    "url": "https://www.senscritique.com/film/harry_potter_aux_origines_de_la_magie/32119736",
+    "scTitle": "Harry Potter - Aux origines de la magie",
+    "votes": 56,
+    "genres": [],
+    "dirs": [
+     "Alex Harding",
+     "Jude Ho"
+    ]
+   }
+  },
+  {
    "title": "Imaginaerum",
    "year": 2012,
    "runtime": 86,
@@ -11018,7 +11049,7 @@
     "rating": 6.2,
     "url": "https://www.senscritique.com/film/l_importance_d_etre_constant/451975",
     "scTitle": "L'Importance d'être constant",
-    "votes": 655,
+    "votes": 656,
     "genres": [
      "Comédie dramatique",
      "Romance"
@@ -11155,7 +11186,7 @@
     "rating": 6.2,
     "url": "https://www.senscritique.com/film/le_jouet/400809",
     "scTitle": "Le Jouet",
-    "votes": 4429,
+    "votes": 4433,
     "genres": [
      "Comédie dramatique"
     ],
@@ -11427,7 +11458,7 @@
     "rating": 6.2,
     "url": "https://www.senscritique.com/film/quai_d_orsay/8844541",
     "scTitle": "Quai d'Orsay",
-    "votes": 8760,
+    "votes": 8764,
     "genres": [
      "Comédie"
     ],
@@ -11603,7 +11634,7 @@
     "rating": 6.2,
     "url": "https://www.senscritique.com/film/the_experiment/434777",
     "scTitle": "The Experiment",
-    "votes": 3371,
+    "votes": 3372,
     "genres": [
      "Thriller"
     ],
@@ -11713,7 +11744,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/chroniques_chinoises/87385682",
     "scTitle": "Chroniques chinoises",
-    "votes": 148,
+    "votes": 149,
     "genres": [
      "Drame"
     ],
@@ -11792,36 +11823,6 @@
     ],
     "dirs": [
      "Costa-Gavras"
-    ]
-   }
-  },
-  {
-   "title": "Harry Potter, aux origines de la magie",
-   "year": 2017,
-   "runtime": 59,
-   "imdb": "tt7783322",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tfx/les-documentaires-cinema/videos/harry-potter-aux-origines-de-la-magie_rp-20261203-2730.html",
-     "until": null
-    }
-   ],
-   "director": "Jude Ho, Alex Harding",
-   "age": null,
-   "genres": [
-    "Documentaire"
-   ],
-   "sc": {
-    "id": 32119736,
-    "rating": 6.1,
-    "url": "https://www.senscritique.com/film/harry_potter_aux_origines_de_la_magie/32119736",
-    "scTitle": "Harry Potter - Aux origines de la magie",
-    "votes": 56,
-    "genres": [],
-    "dirs": [
-     "Alex Harding",
-     "Jude Ho"
     ]
    }
   },
@@ -12228,7 +12229,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/this_is_it/472308",
     "scTitle": "This Is It",
-    "votes": 4434,
+    "votes": 4435,
     "genres": [
      "Musique"
     ],
@@ -12333,7 +12334,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/sainte_jeanne/430661",
     "scTitle": "Sainte Jeanne",
-    "votes": 202,
+    "votes": 204,
     "genres": [
      "Biopic",
      "Drame",
@@ -12366,7 +12367,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/santa_cie/24542882",
     "scTitle": "Santa & Cie",
-    "votes": 12131,
+    "votes": 12136,
     "genres": [
      "Comédie",
      "Fantastique",
@@ -12444,7 +12445,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/shakespeare_in_love/400313",
     "scTitle": "Shakespeare in Love",
-    "votes": 11578,
+    "votes": 11585,
     "genres": [
      "Drame",
      "Comédie romantique"
@@ -12483,7 +12484,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/shaolin_soccer/456425",
     "scTitle": "Shaolin Soccer",
-    "votes": 19078,
+    "votes": 19079,
     "genres": [
      "Action",
      "Comédie",
@@ -12523,7 +12524,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/taken/412087",
     "scTitle": "Taken",
-    "votes": 44415,
+    "votes": 44418,
     "genres": [
      "Action",
      "Thriller"
@@ -12556,7 +12557,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/this_is_it/472308",
     "scTitle": "This Is It",
-    "votes": 4434,
+    "votes": 4435,
     "genres": [
      "Musique"
     ],
@@ -12620,7 +12621,7 @@
     "rating": 6.1,
     "url": "https://www.senscritique.com/film/vie_sauvage/11341385",
     "scTitle": "Vie sauvage",
-    "votes": 1960,
+    "votes": 1961,
     "genres": [
      "Comédie dramatique"
     ],
@@ -12759,7 +12760,7 @@
     "rating": 6,
     "url": "https://www.senscritique.com/film/sissi/487773",
     "scTitle": "Sissi",
-    "votes": 2900,
+    "votes": 2901,
     "genres": [
      "Romance"
     ],
@@ -12972,7 +12973,7 @@
     "rating": 6,
     "url": "https://www.senscritique.com/film/le_client/371841",
     "scTitle": "Le Client",
-    "votes": 2228,
+    "votes": 2229,
     "genres": [
      "Drame",
      "Thriller"
@@ -13038,7 +13039,7 @@
     "rating": 6,
     "url": "https://www.senscritique.com/film/le_crime_est_notre_affaire/397798",
     "scTitle": "Le Crime est notre affaire",
-    "votes": 2922,
+    "votes": 2924,
     "genres": [
      "Comédie",
      "Policier"
@@ -13147,7 +13148,7 @@
     "rating": 6,
     "url": "https://www.senscritique.com/film/les_amours_d_anais/44883119",
     "scTitle": "Les Amours d'Anaïs",
-    "votes": 2703,
+    "votes": 2709,
     "genres": [
      "Comédie romantique"
     ],
@@ -13359,7 +13360,7 @@
     "rating": 6,
     "url": "https://www.senscritique.com/film/mon_petit_doigt_m_a_dit/362108",
     "scTitle": "Mon petit doigt m'a dit...",
-    "votes": 2536,
+    "votes": 2539,
     "genres": [
      "Comédie",
      "Policier"
@@ -13929,7 +13930,7 @@
     "rating": 5.9,
     "url": "https://www.senscritique.com/film/dirty_dancing/417530",
     "scTitle": "Dirty Dancing",
-    "votes": 37250,
+    "votes": 37253,
     "genres": [
      "Drame",
      "Comédie musicale",
@@ -14145,7 +14146,7 @@
     "rating": 5.9,
     "url": "https://www.senscritique.com/film/la_cite_disparue/8464256",
     "scTitle": "La Cité disparue",
-    "votes": 251,
+    "votes": 252,
     "genres": [
      "Aventure",
      "Drame"
@@ -14249,7 +14250,7 @@
     "rating": 5.9,
     "url": "https://www.senscritique.com/film/le_hobbit_la_bataille_des_cinq_armees/7936742",
     "scTitle": "Le Hobbit - La Bataille des Cinq Armées",
-    "votes": 52070,
+    "votes": 52073,
     "genres": [
      "Aventure",
      "Action",
@@ -14283,7 +14284,7 @@
     "rating": 5.9,
     "url": "https://www.senscritique.com/film/le_maitre_d_ecole/368676",
     "scTitle": "Le Maître d'école",
-    "votes": 4180,
+    "votes": 4182,
     "genres": [
      "Comédie"
     ],
@@ -14587,7 +14588,7 @@
     "rating": 5.9,
     "url": "https://www.senscritique.com/film/revenir/39758977",
     "scTitle": "Revenir",
-    "votes": 1213,
+    "votes": 1214,
     "genres": [
      "Drame"
     ],
@@ -14912,7 +14913,7 @@
     "rating": 5.8,
     "url": "https://www.senscritique.com/film/dans_la_brume/25162083",
     "scTitle": "Dans la brume",
-    "votes": 8139,
+    "votes": 8140,
     "genres": [
      "Science-fiction"
     ],
@@ -15108,7 +15109,7 @@
     "rating": 5.8,
     "url": "https://www.senscritique.com/film/l_homme_orchestre/428203",
     "scTitle": "L'Homme orchestre",
-    "votes": 2725,
+    "votes": 2733,
     "genres": [
      "Comédie",
      "Comédie musicale"
@@ -15417,7 +15418,7 @@
     "rating": 5.8,
     "url": "https://www.senscritique.com/film/pokemon_arceus_et_le_joyau_de_vie/464577",
     "scTitle": "Pokémon : Arceus et le Joyau de Vie",
-    "votes": 795,
+    "votes": 796,
     "genres": [
      "Animation",
      "Fantasy",
@@ -15540,7 +15541,7 @@
     "rating": 5.8,
     "url": "https://www.senscritique.com/film/sibyl/35926753",
     "scTitle": "Sibyl",
-    "votes": 11286,
+    "votes": 11289,
     "genres": [
      "Drame"
     ],
@@ -15573,7 +15574,7 @@
     "rating": 5.8,
     "url": "https://www.senscritique.com/film/sissi_face_a_son_destin/426782",
     "scTitle": "Sissi face à son destin",
-    "votes": 1908,
+    "votes": 1910,
     "genres": [
      "Drame",
      "Romance",
@@ -15591,7 +15592,7 @@
   {
    "title": "Sniper : Le Corbeau Blanc",
    "year": 2022,
-   "runtime": 120,
+   "runtime": 111,
    "imdb": "tt19465630",
    "offers": [
     {
@@ -15650,38 +15651,6 @@
     ],
     "dirs": [
      "Antonella Sudasassi"
-    ]
-   }
-  },
-  {
-   "title": "Un Noël d'enfer",
-   "year": 2020,
-   "runtime": 88,
-   "imdb": "tt13147656",
-   "offers": [
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/un-noel-denfer",
-     "until": null
-    }
-   ],
-   "director": "Pat Mills",
-   "age": "TP",
-   "genres": [
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 43718250,
-    "rating": 5.8,
-    "url": "https://www.senscritique.com/film/un_noel_d_enfer/43718250",
-    "scTitle": "Un Noël d'enfer",
-    "votes": 85,
-    "genres": [
-     "Romance"
-    ],
-    "dirs": [
-     "Pat Mills"
     ]
    }
   },
@@ -15775,7 +15744,7 @@
     "rating": 5.8,
     "url": "https://www.senscritique.com/film/une_affaire_privee/1375581",
     "scTitle": "Une affaire privée",
-    "votes": 900,
+    "votes": 901,
     "genres": [
      "Thriller"
     ],
@@ -16119,7 +16088,7 @@
     "rating": 5.7,
     "url": "https://www.senscritique.com/film/les_petits_mouchoirs/382933",
     "scTitle": "Les Petits Mouchoirs",
-    "votes": 45756,
+    "votes": 45760,
     "genres": [
      "Comédie dramatique"
     ],
@@ -16288,7 +16257,7 @@
     "rating": 5.7,
     "url": "https://www.senscritique.com/film/radioactive/24834543",
     "scTitle": "Radioactive",
-    "votes": 3530,
+    "votes": 3533,
     "genres": [
      "Biopic",
      "Drame",
@@ -16363,6 +16332,38 @@
     ],
     "dirs": [
      "Lili Cazals"
+    ]
+   }
+  },
+  {
+   "title": "Un Noël d'enfer",
+   "year": 2020,
+   "runtime": 88,
+   "imdb": "tt13147656",
+   "offers": [
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/un-noel-denfer",
+     "until": null
+    }
+   ],
+   "director": "Pat Mills",
+   "age": "TP",
+   "genres": [
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": 43718250,
+    "rating": 5.7,
+    "url": "https://www.senscritique.com/film/un_noel_d_enfer/43718250",
+    "scTitle": "Un Noël d'enfer",
+    "votes": 85,
+    "genres": [
+     "Romance"
+    ],
+    "dirs": [
+     "Pat Mills"
     ]
    }
   },
@@ -16920,7 +16921,7 @@
     "rating": 5.6,
     "url": "https://www.senscritique.com/film/mon_beau_pere_mes_parents_et_moi/488707",
     "scTitle": "Mon beau-père, mes parents et moi",
-    "votes": 15163,
+    "votes": 15165,
     "genres": [
      "Comédie"
     ],
@@ -16954,7 +16955,7 @@
     "rating": 5.6,
     "url": "https://www.senscritique.com/film/mystere_a_venise/46785225",
     "scTitle": "Mystère à Venise",
-    "votes": 6110,
+    "votes": 6112,
     "genres": [
      "Policier",
      "Drame",
@@ -17176,7 +17177,7 @@
     "rating": 5.6,
     "url": "https://www.senscritique.com/film/spider_man_3/417884",
     "scTitle": "Spider-Man 3",
-    "votes": 49196,
+    "votes": 49195,
     "genres": [
      "Action",
      "Fantastique",
@@ -17246,7 +17247,7 @@
     "rating": 5.6,
     "url": "https://www.senscritique.com/film/the_amazing_spider_man/483863",
     "scTitle": "The Amazing Spider-Man",
-    "votes": 43579,
+    "votes": 43589,
     "genres": [
      "Action",
      "Science-fiction"
@@ -17965,7 +17966,7 @@
     "rating": 5.5,
     "url": "https://www.senscritique.com/film/moi_moche_et_mechant_3/10768382",
     "scTitle": "Moi, moche et méchant 3",
-    "votes": 10830,
+    "votes": 10829,
     "genres": [
      "Animation",
      "Aventure",
@@ -18318,7 +18319,7 @@
     "rating": 5.5,
     "url": "https://www.senscritique.com/film/un_duplex_pour_3/484142",
     "scTitle": "Un duplex pour 3",
-    "votes": 2663,
+    "votes": 2664,
     "genres": [
      "Comédie"
     ],
@@ -18382,7 +18383,7 @@
     "rating": 5.5,
     "url": "https://www.senscritique.com/film/un_duplex_pour_3/484142",
     "scTitle": "Un duplex pour 3",
-    "votes": 2663,
+    "votes": 2664,
     "genres": [
      "Comédie"
     ],
@@ -18547,7 +18548,7 @@
     "rating": 5.4,
     "url": "https://www.senscritique.com/film/asterix_et_les_vikings/399603",
     "scTitle": "Astérix et les Vikings",
-    "votes": 6487,
+    "votes": 6489,
     "genres": [
      "Animation",
      "Aventure",
@@ -18757,7 +18758,7 @@
     "rating": 5.4,
     "url": "https://www.senscritique.com/film/hunger_games_la_revolte_partie_2/467258",
     "scTitle": "Hunger Games : La Révolte, partie 2",
-    "votes": 32014,
+    "votes": 32032,
     "genres": [
      "Action",
      "Aventure",
@@ -18833,7 +18834,7 @@
     "rating": 5.4,
     "url": "https://www.senscritique.com/film/l_amant_double/24890677",
     "scTitle": "L'Amant double",
-    "votes": 4659,
+    "votes": 4661,
     "genres": [
      "Thriller"
     ],
@@ -19315,42 +19316,6 @@
    }
   },
   {
-   "title": "Bécassine !",
-   "year": 2018,
-   "runtime": 96,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/films-comedie/9152998-becassine.html",
-     "until": null
-    }
-   ],
-   "director": "Bruno Podalydès",
-   "age": "TP",
-   "genres": [
-    "Comédie"
-   ],
-   "sc": {
-    "id": 26606979,
-    "rating": 5.3,
-    "url": "https://www.senscritique.com/film/becassine/26606979",
-    "scTitle": "Bécassine !",
-    "votes": 970,
-    "genres": [
-     "Aventure",
-     "Comédie"
-    ],
-    "dirs": [
-     "Bruno Podalydès"
-    ]
-   },
-   "fpe": {
-    "age": 5,
-    "url": "https://www.filmspourenfants.net/becassine/"
-   }
-  },
-  {
    "title": "Cherche fiancée pour une semaine",
    "year": 2017,
    "runtime": 87,
@@ -19441,7 +19406,7 @@
     "rating": 5.3,
     "url": "https://www.senscritique.com/film/cry_macho/43145849",
     "scTitle": "Cry Macho",
-    "votes": 3582,
+    "votes": 3587,
     "genres": [
      "Drame",
      "Western",
@@ -19611,7 +19576,7 @@
     "rating": 5.3,
     "url": "https://www.senscritique.com/film/le_grinch/401447",
     "scTitle": "Le Grinch",
-    "votes": 20061,
+    "votes": 20074,
     "genres": [
      "Comédie",
      "Fantastique",
@@ -20173,7 +20138,7 @@
     "rating": 5.2,
     "url": "https://www.senscritique.com/film/coppelia/54971271",
     "scTitle": "Coppelia",
-    "votes": 26,
+    "votes": 27,
     "genres": [
      "Animation",
      "Musique",
@@ -20491,6 +20456,38 @@
     ],
     "dirs": [
      "Marc Collin"
+    ]
+   }
+  },
+  {
+   "title": "Le fabuleux bal des neiges",
+   "year": 2019,
+   "runtime": 90,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "sxp",
+     "url": "https://www.m6.fr/le-fabuleux-bal-des-neiges-p_18259",
+     "until": null
+    }
+   ],
+   "director": "Terry Ingram",
+   "age": null,
+   "genres": [
+    "Romance"
+   ],
+   "sc": {
+    "id": 43241161,
+    "rating": 5.2,
+    "url": "https://www.senscritique.com/film/le_fabuleux_bal_des_neiges/43241161",
+    "scTitle": "Le Fabuleux Bal des neiges",
+    "votes": 20,
+    "genres": [
+     "Romance",
+     "Drame"
+    ],
+    "dirs": [
+     "Terry Ingram"
     ]
    }
   },
@@ -20953,7 +20950,7 @@
     "rating": 5.2,
     "url": "https://www.senscritique.com/film/the_tomorrow_war/38944334",
     "scTitle": "The Tomorrow War",
-    "votes": 5198,
+    "votes": 5200,
     "genres": [
      "Action",
      "Science-fiction"
@@ -22931,7 +22928,7 @@
     "rating": 4.9,
     "url": "https://www.senscritique.com/film/les_rois_mages/477472",
     "scTitle": "Les Rois mages",
-    "votes": 17941,
+    "votes": 17943,
     "genres": [
      "Comédie",
      "Fantastique"
@@ -23391,7 +23388,7 @@
     "rating": 4.9,
     "url": "https://www.senscritique.com/film/a_l_aveugle/383167",
     "scTitle": "À l'aveugle",
-    "votes": 821,
+    "votes": 822,
     "genres": [
      "Action",
      "Thriller"
@@ -23433,38 +23430,6 @@
     ],
     "dirs": [
      "Michael Mailer"
-    ]
-   }
-  },
-  {
-   "title": "Caroline chérie",
-   "year": 1967,
-   "runtime": 96,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/films-drame/7454879-caroline-cherie.html",
-     "until": 1803855600
-    }
-   ],
-   "director": "Denys de La Patellière",
-   "age": "TP",
-   "genres": [
-    "Drame"
-   ],
-   "sc": {
-    "id": 464817,
-    "rating": 4.8,
-    "url": "https://www.senscritique.com/film/caroline_cherie/464817",
-    "scTitle": "Caroline chérie",
-    "votes": 52,
-    "genres": [
-     "Drame",
-     "Aventure"
-    ],
-    "dirs": [
-     "Denys de La Patellière"
     ]
    }
   },
@@ -24386,6 +24351,38 @@
    }
   },
   {
+   "title": "Caroline chérie",
+   "year": 1967,
+   "runtime": 96,
+   "imdb": null,
+   "offers": [
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/films-drame/7454879-caroline-cherie.html",
+     "until": 1803855600
+    }
+   ],
+   "director": "Denys de La Patellière",
+   "age": "TP",
+   "genres": [
+    "Drame"
+   ],
+   "sc": {
+    "id": 464817,
+    "rating": 4.7,
+    "url": "https://www.senscritique.com/film/caroline_cherie/464817",
+    "scTitle": "Caroline chérie",
+    "votes": 52,
+    "genres": [
+     "Drame",
+     "Aventure"
+    ],
+    "dirs": [
+     "Denys de La Patellière"
+    ]
+   }
+  },
+  {
    "title": "Close Range",
    "year": 2015,
    "runtime": 80,
@@ -24905,7 +24902,7 @@
     "rating": 4.7,
     "url": "https://www.senscritique.com/film/taken_2/489973",
     "scTitle": "Taken 2",
-    "votes": 20736,
+    "votes": 20738,
     "genres": [
      "Action",
      "Thriller"
@@ -25144,49 +25141,6 @@
     ],
     "dirs": [
      "Justin G. Dyck"
-    ]
-   }
-  },
-  {
-   "title": "Au plus près du paradis",
-   "year": 2002,
-   "runtime": 90,
-   "imdb": "tt0290435",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/133808-000-A/au-plus-pres-du-paradis/",
-     "until": null
-    },
-    {
-     "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/au-plus-pres-du-paradis",
-     "until": null
-    },
-    {
-     "p": "ftv",
-     "url": "https://www.france.tv/films/8917746-au-plus-pres-du-paradis.html",
-     "until": 1798776000
-    }
-   ],
-   "director": "Tonie Marshall",
-   "age": "TP",
-   "genres": [
-    "Drame",
-    "Romance"
-   ],
-   "sc": {
-    "id": 435988,
-    "rating": 4.6,
-    "url": "https://www.senscritique.com/film/au_plus_pres_du_paradis/435988",
-    "scTitle": "Au plus près du paradis",
-    "votes": 115,
-    "genres": [
-     "Drame",
-     "Romance"
-    ],
-    "dirs": [
-     "Tonie Marshall"
     ]
    }
   },
@@ -25554,7 +25508,7 @@
     "rating": 4.6,
     "url": "https://www.senscritique.com/film/les_cadeaux/92881772",
     "scTitle": "Les Cadeaux",
-    "votes": 600,
+    "votes": 601,
     "genres": [
      "Comédie"
     ],
@@ -25707,7 +25661,7 @@
    "title": "Piano 9 da Spazio Esterno",
    "year": 1957,
    "runtime": 78,
-   "imdb": "tt35667868",
+   "imdb": "tt0052077",
    "offers": [
     {
      "p": "ctx",
@@ -25962,6 +25916,49 @@
     "genres": [],
     "dirs": [
      "Pierre Joassin"
+    ]
+   }
+  },
+  {
+   "title": "Au plus près du paradis",
+   "year": 2002,
+   "runtime": 90,
+   "imdb": "tt0290435",
+   "offers": [
+    {
+     "p": "art",
+     "url": "https://www.arte.tv/fr/videos/133808-000-A/au-plus-pres-du-paradis/",
+     "until": null
+    },
+    {
+     "p": "tf1",
+     "url": "https://www.tf1.fr/tf1/au-plus-pres-du-paradis",
+     "until": null
+    },
+    {
+     "p": "ftv",
+     "url": "https://www.france.tv/films/8917746-au-plus-pres-du-paradis.html",
+     "until": 1798776000
+    }
+   ],
+   "director": "Tonie Marshall",
+   "age": "TP",
+   "genres": [
+    "Drame",
+    "Romance"
+   ],
+   "sc": {
+    "id": 435988,
+    "rating": 4.5,
+    "url": "https://www.senscritique.com/film/au_plus_pres_du_paradis/435988",
+    "scTitle": "Au plus près du paradis",
+    "votes": 117,
+    "genres": [
+     "Drame",
+     "Romance"
+    ],
+    "dirs": [
+     "Tonie Marshall"
     ]
    }
   },
@@ -27788,7 +27785,7 @@
     "rating": 4.3,
     "url": "https://www.senscritique.com/film/taken_3/8822730",
     "scTitle": "Taken 3",
-    "votes": 11714,
+    "votes": 11716,
     "genres": [
      "Action",
      "Policier",
@@ -28788,7 +28785,7 @@
     "rating": 4.1,
     "url": "https://www.senscritique.com/film/quasimodo_d_el_paris/431134",
     "scTitle": "Quasimodo d'El Paris",
-    "votes": 4274,
+    "votes": 4275,
     "genres": [
      "Comédie"
     ],
@@ -30608,7 +30605,7 @@
     "rating": 3.7,
     "url": "https://www.senscritique.com/film/venom_let_there_be_carnage/37706954",
     "scTitle": "Venom: Let There Be Carnage",
-    "votes": 8410,
+    "votes": 8411,
     "genres": [
      "Action",
      "Science-fiction"
@@ -30993,7 +30990,7 @@
     "rating": 3.6,
     "url": "https://www.senscritique.com/film/space_jam_nouvelle_ere/10965653",
     "scTitle": "Space Jam : Nouvelle Ère",
-    "votes": 2719,
+    "votes": 2720,
     "genres": [
      "Animation",
      "Aventure",
@@ -31567,7 +31564,7 @@
     "rating": 3.4,
     "url": "https://www.senscritique.com/film/2012_ice_age/467672",
     "scTitle": "2012 : Ice Age",
-    "votes": 248,
+    "votes": 249,
     "genres": [
      "Action",
      "Science-fiction",
@@ -32115,7 +32112,7 @@
     "rating": 3.2,
     "url": "https://www.senscritique.com/film/cinquante_nuances_plus_sombres/13260861",
     "scTitle": "Cinquante Nuances plus sombres",
-    "votes": 6144,
+    "votes": 6143,
     "genres": [
      "Drame",
      "Romance",
@@ -36986,7 +36983,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/love-romance-et-chocolate",
+     "url": "https://www.tf1.fr/tf1/love-romance-and-chocolate",
      "until": null
     }
    ],
@@ -39462,7 +39459,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-22"
+    "checked": "2026-12-29"
    }
   },
   {
@@ -42204,7 +42201,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/celebre-sur-les-reseaux",
+     "url": "https://www.tf1.fr/tf1/celebre-sur-les-reseaux-229",
      "until": null
     }
    ],
@@ -45107,7 +45104,8 @@
    "age": "TP",
    "genres": [
     "Policier",
-    "Drame"
+    "Drame",
+    "Mystère & Thriller"
    ],
    "sc": {
     "id": null,
@@ -48897,7 +48895,7 @@
    "offers": [
     {
      "p": "tf1",
-     "url": "https://www.tf1.fr/tf1/lhomme-de-ma-vie-et-moi",
+     "url": "https://www.tf1.fr/tf1/lhomme-de-ma-vie-et-moi-706",
      "until": null
     }
    ],
@@ -53765,38 +53763,6 @@
    }
   },
   {
-   "title": "Le fabuleux bal des neiges",
-   "year": 2019,
-   "runtime": 90,
-   "imdb": null,
-   "offers": [
-    {
-     "p": "sxp",
-     "url": "https://www.m6.fr/le-fabuleux-bal-des-neiges-p_18259",
-     "until": null
-    }
-   ],
-   "director": "Terry Ingram",
-   "age": null,
-   "genres": [
-    "Romance"
-   ],
-   "sc": {
-    "id": 43241161,
-    "rating": null,
-    "url": "https://www.senscritique.com/film/le_fabuleux_bal_des_neiges/43241161",
-    "scTitle": "Le Fabuleux Bal des neiges",
-    "votes": 20,
-    "genres": [
-     "Romance",
-     "Drame"
-    ],
-    "dirs": [
-     "Terry Ingram"
-    ]
-   }
-  },
-  {
    "title": "Le fabuleux destin de Noël",
    "year": 2019,
    "runtime": 90,
@@ -54343,7 +54309,7 @@
   {
    "title": "Le mauvais choix de ma meilleure amie",
    "year": 2021,
-   "runtime": 120,
+   "runtime": 84,
    "imdb": "tt11896614",
    "offers": [
     {
@@ -55550,7 +55516,7 @@
     "rating": null,
     "url": "https://www.senscritique.com/film/les_decentres/140478981",
     "scTitle": "Les décentrés",
-    "votes": 9,
+    "votes": 10,
     "genres": [
      "Science-fiction"
     ],
@@ -63987,7 +63953,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-22"
+    "checked": "2026-12-29"
    }
   },
   {
@@ -66432,7 +66398,7 @@
     "id": null,
     "rating": null,
     "url": null,
-    "checked": "2026-12-22"
+    "checked": "2026-12-29"
    }
   },
   {
@@ -68095,38 +68061,6 @@
     "rating": null,
     "url": null,
     "checked": "2026-12-28"
-   }
-  },
-  {
-   "title": "The Boatman",
-   "year": 2026,
-   "runtime": 106,
-   "imdb": "tt32857521",
-   "offers": [
-    {
-     "p": "art",
-     "url": "https://www.arte.tv/fr/videos/134134-000-A/the-boatman/",
-     "until": null
-    }
-   ],
-   "director": "Simão Cayatte",
-   "age": null,
-   "genres": [
-    "Policier",
-    "Drame"
-   ],
-   "sc": {
-    "id": 140562389,
-    "rating": null,
-    "url": "https://www.senscritique.com/film/the_boatman/140562389",
-    "scTitle": "The Boatman",
-    "votes": 19,
-    "genres": [
-     "Drame"
-    ],
-    "dirs": [
-     "Simão Cayatte"
-    ]
    }
   },
   {
